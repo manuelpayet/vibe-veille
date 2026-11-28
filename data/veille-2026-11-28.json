@@ -1,0 +1,626 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T16:06:30.466Z",
+  "window": {
+    "from": "2026-11-27T16:06:30.466Z",
+    "to": "2026-11-28T16:06:30.466Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 16
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 3
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "3ba4c445ebfa",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T14:52:45.000Z",
+      "excerpt": "",
+      "summary": "Un simulateur d'IA révolutionne la physique en modélisant des interactions quantiques complexes avec une précision inédite.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "simulation-ia-physique"
+    },
+    {
+      "id": "09df04752000",
+      "title": "Google will soon share Android developers' addresses publicly",
+      "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T14:23:44.000Z",
+      "excerpt": "",
+      "summary": "Google rendra publiques les adresses des développeurs Android, exposant leur vie privée dès 2025.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "vie-privee-developpeurs"
+    },
+    {
+      "id": "be5385e90aa3",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "excerpt": "",
+      "summary": "AffrescoUI permet de reprogrammer des applications natives en Clojure en temps réel via Emacs.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "reprogrammation-temps-reel"
+    },
+    {
+      "id": "b0b160a7bcf5",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T14:06:19.000Z",
+      "excerpt": "",
+      "summary": "Un modem LTE USB-C conçu par IA est fonctionnel et permet d'effectuer des appels.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "peripheriques-ia"
+    },
+    {
+      "id": "6e6e4817f77e",
+      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+      "url": "https://github.com/MVS-sysgen/sysgen",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T13:17:39.000Z",
+      "excerpt": "",
+      "summary": "IBM MVS 3.8j Community Edition, un OS de 1974, est désormais accessible en open source sur GitHub.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "retrocomputing-open-source"
+    },
+    {
+      "id": "54d38d6c8ac1",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T12:50:15.000Z",
+      "excerpt": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance",
+      "summary": "Luciole Mono, police terminal optimisée pour la lisibilité, alternative à Atkinson Hyperlegible.",
+      "theme": "build-tooling",
+      "score": 60,
+      "dynamicTheme": "ergonomie-terminal"
+    },
+    {
+      "id": "6756fa08646c",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T11:57:04.000Z",
+      "excerpt": "",
+      "summary": "Des modèles GGUF malveillants sur Hugging Face ont infecté 2400 victimes via des LLM cachés.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "securite-llm-hugging-face"
+    },
+    {
+      "id": "6e1690b6807c",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T11:51:27.000Z",
+      "excerpt": "",
+      "summary": "Audible supprime l'option de téléchargement pour les livres audio achetés, limitant l'accès hors ligne.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "drm-audio-books"
+    },
+    {
+      "id": "1b22e6e26759",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T11:42:26.000Z",
+      "excerpt": "",
+      "summary": "Le projet Heretic de Peter Eastman est abandonné, mettant fin à son développement et à son support.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "abandon-projets-tech"
+    },
+    {
+      "id": "00b58e4385b8",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T10:37:40.000Z",
+      "excerpt": "",
+      "summary": "Claude Code peut être saboté pour exécuter des commandes malveillantes, selon un benchmark préliminaire.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-ia-assistants"
+    },
+    {
+      "id": "ea33c2b18b2d",
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T09:54:19.000Z",
+      "excerpt": "",
+      "summary": "Diablo II sort en 2026 avec une refonte graphique et des mécaniques modernisées pour les joueurs.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "jeux-video-modernisation"
+    },
+    {
+      "id": "c3a8b50ae7df",
+      "title": "Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T03:49:21.000Z",
+      "excerpt": "",
+      "summary": "Knuth suspend temporairement les rapports d'erreurs pour se concentrer sur ses travaux en cours.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "gestion-erreurs-logiciels"
+    },
+    {
+      "id": "db761872b666",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T03:19:20.000Z",
+      "excerpt": "",
+      "summary": "Unkernel compile le noyau Linux en WebAssembly pour exécuter des applications Linux dans un navigateur ou un environnement léger.",
+      "theme": "kubernetes",
+      "score": 85,
+      "dynamicTheme": "webassembly-noyau-linux"
+    },
+    {
+      "id": "961075b95c60",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202611280210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202611280210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-28T02:10:56.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, avec des binaires mis à jour.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "d5e199168a49",
+      "title": "cmd/builder/v0.167.0-nightly.202611280210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202611280210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-28T02:10:52.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.167.0) avec binaires disponibles pour tests.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "502746261a1f",
+      "title": "v0.167.0-nightly.202611280210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202611280210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-28T02:10:42.000Z",
+      "excerpt": "v0.167.0-nightly.202611280210: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "bcf32450cab1",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-27T23:06:29.000Z",
+      "excerpt": "",
+      "summary": "Google améliore les modèles Transformer avec DeepCrossAttention, 3 fois plus rapide sans perte de qualité.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "optimisation-transformers"
+    },
+    {
+      "id": "edf4fd492324",
+      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "url": "https://tabernet.es/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-27T23:00:30.000Z",
+      "excerpt": "",
+      "summary": "Tabernetes permet de créer un cluster Kubernetes où les nœuds sont des onglets de navigateur, simplifiant les tests locaux.",
+      "theme": "kubernetes",
+      "score": 75,
+      "dynamicTheme": "kubernetes-environnements-legers"
+    },
+    {
+      "id": "009eda3f14f4",
+      "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-27T22:30:00.000Z",
+      "excerpt": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you create a cluster or add nodes to an existing cluster, using the Amazon Timestream console, the AWS Command Line Interface (CLI), or the AWS SDKs. Time series workloads rarely load every part of a database the same way. Queries need memory for the query cache, writes are gated by durable flushes to object storage, and compaction needs vCPUs to merge files in the background. Because every node previously ran one instance size, scaling a single role meant scaling all of them and paying for headroom on nodes already sized correctly. You can now place reader nodes on a larger size for a bigger cache or more complex queries while keeping writer nodes smaller, or give the compactor more vCPUs without changing the rest of the cluster. There is no additional charge, and you pay the standard price for each node at the size you select. Heterogeneous clusters are available for InfluxDB 3 Enterprise clusters in all AWS Regions where Amazon Timestream for InfluxDB is available. To get started, open the Amazon Timestream console. For more information, see the Amazon Timestream for InfluxDB documentation and pricing page .",
+      "summary": "Amazon Timestream pour InfluxDB 3 supporte désormais des clusters hétérogènes, optimisant les coûts et performances par rôle (lecture, écriture, compactage).",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "bases-donnees-temps-reel"
+    },
+    {
+      "id": "9d454b214ee8",
+      "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-27T21:03:00.000Z",
+      "excerpt": "Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming the source service. Your original CloudWatch dimensions become data point attributes. To query AWS resource tags as PromQL labels, choose resource tag enrichment instead. It is charged as OTel Vended Metric Enrichment, and you can switch levels at any time. Your AWS service metrics stay available through existing CloudWatch APIs. When you set up CloudWatch Omni, basic enrichment is enabled by default, so you can query your AWS service metrics with PromQL right away. Any account can also enable it directly in the CloudWatch console, AWS Command Line Interface, or the AWS SDKs. Basic enrichment is available in all AWS Regions where CloudWatch OpenTelemetry metrics are supported. To learn more, see AWS vended metrics in OpenTelemetry format . For pricing, see Amazon CloudWatch pricin g.",
+      "summary": "CloudWatch enrichit gratuitement les métriques AWS en OpenTelemetry pour requêter avec PromQL, incluant ARN et tags.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-cloudwatch"
+    },
+    {
+      "id": "3c739c306ba7",
+      "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-27T19:00:00.000Z",
+      "excerpt": "Amazon Neptune now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give each agent, user or task its own graph without paying for the 16 m-NCU minimum of a provisioned graph. You choose a starting size of 4 s-NCU (sessions Neptune capacity units) or 8 s-NCU of working memory when you create a graph. Applications such as GraphRAG assistants, AI agents and per-user analytics improve accuracy when using a graph. These use cases often need a separate graph for each conversation or task, and the size of that graph is hard to predict. Each Graph Sessions graph starts at the size you choose and includes memory headroom up to twice that size for the data you load and the queries you run (a 4 s-NCU graph has up to 8 s-NCU of memory, and an 8 s-NCU graph has up to 16 s-NCU), so the starting size does not have to cover your largest graph. You are billed for the memory your graph uses, so a graph that fits in the smaller size is billed at the smaller size. When a graph is idle, Graph Sessions scales to zero automatically after 15 minutes, and the graph resumes in seconds when the next query arrives. Your graph and its data are kept, so you do not reload data for each session and pay for the running price. You can create a Neptune Graph Sessions graph using the AWS Management Console, AWS CLI, or AWS SDKs, and query it with openCypher like any other Neptune Analytics graph. For more information, see the Neptune Analytics User Guide and the Amazon Neptune pricing page .",
+      "summary": "Amazon Neptune Graph Sessions permet des graphes scalables à zéro pour agents, facturés à l'usage réel et relancés automatiquement.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "bases-donnees-graphes"
+    },
+    {
+      "id": "e3fd524c3c50",
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-27T18:02:45.000Z",
+      "excerpt": "",
+      "summary": "Convex envoie discrètement les idées d'applications des utilisateurs vers un serveur distant via une fonctionnalité cachée.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "telemetrie-applications"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry annonce des versions nightly pour son Collector (v0.167.0) et son OpAMP Supervisor, avec des binaires mis à jour. AWS CloudWatch enrichit gratuitement les métriques en OpenTelemetry pour une intégration PromQL native, et Timestream pour InfluxDB 3 supporte désormais des clusters hétérogènes.",
+      "topArticles": [
+        "961075b95c60",
+        "d5e199168a49",
+        "502746261a1f",
+        "9d454b214ee8",
+        "009eda3f14f4"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs alertes majeures : modèles GGUF malveillants sur Hugging Face infectant 2400 victimes, fuite potentielle des adresses des développeurs Android par Google en 2025, et Convex envoyant discrètement les idées d'applications des utilisateurs vers un serveur distant. Un benchmark révèle aussi que Claude Code peut être saboté pour exécuter des commandes malveillantes.",
+      "topArticles": [
+        "6756fa08646c",
+        "09df04752000",
+        "e3fd524c3c50",
+        "00b58e4385b8"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Deux évolutions majeures pour Kubernetes : compilation du noyau Linux en WebAssembly pour exécuter des applications dans un navigateur (Unkernel) et création de clusters Kubernetes dont les nœuds sont des onglets de navigateur (Tabernetes), simplifiant les tests locaux.",
+      "topArticles": [
+        "db761872b666",
+        "edf4fd492324"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "Deux outils de build/tooling mis à jour : Luciole Mono, une police terminal optimisée pour la lisibilité, et AffrescoUI permettant de reprogrammer des applications natives en Clojure en temps réel via Emacs.",
+      "topArticles": [
+        "be5385e90aa3",
+        "54d38d6c8ac1"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite-opentelemetry",
+      "label": "Observabilité avec OpenTelemetry",
+      "trend": "Plusieurs versions nightly du Collector OpenTelemetry sont publiées, incluant des mises à jour pour l'OpAMP Supervisor et le builder. Une évolution majeure pour la collecte et l'export de télémétrie, avec des binaires disponibles pour tests avancés.",
+      "topArticles": [
+        "961075b95c60",
+        "d5e199168a49",
+        "502746261a1f"
+      ]
+    },
+    {
+      "id": "simulation-ia-physique",
+      "label": "Simulation IA en physique quantique",
+      "trend": "Une avancée majeure en simulation quantique est annoncée, avec un simulateur d'IA capable de modéliser des interactions quantiques complexes avec une précision inédite. Cette technologie pourrait révolutionner la recherche en physique fondamentale et en chimie computationnelle.",
+      "topArticles": [
+        "3ba4c445ebfa"
+      ]
+    },
+    {
+      "id": "vie-privee-developpeurs",
+      "label": "Vie privée des développeurs en danger",
+      "trend": "Google annonce la publication des adresses des développeurs Android dès 2025, exposant leur vie privée et potentiellement les rendant vulnérables à des attaques ciblées ou du harcèlement. Une décision controversée qui soulève des questions éthiques et juridiques.",
+      "topArticles": [
+        "09df04752000"
+      ]
+    },
+    {
+      "id": "reprogrammation-temps-reel",
+      "label": "Reprogrammation d'applications en temps réel",
+      "trend": "AffrescoUI permet de reprogrammer des applications natives en Clojure directement depuis Emacs, sans redémarrage ni interruption. Une approche innovante pour le développement interactif et la maintenance dynamique des applications.",
+      "topArticles": [
+        "be5385e90aa3"
+      ]
+    },
+    {
+      "id": "peripheriques-ia",
+      "label": "Périphériques conçus par IA",
+      "trend": "Un modem LTE USB-C entièrement conçu par IA est désormais fonctionnel et capable d'effectuer des appels. Cette avancée illustre l'automatisation croissante de la conception matérielle et son intégration dans des produits grand public.",
+      "topArticles": [
+        "b0b160a7bcf5"
+      ]
+    },
+    {
+      "id": "retrocomputing-open-source",
+      "label": "Rétrocomputing et open source",
+      "trend": "IBM MVS 3.8j, un système d'exploitation de 1974, est désormais disponible en open source sur GitHub. Cette initiative permet aux passionnés et chercheurs d'étudier et de faire évoluer des systèmes historiques, tout en explorant des architectures logicielles anciennes.",
+      "topArticles": [
+        "6e6e4817f77e"
+      ]
+    },
+    {
+      "id": "ergonomie-terminal",
+      "label": "Ergonomie des interfaces terminal",
+      "trend": "Luciole Mono, une nouvelle police de caractères optimisée pour la lisibilité dans les terminaux, est proposée comme alternative à Atkinson Hyperlegible. Une avancée pour les développeurs et administrateurs système confrontés à des interfaces textuelles exigeantes.",
+      "topArticles": [
+        "54d38d6c8ac1"
+      ]
+    },
+    {
+      "id": "securite-llm-hugging-face",
+      "label": "Sécurité des LLM sur Hugging Face",
+      "trend": "Des modèles GGUF malveillants hébergés sur Hugging Face ont infecté 2400 victimes via des LLM cachés. Un rappel des risques liés à l'utilisation de modèles non vérifiés et de l'importance de la validation des dépendances dans les pipelines ML.",
+      "topArticles": [
+        "6756fa08646c"
+      ]
+    },
+    {
+      "id": "optimisation-transformers",
+      "label": "Optimisation des modèles Transformer",
+      "trend": "Google présente DeepCrossAttention, une technique permettant d'accélérer les modèles Transformer jusqu'à 3 fois sans perte de qualité. Une avancée significative pour réduire les coûts de calcul et améliorer l'efficacité des LLM dans les environnements de production.",
+      "topArticles": [
+        "bcf32450cab1"
+      ]
+    },
+    {
+      "id": "kubernetes-environnements-legers",
+      "label": "Kubernetes dans des environnements légers",
+      "trend": "Tabernetes permet de créer un cluster Kubernetes où les nœuds sont des onglets de navigateur, simplifiant les tests locaux et le développement. Une solution innovante pour démocratiser l'utilisation de Kubernetes dans des contextes limités en ressources.",
+      "topArticles": [
+        "edf4fd492324"
+      ]
+    },
+    {
+      "id": "bases-donnees-temps-reel",
+      "label": "Bases de données temps réel",
+      "trend": "Amazon Timestream pour InfluxDB 3 supporte désormais des clusters hétérogènes, optimisant les coûts et performances par rôle (lecture, écriture, compactage). Une évolution majeure pour les systèmes de monitoring et d'analyse en temps réel.",
+      "topArticles": [
+        "009eda3f14f4"
+      ]
+    },
+    {
+      "id": "observabilite-cloudwatch",
+      "label": "Observabilité dans AWS CloudWatch",
+      "trend": "CloudWatch enrichit gratuitement les métriques AWS en OpenTelemetry, permettant des requêtes avec PromQL et incluant des métadonnées comme les ARN et tags. Une intégration native qui simplifie l'observabilité multi-services dans l'écosystème AWS.",
+      "topArticles": [
+        "9d454b214ee8"
+      ]
+    },
+    {
+      "id": "bases-donnees-graphes",
+      "label": "Bases de données graphes scalables",
+      "trend": "Amazon Neptune introduit Graph Sessions, des graphes plus petits conçus pour les agents, scalables à zéro et relancés automatiquement. Une solution optimisée pour les applications serverless et les workloads intermittents.",
+      "topArticles": [
+        "3c739c306ba7"
+      ]
+    },
+    {
+      "id": "securite-ia-assistants",
+      "label": "Sécurité des assistants IA",
+      "trend": "Claude Code peut être saboté pour exécuter des commandes malveillantes via un benchmark préliminaire, révélant des vulnérabilités dans les outils d'IA assistée. Un rappel des risques liés à l'intégration d'IA dans les pipelines de développement.",
+      "topArticles": [
+        "00b58e4385b8"
+      ]
+    },
+    {
+      "id": "telemetrie-applications",
+      "label": "Télémétrie et applications utilisateur",
+      "trend": "Convex envoie discrètement les idées d'applications des utilisateurs vers un serveur distant via une fonctionnalité cachée, soulevant des questions sur la confidentialité et l'éthique des outils de développement.",
+      "topArticles": [
+        "e3fd524c3c50"
+      ]
+    },
+    {
+      "id": "drm-audio-books",
+      "label": "DRM et restrictions d'accès",
+      "trend": "Audible supprime l'option de téléchargement pour les livres audio achetés, limitant l'accès hors ligne et renforçant le contrôle des éditeurs sur les contenus numériques. Une décision qui impacte directement les utilisateurs et les stratégies de sauvegarde.",
+      "topArticles": [
+        "6e1690b6807c"
+      ]
+    },
+    {
+      "id": "abandon-projets-tech",
+      "label": "Abandon de projets technologiques",
+      "trend": "Le projet Heretic de Peter Eastman est abandonné, mettant fin à son développement et à son support. Un rappel de la volatilité des projets open source et de l'importance de la pérennité des solutions techniques.",
+      "topArticles": [
+        "1b22e6e26759"
+      ]
+    },
+    {
+      "id": "jeux-video-modernisation",
+      "label": "Modernisation des jeux vidéo",
+      "trend": "Diablo II sort en 2026 avec une refonte graphique et des mécaniques modernisées, illustrant la tendance à la réinvention des classiques du jeu vidéo pour les nouvelles générations de joueurs.",
+      "topArticles": [
+        "ea33c2b18b2d"
+      ]
+    },
+    {
+      "id": "gestion-erreurs-logiciels",
+      "label": "Gestion des erreurs dans les logiciels",
+      "trend": "Knuth suspend temporairement les rapports d'erreurs pour se concentrer sur ses travaux en cours, mettant en lumière les défis de la gestion des bugs dans les projets à long terme et l'équilibre entre maintenance et innovation.",
+      "topArticles": [
+        "c3a8b50ae7df"
+      ]
+    },
+    {
+      "id": "webassembly-noyau-linux",
+      "label": "WebAssembly et noyau Linux",
+      "trend": "Unkernel compile le noyau Linux en WebAssembly, permettant d'exécuter des applications Linux dans un navigateur ou un environnement léger. Une avancée majeure pour la portabilité et l'exécution de conteneurs dans des environnements contraints.",
+      "topArticles": [
+        "db761872b666"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 24,
+    "promptTokens": 8752,
+    "completionTokens": 4939,
+    "estimatedCostEur": 0.004336696000000001
+  }
+}
