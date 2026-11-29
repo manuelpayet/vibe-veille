@@ -1,0 +1,588 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T16:10:13.020Z",
+  "window": {
+    "from": "2026-11-28T16:10:13.020Z",
+    "to": "2026-11-29T16:10:13.020Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 19
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "1fe8fb2a175d",
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "url": "https://pdfbop.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T14:06:26.000Z",
+      "excerpt": "",
+      "summary": "Un éditeur PDF gratuit et open source fonctionne directement dans le navigateur sans installation.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-dev-productivite"
+    },
+    {
+      "id": "df7354f9899b",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T14:01:07.000Z",
+      "excerpt": "",
+      "summary": "Google a banni un compte pour utilisation de l'IA Gemini, impactant l'accès aux services cloud.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-cloud-governance"
+    },
+    {
+      "id": "e32c8892af81",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T13:43:04.000Z",
+      "excerpt": "",
+      "summary": "Une communauté tente de résoudre le problème P=NP via l'IA collaborative, avec des agents crowdsourcés.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "recherche-ia-theorique"
+    },
+    {
+      "id": "0829d1a275d8",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T13:02:00.000Z",
+      "excerpt": "",
+      "summary": "Une famille peut partager un code 2FA unique pour sécuriser leurs comptes sans risque de perte d'accès.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "securite-authentification"
+    },
+    {
+      "id": "d3e1deb2f1e0",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T12:51:39.000Z",
+      "excerpt": "",
+      "summary": "Borland's anciens compilateurs DOS sont reconstruits à partir de leurs binaires originaux pour une compatibilité moderne.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "retrocompatibilite-legacy"
+    },
+    {
+      "id": "d9c0ad325224",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T11:37:24.000Z",
+      "excerpt": "",
+      "summary": "Un langage formellement vérifiable mainstream simplifierait la création de logiciels ultra-fiables et sécurisés.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "langages-formellement-verifiables"
+    },
+    {
+      "id": "319c1a171324",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T10:46:31.000Z",
+      "excerpt": "",
+      "summary": "Google Antigravity ACP avec 'custom-agent' utilise 4 fois plus de quota par token.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "coûts-ia-generative"
+    },
+    {
+      "id": "75982e58d457",
+      "title": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T10:27:46.000Z",
+      "excerpt": "",
+      "summary": "Domes propose des outils open source pour déployer des applications Kubernetes de manière simplifiée et sécurisée.",
+      "theme": "kubernetes",
+      "score": 80,
+      "dynamicTheme": "kubernetes-deploiement-sec"
+    },
+    {
+      "id": "a6311577f72a",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T08:41:43.000Z",
+      "excerpt": "",
+      "summary": "Un scientifique est arrêté par l'ICE malgré un dossier impeccable, alimentant la peur des chercheurs aux États-Unis.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "politique-immigration-recherche"
+    },
+    {
+      "id": "5beaf7e2b3dd",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T08:37:49.000Z",
+      "excerpt": "",
+      "summary": "En 1999, un modem câble non conforme pouvait entraîner une peine de prison aux États-Unis.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "reglementation-telecoms"
+    },
+    {
+      "id": "21aab46584fa",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T06:58:25.000Z",
+      "excerpt": "",
+      "summary": "Les modèles IA peuvent fonctionner en INT8 sans perte de précision, réduisant coûts et consommation énergétique.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "optimisation-ia-inference"
+    },
+    {
+      "id": "90cf12ea0c37",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T05:43:28.000Z",
+      "excerpt": "",
+      "summary": "Les nombres positifs améliorent précision et performance par rapport aux flottants IEEE, révolutionnant calcul scientifique.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "calcul-scientifique-precision"
+    },
+    {
+      "id": "ec691164b8a0",
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T03:42:13.000Z",
+      "excerpt": "",
+      "summary": "Le dépôt GitHub 'Hacker Laws' compile des principes et lois clés pour les développeurs et ingénieurs.",
+      "theme": "build-tooling",
+      "score": 60,
+      "dynamicTheme": "bonnes-pratiques-devops"
+    },
+    {
+      "id": "fd87a235be2d",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T02:24:23.000Z",
+      "excerpt": "",
+      "summary": "Des haut-parleurs de magasins Kmart diffusent de la musique piratée via des systèmes PA vulnérables.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-physique-systems"
+    },
+    {
+      "id": "3afcdea75c7a",
+      "title": "cmd/builder/v0.167.0-nightly.202611290211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202611290211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-29T02:11:47.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "cc2c75bcf930",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202611290211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202611290211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-29T02:11:45.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'opampsupervisor pour le Collector OpenTelemetry, binaries disponibles.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "241bba99d1c2",
+      "title": "v0.167.0-nightly.202611290211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202611290211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-29T02:11:35.000Z",
+      "excerpt": "v0.167.0-nightly.202611290211: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "edd9dddfc534",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T01:14:32.000Z",
+      "excerpt": "",
+      "summary": "Plus de 50% des sites WordPress utilisent des versions PHP obsolètes et non sécurisées depuis janvier 2024.",
+      "theme": "java-jvm",
+      "score": 80,
+      "dynamicTheme": "securite-legacy-php"
+    },
+    {
+      "id": "31666ed83527",
+      "title": "Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action",
+      "url": "https://inside.java/2026/11/29/jvm-memory-debugging/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Explore Java memory troubleshooting with heap dumps, GC logs, NMT, plus LangChain4j AI agents to diagnose issues faster, reduce downtime, and boost performance.",
+      "summary": "Les agents IA LangChain4j accélèrent le diagnostic des problèmes mémoire JVM via heap dumps et logs GC, réduisant les temps d'arrêt.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "diagnostic-jvm-ia"
+    },
+    {
+      "id": "7e44fa4e8d4d",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
+      "excerpt": "",
+      "summary": "PocketBase quitte GitHub pour GitLab, changeant de plateforme d'hébergement et de gestion de code.",
+      "theme": "cicd-gitlab",
+      "score": 70,
+      "dynamicTheme": "migrations-plateformes-dev"
+    },
+    {
+      "id": "b48e4b0df7f3",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "excerpt": "Hey all! For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+      "summary": "Un simulateur de l'aéroport de San Francisco, avec avions et contrôle aérien en temps réel, fonctionne dans un navigateur.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "simulation-real-time"
+    },
+    {
+      "id": "a13d283d3b40",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T20:07:37.000Z",
+      "excerpt": "",
+      "summary": "Gmail supprime la fonctionnalité 'Envoyer en tant que' en janvier 2027, impactant les solutions de routage email comme Cloudflare.",
+      "theme": "ccaas-genesys",
+      "score": 85,
+      "dynamicTheme": "evolutions-gmail-api"
+    },
+    {
+      "id": "1d21ac61bcaa",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-28T17:12:25.000Z",
+      "excerpt": "",
+      "summary": "Richard Feynman décrit le 'Computer Disease' : une dépendance excessive aux outils informatiques au détriment de la compréhension profonde.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "productivite-outils-informatiques"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Google bannit des comptes pour utilisation de l'IA Gemini, illustrant les risques de sécurité liés aux services cloud et aux politiques d'usage. Par ailleurs, des systèmes PA vulnérables diffusent de la musique piratée, soulignant l'importance des audits de sécurité dans les infrastructures critiques.",
+      "topArticles": [
+        "df7354f9899b",
+        "fd87a235be2d",
+        "0829d1a275d8"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Trois nouvelles versions nightly du Collector OpenTelemetry (v0.167.0) sont publiées, avec des binaires pour le builder et l'opampsupervisor, indiquant une accélération des mises à jour et une intégration renforcée des outils d'observabilité.",
+      "topArticles": [
+        "3afcdea75c7a",
+        "cc2c75bcf930",
+        "241bba99d1c2"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "Plus de 50% des sites WordPress utilisent des versions PHP obsolètes et non sécurisées, un rappel critique pour les SRE sur la gestion des dépendances et la maintenance des environnements. Par ailleurs, les agents IA LangChain4j optimisent le diagnostic des problèmes mémoire JVM.",
+      "topArticles": [
+        "edd9dddfc534",
+        "31666ed83527",
+        "90cf12ea0c37"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Google Antigravity ACP avec 'custom-agent' consomme 4 fois plus de quota par token, un signal d'alerte pour les coûts opérationnels des solutions IA dans les centres de contact. Les agents IA deviennent un levier majeur mais aussi un poste de dépense critique.",
+      "topArticles": [
+        "319c1a171324"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Domes propose des outils open source pour déployer des applications Kubernetes de manière simplifiée et sécurisée, reflétant l'évolution des solutions de gestion de clusters vers plus d'ergonomie et de sécurité intégrée.",
+      "topArticles": [
+        "75982e58d457"
+      ]
+    },
+    {
+      "id": "ccaas-genesys",
+      "label": "CCaaS — Genesys Cloud",
+      "trend": "Gmail supprime la fonctionnalité 'Envoyer en tant que' en janvier 2027, impactant les solutions de routage email comme Genesys Cloud, nécessitant une adaptation des workflows de communication.",
+      "topArticles": [
+        "a13d283d3b40"
+      ]
+    },
+    {
+      "id": "cicd-gitlab",
+      "label": "CI/CD — GitLab CI",
+      "trend": "PocketBase quitte GitHub pour GitLab, un mouvement qui pourrait influencer les stratégies de migration et de gestion des repositories pour les équipes DevOps utilisant GitLab CI.",
+      "topArticles": [
+        "7e44fa4e8d4d"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "Le dépôt 'Hacker Laws' compile des principes clés pour les développeurs, incluant des bonnes pratiques pour les outils de build et de gestion de dépendances, utile pour standardiser les workflows CI/CD.",
+      "topArticles": [
+        "ec691164b8a0"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures",
+      "trend": "Plusieurs composants critiques de l'écosystème OpenTelemetry (Collector, builder, opampsupervisor) publient des versions nightly avec des binaires pour la branche principale, reflétant une accélération des mises à jour non stabilisées dans l'observabilité.",
+      "topArticles": [
+        "3afcdea75c7a",
+        "cc2c75bcf930",
+        "241bba99d1c2"
+      ]
+    },
+    {
+      "id": "securite-cloud-governance",
+      "label": "Sécurité et gouvernance cloud",
+      "trend": "Un cas concret de bannissement de compte Google lié à l'utilisation de l'IA Gemini souligne les risques de gouvernance des services cloud face à des politiques d'usage strictes, impactant l'accès aux ressources pour les utilisateurs.",
+      "topArticles": [
+        "df7354f9899b"
+      ]
+    },
+    {
+      "id": "securite-authentification",
+      "label": "Authentification et sécurité",
+      "trend": "Une proposition de partage de code 2FA unique pour les familles simplifie la gestion des accès tout en soulevant des questions sur la centralisation des risques de sécurité et la perte d'accès unique.",
+      "topArticles": [
+        "0829d1a275d8"
+      ]
+    },
+    {
+      "id": "kubernetes-deploiement-sec",
+      "label": "Déploiement Kubernetes sécurisé",
+      "trend": "Domes propose des outils open source pour déployer des applications Kubernetes de manière simplifiée et sécurisée, répondant aux besoins croissants de standardisation des déploiements dans les environnements cloud.",
+      "topArticles": [
+        "75982e58d457"
+      ]
+    },
+    {
+      "id": "securite-legacy-php",
+      "label": "Sécurité des legacy PHP",
+      "trend": "Plus de 50% des sites WordPress utilisent des versions PHP obsolètes et non sécurisées depuis janvier 2024, posant un risque majeur pour la sécurité des infrastructures web et des plateformes hébergées.",
+      "topArticles": [
+        "edd9dddfc534"
+      ]
+    },
+    {
+      "id": "diagnostic-jvm-ia",
+      "label": "Diagnostic JVM assisté par IA",
+      "trend": "L'intégration d'agents IA (LangChain4j) dans le diagnostic des problèmes mémoire JVM permet d'accélérer l'analyse des heap dumps et des logs GC, réduisant les temps d'arrêt et améliorant la résilience des applications Java.",
+      "topArticles": [
+        "31666ed83527"
+      ]
+    },
+    {
+      "id": "optimisation-ia-inference",
+      "label": "Optimisation des modèles IA",
+      "trend": "Les modèles IA peuvent fonctionner en INT8 sans perte de précision, réduisant significativement les coûts de calcul et la consommation énergétique, une avancée clé pour les déploiements à grande échelle.",
+      "topArticles": [
+        "21aab46584fa"
+      ]
+    },
+    {
+      "id": "calcul-scientifique-precision",
+      "label": "Calcul scientifique et précision",
+      "trend": "Les nombres positifs (Posit Arithmetic) émergent comme une alternative aux flottants IEEE, offrant une meilleure précision et performance pour les calculs scientifiques, avec des implications pour les infrastructures de calcul intensif.",
+      "topArticles": [
+        "90cf12ea0c37"
+      ]
+    },
+    {
+      "id": "migrations-plateformes-dev",
+      "label": "Migrations de plateformes de développement",
+      "trend": "PocketBase quitte GitHub pour GitLab, illustrant une tendance croissante des projets open source à migrer vers des plateformes alternatives pour des raisons de contrôle, de coût ou de philosophie.",
+      "topArticles": [
+        "7e44fa4e8d4d"
+      ]
+    },
+    {
+      "id": "evolutions-gmail-api",
+      "label": "Évolutions des APIs email",
+      "trend": "La suppression de la fonctionnalité 'Envoyer en tant que' dans Gmail en janvier 2027 impacte les solutions de routage email tierces, forçant les utilisateurs à adapter leurs workflows et intégrations.",
+      "topArticles": [
+        "a13d283d3b40"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 25,
+    "promptTokens": 8214,
+    "completionTokens": 4183,
+    "estimatedCostEur": 0.003820392
+  }
+}
