@@ -1,0 +1,864 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T20:08:28.189Z",
+  "window": {
+    "from": "2026-11-29T20:08:28.189Z",
+    "to": "2026-11-30T20:08:28.189Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 26
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 1
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 10
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 1
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 1
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 1
+    }
+  ],
+  "articles": [
+    {
+      "id": "9e4c0a3ae723",
+      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T19:38:04.000Z",
+      "excerpt": "",
+      "summary": "Des algorithmes quantiques quasi-polynomiaux résolvent des problèmes de réseaux avec une complexité inédite.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "quantum-computing"
+    },
+    {
+      "id": "2ba39c3b3c97",
+      "title": "AWS Interconnect - last mile is now generally available with AT&T",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-30T19:30:00.000Z",
+      "excerpt": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge devices is encrypted with MACsec by default. You can scale bandwidth from 1 Gbps to 100 Gbps on demand in the AWS Management Console. In June, AT&T launched support for AWS Interconnect - last mile in gated preview and adopted the open specification that powers the service. AT&T now joins Lumen in general availability, with Megaport and Equinix available in preview. Interconnect - last mile connections with AT&T are available through the Northern Virginia metro, with San Jose following by the end of December 2026. You can create connections from the AWS Management Console or the AT&T portal, or using AWS CLI , or AWS Interconnect API . For pricing, see AWS Interconnect - last mile pricing . To learn more, see the AWS Interconnect - last mile documentation .",
+      "summary": "AWS Interconnect - last mile avec AT&T est désormais disponible, offrant des connexions privées et résilientes jusqu'à 100 Gbps avec chiffrement MACsec et SLA 99.99%.",
+      "theme": "ccaa-aws-connect",
+      "score": 90,
+      "dynamicTheme": "connectivite-reseau"
+    },
+    {
+      "id": "1a5d51e8d2b7",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T19:18:14.000Z",
+      "excerpt": "",
+      "summary": "Device propose un DAW open-source gratuit multiplateforme pour créer, mixer et produire de la musique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "outils-open-source"
+    },
+    {
+      "id": "5875e877125f",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T19:15:22.000Z",
+      "excerpt": "",
+      "summary": "Le développeur de Heretic, Philip Emanuel Weidmann, est décédé, impactant potentiellement le projet open source.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "actualite-developpeurs"
+    },
+    {
+      "id": "60f2d6dce4a9",
+      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T18:56:37.000Z",
+      "excerpt": "",
+      "summary": "Netflix utilise GlowNet pour transformer des médias bas de gamme en HDR de qualité production.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "media-streaming"
+    },
+    {
+      "id": "a118596bf4df",
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T18:28:15.000Z",
+      "excerpt": "",
+      "summary": "Un smartphone moderne contient plus de transistors que tous les ordinateurs combinés en 1972.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "hardware-innovation"
+    },
+    {
+      "id": "15d72e071d4d",
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T18:13:02.000Z",
+      "excerpt": "",
+      "summary": "British Airways a subi une panne WiFi due à un certificat SSL expiré depuis 4 jours.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-infrastructure"
+    },
+    {
+      "id": "d835ef33487c",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T18:11:45.000Z",
+      "excerpt": "",
+      "summary": "DoorDash réduit de 98% les coûts de recherche par LLM sans perte de précision.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "optimisation-ia"
+    },
+    {
+      "id": "eb5ae951177a",
+      "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "url": "https://github.com/maam00/fujikit",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T18:08:05.000Z",
+      "excerpt": "",
+      "summary": "FujiKit fournit une spécification open-source et des outils Swift/CLI pour contrôler les appareils Fujifilm X-series.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "protocoles-embarques"
+    },
+    {
+      "id": "fc9ab689f078",
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "url": "https://gentable.ai/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T17:47:14.000Z",
+      "excerpt": "",
+      "summary": "Gentable.ai permet de comparer des modèles d'IA directement dans un tableur, simplifiant l'évaluation des performances.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "evaluation-ia"
+    },
+    {
+      "id": "05c0878cf3c2",
+      "title": "How we got RCE in ARTEX",
+      "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T17:30:06.000Z",
+      "excerpt": "",
+      "summary": "Une faille RCE dans ARTEX permet une exécution de code à distance via Go, exploitable sans authentification.",
+      "theme": "securite-supply-chain",
+      "score": 80
+    },
+    {
+      "id": "1ce9d49b2793",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T16:45:17.000Z",
+      "excerpt": "",
+      "summary": "Les *agent harnesses* simplifient le développement d'agents IA en structurant leur exécution et leur intégration.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "agents-ia"
+    },
+    {
+      "id": "74bd35bb1a96",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T15:52:05.000Z",
+      "excerpt": "",
+      "summary": "Les défenseurs cyber du secteur public US détectent des vulnérabilités via Mythos déployé dans AWS GovCloud.",
+      "theme": "securite-supply-chain",
+      "score": 70,
+      "dynamicTheme": "securite-publique"
+    },
+    {
+      "id": "a034944dd9a6",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T15:41:36.000Z",
+      "excerpt": "See also https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic... https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405",
+      "summary": "Anthropic révèle une avancée cryptanalytique majeure, bouleversant les standards de sécurité des modèles d'IA.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "cryptographie"
+    },
+    {
+      "id": "ed54879384b5",
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T15:30:16.000Z",
+      "excerpt": "",
+      "summary": "Un restaurant Waffle House en Géorgie réduit sa consommation énergétique de refroidissement de 40% grâce à un système de climatisation à base de sel.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "efficacite-energetique"
+    },
+    {
+      "id": "ad5e6275a344",
+      "title": "v1.13.11",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-11-30T15:11:05.000Z",
+      "excerpt": "SECURITY ADVISORIES: ssh connection for provisioners now uses bastion_host_key correctly instead of using the host_key as it did before. ( #4885 ) ❗ This change can be considered also a breaking change for those that use host_key and bastion configurations. Before this change host_key was used instead of bastion_host_key . If you are in a situation like that, you need to add the bastion_host_key configuration pointing to the same value as host_key . BUG FIXES: Downloading metadata of a provider from a network mirror now bounds the read bytes based on the received Content-Length header ( #4881 ) Interruption during backend configuration prompt now is handled correctly. ( #4755 ) Fix regression in provider configuration parallelization. ( #4877 ) Full Changelog : v1.13.10...v1.13.11",
+      "summary": "OpenTofu v1.13.11 corrige la sécurité des provisioners SSH et limite le téléchargement des métadonnées des providers.",
+      "theme": "iac-opentofu",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "1a297b214e9b",
+      "title": "The TV Mahjong Game: Straight and to the Point",
+      "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T15:06:39.000Z",
+      "excerpt": "",
+      "summary": "Un jeu de mahjong en ligne simplifié active un mode 'copine' pour une expérience accessible et inclusive.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "jeux-video"
+    },
+    {
+      "id": "d7459f1a9a05",
+      "title": "@grafana/plugin-compat@0.13.1",
+      "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.1",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-11-30T14:57:32.000Z",
+      "excerpt": "@grafana/plugin-compat@0.13.1",
+      "summary": "Mise à jour de compatibilité des plugins Grafana pour corriger des vulnérabilités critiques.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite"
+    },
+    {
+      "id": "7f8832c164c8",
+      "title": "v1.12.13",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.13",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-11-30T14:57:26.000Z",
+      "excerpt": "SECURITY ADVISORIES: Upgrade Go toolchain to 1.26.11 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. ( #4831 ) ssh connection for provisioners now uses bastion_host_key correctly instead of using the host_key as it did before. ( #4886 ) ❗ This change can be considered also a breaking change for those that use host_key and bastion configurations. Before this change host_key was used instead of bastion_host_key . If you are in a situation like that, you need to add the bastion_host_key configuration pointing to the same value as host_key . BUG FIXES: Downloading metadata of a provider from a network mirror now bounds the read bytes based on the received Content-Length header ( #4882 ) Fix regression in provider configuration parallelization. ( #4877 ) Full Changelog : v1.12.12...v1.12.13",
+      "summary": "OpenTofu v1.12.13 corrige une faille HTTP/1 et un bug de provisionnement SSH, avec un changement cassant pour bastion_host_key.",
+      "theme": "iac-opentofu",
+      "score": 88,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "e357eaaae9c8",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T13:35:52.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...",
+      "summary": "Anthropic annonce une pause de 3 mois sur les modèles IA pour évaluer les risques systémiques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "regulation-ia"
+    },
+    {
+      "id": "dbcf1a1dfa6b",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T13:15:32.000Z",
+      "excerpt": "",
+      "summary": "Le noyau Linux cache un throttling TCP non documenté, impactant les performances réseau des applications.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "reseau-linux"
+    },
+    {
+      "id": "aaf7a170ff7e",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T13:00:19.000Z",
+      "excerpt": "",
+      "summary": "Un développeur a créé un LLM dont les poids initiaux sont générés par du code écrit par Gemini 4.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "developpement-ia"
+    },
+    {
+      "id": "841567087b1e",
+      "title": "Show HN: Web app to practice piano from a MIDI file",
+      "url": "https://piano.alexitc.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T12:49:23.000Z",
+      "excerpt": "While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but never had the time, I tried AI to see how far I can go and I&#x27;m very happy with the result. This works by selecting a MIDI file as input, showing falling notes over a piano (like Synthesia but on the web). The most helpful feature is looping over a section which can be controlled by the piano itself (to restart the loop). This has been super helpful that I&#x27;m planning to add more shortcuts. The app includes a few experiments like a sight-reading practice mode, and a song library that reads a local folder of MIDI files and cover images. The main limitation is that Web MIDI needs Chrome. The UI also has too many controls. Links: - 90s Demo video: https:&#x2F;&#x2F;youtu.be&#x2F;PszlmVDgZvo - Source: https:&#x2F;&#x2F;github.com&#x2F;AlexITC&#x2F;piano-practice-app Feedback welcome. Edit: - Since I posted I got extra shortcuts not shown in the demo to deal with loops (UI now shows these). - I got great MIDI files for trying from https:&#x2F;&#x2F;www.mutopiaproject.org&#x2F; like the demo&#x27;ed \"Rondo Alla Turca by Mozart\", also tested \"Moonlight Sonata 1st movement by Beethoven\"",
+      "summary": "Application web gratuite pour s'entraîner au piano via des fichiers MIDI avec boucle et lecture locale, compatible Chrome uniquement.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "outils-musique"
+    },
+    {
+      "id": "454f4efeb323",
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T12:41:57.000Z",
+      "excerpt": "",
+      "summary": "AlexNot résout des problèmes d'ARC-AGI-1/2 uniquement par symboles, sans apprentissage classique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "intelligence-artificielle"
+    },
+    {
+      "id": "bb62c582697b",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T12:24:47.000Z",
+      "excerpt": "",
+      "summary": "Nvdriver propose un pilote Rust open-source pour GPU Nvidia, compatible Linux, sans dépendre du code propriétaire.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "pilotes-systeme"
+    },
+    {
+      "id": "eba37f589efb",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T12:15:41.000Z",
+      "excerpt": "",
+      "summary": "Roc 0.1.0 sort après huit ans de développement, un nouveau langage compilé fonctionnel.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "langages-programmation"
+    },
+    {
+      "id": "b757fa173122",
+      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+      "url": "https://github.com/0xSufi/fieldforge",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T12:05:44.000Z",
+      "excerpt": "",
+      "summary": "FieldForge ajoute une simulation EM GPU-first et un maillage automatisé dans KiCad pour l'open-source.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "simulation-electromagnetique"
+    },
+    {
+      "id": "1f88f7245dd5",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
+      "excerpt": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at large scale. Data protection controls that check whether a resource is still in use are enabled by default in Warn mode in every account. These controls read a resource's recent activity to tell whether your applications still use it. In Warn mode, a control reports a finding and the deployment continues. In Fail mode, the control stops the deployment before any resource changes. For example, if you remove an Amazon DynamoDB table that still receives traffic from your template, the change set that previews your deployment reports a finding that names the table and the issue. You see findings in the CloudFormation console, in the DescribeEvents API, and in cdk deploy output. To review the controls, open the Hooks page in the CloudFormation console or use the AWS CLI. You can enable or disable any control, and set each control to Warn or Fail. To apply the same settings across accounts, Regions, or your entire organization, use AWS CloudFormation StackSets. The controls check stack operations that run through CloudFormation, including deployments with AWS CDK and AWS Serverless Application Model (AWS SAM). To learn more, see Proactive controls in the AWS CloudFormation User Guide. The new proactive controls are available at no additional charge in all AWS Regions where CloudFormation is supported, except the AWS China Regions. See the AWS Region table.",
+      "summary": "AWS CloudFormation et CDK intègrent 88 contrôles proactifs gérés pour protéger les données et la continuité métier lors des déploiements.",
+      "theme": "ccaa-aws-connect",
+      "score": 75,
+      "dynamicTheme": "gestion-infrastructure-aws"
+    },
+    {
+      "id": "f5aee6a60fb2",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-30T03:49:48.000Z",
+      "excerpt": "",
+      "summary": "Les grilles de Sudoku ont une règle cachée : l'unicité des solutions influence leur difficulté.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "algorithmes"
+    },
+    {
+      "id": "86ed47076f3b",
+      "title": "SRE Weekly Issue #545",
+      "url": "https://sreweekly.com/sre-weekly-issue-545/",
+      "source": "sre-weekly",
+      "sourceName": "SRE Weekly (newsletter)",
+      "publishedAt": "2026-11-30T03:33:49.000Z",
+      "excerpt": "View on sreweekly.com A message from our sponsor, incident.io : Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io’s engineering team for an Extensions showcase. We&#8217;ll build a skill live, watch it run, and safely deploy. Register Now → Precautionary incidents give you a head start This one advocates for spinning up the incident machinery and standing by in certain rare, risky scenarios. Brent Chapman What is Incident Rust? What happens when we&#8217;re rusty at incident response? What can you do about it? Joe Mckevitt &mdash; Uptime Labs Traffic mix matters This piece focuses on just a single sentence from the Microsoft 365 outage report to highlight the importance of accurate load tests. Marc Brooker Common reverberations of introducing AI This post is about what actually happens once the technological change is in place. I keep rereading that 6-item list at the start. John Allspaw &mdash; Adaptive Capacity Labs The three-layer GKE network mystery Whoa, this is one heck of a debugging story! It goes deep in the networking stack and involves correlating simultaneous packet captures to uncover three bugs that conspired. Akash Thakur &mdash; Google From human-in-the-loop to institution-in-the-loop: Why resilience depends on systems, not supervision &#8211; Express Computer Having a human present and having actual oversight are two very different things, and most organizations have only the first. Express Computer We Rolled Back the Bug&#8230; And the Rollback Broke Everything We hadn&#8217;t gone back in time, we&#8217;d built a third version of our system. Old code, new database, and half-finished payments in between. A rollback isn&#8217;t an Undo button. It&#8217;s just another deploy, with older code. RazzBugg Probing DNS at Cloudflare A change isn&#8217;t out until it&#8217;s out and verified . We needed to figure out a way to test DNS the way customers experience it: constantly, from every data ",
+      "summary": "Préparer des incidents préventifs, tester les charges et surveiller les effets de l'IA améliorent la résilience des systèmes.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "pratiques-sre"
+    },
+    {
+      "id": "e216c0804c58",
+      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-30T02:51:00.000Z",
+      "excerpt": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the changes that matter in meetings you missed or threads you weren't on. With Quick keeping you up to date, knowledge workers and leaders can spend less time tracking changes and more time taking action. Quick starts from what it already knows about your projects and priorities, finds the changes that matter across your email, meetings, chat, documents, dashboards, and news, and prepares the follow-up in your style. It also decides how urgent each update is: when new pricing is posted, it can revise the proposal you promised your team and send you a phone notification if it can't wait, while less urgent work waits in Quick or your Feed. It works from day one with no setup for users, within the permissions your company already has, and it shows its sources and sends nothing without your approval. The preview is available in all AWS Regions where AWS Quick is available. To request access, administrators can register here or contact their AWS account team. To learn more, see the AWS Quick product page .",
+      "summary": "AWS Quick détecte automatiquement les changements pertinents dans vos outils et les suit comme vous le feriez, sans configuration.",
+      "theme": "ccaa-aws-connect",
+      "score": 70,
+      "dynamicTheme": "automatisation-aws"
+    },
+    {
+      "id": "12b069a9b009",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202611300212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202611300212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-30T02:12:56.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite"
+    },
+    {
+      "id": "f03f449a7571",
+      "title": "cmd/builder/v0.167.0-nightly.202611300212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202611300212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-30T02:12:56.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite"
+    },
+    {
+      "id": "7e77ce91cd00",
+      "title": "v0.167.0-nightly.202611300212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202611300212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-11-30T02:12:45.000Z",
+      "excerpt": "v0.167.0-nightly.202611300212: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour et corrections.",
+      "theme": "observabilite",
+      "score": 82,
+      "dynamicTheme": "observabilite"
+    },
+    {
+      "id": "44902751c67a",
+      "title": "New features for AWS Quick include Kiro integration and a shared license",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-30T00:58:00.000Z",
+      "excerpt": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again. For example, an operations lead can research a reporting gap in Quick. Quick turns that research into a task brief and starts a Kiro session on their computer. They can run several Kiro sessions at once and steer each one from Quick. When Kiro has a question, Quick drafts an answer, and Kiro asks for approval before any action its permission settings don't allow. The shared license extends Kiro credit pooling to Quick. Each $20-per-month Kiro seat adds 500 monthly credits to a pool shared within your AWS account and Region. Administrators set credit limits in the Kiro console, and a Quick dashboard shows usage for both. This will be available in the following AWS Regions: US East (N. Virginia), and Europe (Frankfurt). The shared license is available to new Quick customers whose AWS accounts use IAM Identity Center, and to customers already using Kiro credit pooling. To request access to preview, administrators can register here . To learn more, see Coding agents in the AWS Quick User Guide.",
+      "summary": "AWS Quick intègre Kiro pour automatiser les tâches et partage les crédits Kiro entre utilisateurs via une licence commune.",
+      "theme": "ccaa-aws-connect",
+      "score": 65,
+      "dynamicTheme": "automatisation-aws"
+    },
+    {
+      "id": "b05e4983c371",
+      "title": "How to verify your GitLab Duo Agent Platform sandbox rules",
+      "url": "https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/",
+      "source": "gitlab",
+      "sourceName": "GitLab (about.gitlab.com)",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the filesystem can leak source code, tokens, or data, or pull in a malicious package, putting your projects and credentials at risk. GitLab Duo Agent Platform limits that risk with a remote execution sandbox. The sandbox restricts network and filesystem access for flows that run on a GitLab Runner to a fixed baseline plus the domains you approve. In this article, you'll learn which agent-config.yml settings change what the sandbox enforces, and how to test the sandbox with a flow that prints its own evidence. The challenge: Sandbox rules are easy to get wrong Top-level group owners (or instance administrators on GitLab Self-Managed) set the baseline, and projects can extend it with a configuration file. The rules are simple to state and easy to get wrong. Does a project's allowlist apply, or is it ignored? Does a denylist entry beat a recommended domain? What changes between flexible and strict mode? GitLab's own security analysis of AI agent sandboxes makes a related point: Every service on an allowlist adds to what a workload can reach because an agent that takes over one of those services borrows its connectivity. So the practical next step is to check what your allowlist does. How the sandbox works The sandbox uses Anthropic Sandbox Runtime (SRT) to wrap each flow run. It enforces two sets of rules: Network: Every request is intercepted and checked against allowed domains. Four destinations are always allowed: localhost , host.docker.internal , your GitLab instance domain, and the Duo Workflow Service. Filesystem: The flow can write to the working directory and /tmp . Reads of ~/.ssh are blocked, and the sandbox's own settings directory is protected. The sandbox applies when the image includes SRT, the session runs on a runner, and the job can create user and mount namespaces. If one of those conditions fails, the flow sti",
+      "summary": "GitLab Duo Agent Platform restreint l'accès réseau et système des agents IA via un sandbox configurable pour limiter les risques de fuites ou d'attaques.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "securite-agents-ia"
+    },
+    {
+      "id": "b4a75c28a646",
+      "title": "From ChatMemory to the Session API in Spring AI 2.1",
+      "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "Spring AI: Session API | Migrating to Session Memory | Demo With Spring AI 2.1, the ChatMemory API, its repositories and the MessageChatMemoryAdvisor are deprecated, and they will be removed in Spring AI 3.0.0. The deprecated types keep working until then. Their replacement is the Session API , which records a conversation as an append-only event log and builds the model's context from a view of that log. We introduced the Session API in April as a Spring AI Community project . It is now part of Spring AI, and the move introduced several API and behaviour changes. In this article we migrate a small chat application from ChatMemory to session memory, look at context compaction and recall, and go through the behaviour changes to check before switching. If you already use the community project, see Migrating from the Community Project . 💡 Demo : The spring-ai-chat-memory-to-session-demo project runs the same conversation with ChatMemory and with session memory. The output quoted in this article is from live runs of it. From a Message List to an Event Log ChatMemory stores a list of messages for each conversation id, and MessageWindowChatMemory limits the size of this list by discarding the oldest messages. Once discarded, a message is no longer available to the model or to the application. In addition, because MessageChatMemoryAdvisor runs outside the tool calling loop, the intermediate tool calls and their results are not recorded. With the Session API we wanted to address a broader problem than conversation memory: state management for agent harnesses. It is a general-purpose state API, in which a session is an append-only log of SessionEvent s with an extensible set of event types. A harness, such as a ChatClient with the session advisors, keeps no state of its own between calls, because its state is in the session. Conversation memory is the first application of this abstraction, and the subject of this article. The key idea is that the session is not the model's ",
+      "summary": "Spring AI 2.1 remplace ChatMemory par la Session API, un journal d'événements immuable pour gérer les contextes de conversation.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "frameworks-ia"
+    },
+    {
+      "id": "03bf83ea5cd1",
+      "title": "JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up",
+      "url": "https://inside.java/2026/11/30/quality-heads-up/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "jlink strip-debug plugin now omits external native debug files from input modules.",
+      "summary": "JDK 28 supprime les symboles de débogage externes via jlink, optimisant les modules de livraison.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "outils-developpement-java"
+    },
+    {
+      "id": "ba7e4e05a7c0",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...",
+      "summary": "Deux astronomes amateurs ont découvert un candidat naine planète via l'IA Claude, confirmant son potentiel scientifique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "astronomie-ia"
+    },
+    {
+      "id": "595ecc5724d4",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-11-29T23:31:48.000Z",
+      "excerpt": "",
+      "summary": "Cloudflare adopte le chiffrement post-quantique pour sécuriser les communications contre les attaques quantiques futures.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-post-quantique"
+    },
+    {
+      "id": "1e5774f63f21",
+      "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-29T23:19:00.000Z",
+      "excerpt": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content. Customers purchase premium products on the Amazon ECR Public Gallery , in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon Inspector and shows vulnerability findings on the gallery, so customers can review an image's security posture and trends from scan results before and after they buy. Customers can use IAM policies to control which principals in their account can pull premium images, and they can use Amazon ECR pull through cache to keep premium images in sync in their private registry. Publishers create a premium repository, push images to it, and associate it to one or more AWS Marketplace products. Amazon ECR Public verifies the customer's entitlement on every pull. Accounts can pull images only as long as they have an active subscription to a linked product. Publishers set pricing and offers, while AWS Marketplace handles the billing. Publishers can also link a premium repository to a free repository so that customers can compare the free and premium versions side by side on the Amazon ECR Public Gallery. Launch partners include Chainguard, Docker, ScaleOps, RapidFort, and Echo, which offer premium container images on the Amazon ECR Public Gallery today. To learn more, see Repository types in the Amazon ECR Public User Guide. For pricing, see Amazon ECR pricing . To search and browse premium content, visit the Amazon ECR Public Gallery .",
+      "summary": "Amazon ECR Public permet désormais d'acheter et de tirer des images conteneurs premium via AWS Marketplace directement dans le registre public.",
+      "theme": "ccaa-aws-connect",
+      "score": 70,
+      "dynamicTheme": "registres-conteneurs"
+    },
+    {
+      "id": "96fcb5faffff",
+      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-29T22:49:00.000Z",
+      "excerpt": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue. When a job runs, GDC records what the job read and produced, down to the column, as OpenLineage events in the catalog. The catalog combines these records into a dependency graph for your account, which you can explore in the AWS Glue console or retrieve through the GDC APIs. This means you can check what a change affects before making it and trace any result back to its source. You can also enable read-only catalog system tables for lineage to analyze pipeline history and trace data provenance using SQL with Iceberg-compatible analytics engines such as DuckDB and Amazon Athena. This capability is available in all AWS Regions where AWS Glue Data Catalog is available. To learn more, see the AWS Glue User Guide . To get started, use the AWS Management Console, AWS CLI, or AWS SDKs.",
+      "summary": "AWS Glue Data Catalog intègre désormais le suivi automatique des dépendances entre données et modèles IA pour simplifier la maintenance et le débogage des pipelines.",
+      "theme": null,
+      "score": null
+    },
+    {
+      "id": "579e9b109395",
+      "title": "AWS Certificate Manager announces Essentials and Pro plans",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-29T22:30:00.000Z",
+      "excerpt": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your organization's management account in the ACM console. With an ACM plan, you see public, private, and imported ACM certificates in one inventory, and you can act on ACM certificates in member accounts without signing in to each one. The inventory also shows where certificates are in use, from endpoint telemetry sent by AWS Workload Credentials Provider version 4.0.1 and later. The Pro plan adds certificates issued directly by AWS Private Certificate Authority (AWS Private CA), and actions on AWS Private CA certificate authorities and the certificates they issue. Public certificates you request through ACM now come at no additional charge, including the ones you export and run anywhere. ACM plans require AWS Organizations and have no minimum fees or upfront commitments. To learn more about plan features and pricing, see ACM pricing . ACM plans are available in all commercial AWS Regions where ACM is available. Endpoint telemetry from AWS Workload Credentials Provider is available in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Asia Pacific (Hong Kong), Asia Pacific (Malaysia), Asia Pacific (Mumbai), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Thailand), Asia Pacific (Tokyo), Europe (Frankfurt), Europe (Ireland), Europe (Spain), and Europe (Stockholm). You can log the provider's telemetry calls in AWS CloudTrail as data events. To learn more, see ACM plans in the AWS Certificate Manager User Guide .",
+      "summary": "AWS ACM propose deux plans (Essentials/Pro) pour gérer tous les certificats en multi-comptes depuis une seule console, sans frais supplémentaires ni engagement.",
+      "theme": "ccaa-aws-connect",
+      "score": 75,
+      "dynamicTheme": "gestion-certificats"
+    },
+    {
+      "id": "9e4a67de1632",
+      "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-29T21:00:00.000Z",
+      "excerpt": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced with AWS Glue 6.0. Graviton is available for both general-purpose and memory-optimized workers in every size. You can use them for your full range of workloads, from production ETL pipelines and hourly scheduled jobs to terabyte-scale batch processing and memory-intensive joins and aggregations. AWS Glue notebooks also run faster and cost less, so you can iterate quickly at a lower cost per session. To move an existing job, change its worker type. Your job logic stays the same. Starting with AWS Glue 6.1, Graviton is the default worker type, so new jobs save from their first run. Graviton workers are available on AWS Glue 6.0 and later in all AWS Commercial Regions, AWS GovCloud (US) Regions, and AWS China Regions. To get started, select a Graviton worker type when you create or update a job. To learn more, see AWS Glue worker types and AWS Glue pricing page.",
+      "summary": "AWS Glue propose désormais des workers Graviton, réduisant jusqu'à 34% les coûts tout en améliorant les performances des jobs Spark.",
+      "theme": "ccaa-aws-connect",
+      "score": 85,
+      "dynamicTheme": "optimisation-aws"
+    },
+    {
+      "id": "c3330b858bf8",
+      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-29T21:00:00.000Z",
+      "excerpt": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers with optimized auto-scaling. Compared with Glue 6.0 on its default x86 workers of the same size, existing pipelines finish up to 35% faster at up to 40% lower cost on Glue 6.1, with no changes to job logic. Glue 6.1 also upgrades the runtime to Apache Spark 4.1.3 and Python 3.14. Every Glue 6.1 job automatically sends OpenLineage-based lineage events to the AWS Glue Data Catalog for each table write. When a dashboard breaks, data engineers can trace the affected column back to its source, and they can see every downstream consumer before shipping a schema change. You can also publish lineage and job run metadata as read-only system tables in Apache Iceberg format on Amazon S3 Tables, and query them with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine. Platform administrators can use system tables to audit activity, monitor job health, and find the jobs that drive spend. Data engineers can now build each pipeline stage in SQL as an Iceberg materialized view. Glue 6.1 refreshes these views incrementally across projections, filters, inner joins, and aggregations such as SUM and COUNT, processing only the data that changed instead of recomputing the full result. For regulated teams, Glue 6.1 lets you register governance-approved user defined functions, custom catalogs, and credential providers, so approved code runs inside fine-grained access control jobs under AWS Lake Formation permissions. AWS Glue 6.1 is available in all AWS Commercial Regions, AWS GovCloud (US) Regions, and AWS China Regions. To get started, choose Glue 6.1 when you create a job in the AWS Glue console, Amazon SageMaker Unified Studio, the AWS CLI, API, or SDKs. To move existing jobs, use ",
+      "summary": "AWS Glue 6.1 réduit jusqu'à 40% les coûts, accélère les pipelines Spark et ajoute traçabilité et vues Iceberg incrémentales.",
+      "theme": "ccaa-aws-connect",
+      "score": 88,
+      "dynamicTheme": "optimisation-aws"
+    },
+    {
+      "id": "de81e8970fbe",
+      "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-11-29T20:18:00.000Z",
+      "excerpt": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With cost-optimized vector storage, Amazon OpenSearch Service lets you run trillion-scale vector workloads at more than 40x lower cost per vector than default settings. Agents run more queries and generate more data with every task they complete. Each conversation, tool result, and piece of retrieved content can become new vectors to store and search, so vector volume is growing from billions to hundreds of billions and beyond. Now with OpenSearch Service, you can search your entire corpus and still get fast, accurate results, without deleting data to control costs. Frequently searched data stays on the hot tier, and the rest stays searchable and writable on lower-cost storage. Cost-optimized vector storage combines several capabilities. With half_float, OpenSearch Service stores high-precision vectors in 50% less space than 32-bit float, and each writable warm (OI2) node can address 5x its local cache in data. Compact 1-bit codes with rescoring keep recall high, memory-optimized search loads only the parts of the index that searches use, and GPU-accelerated index builds speed up ingest. Cost-optimized vector storage is available in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (Ireland), Europe (London), Europe (Spain), Asia Pacific (Mumbai), Asia Pacific (Singapore), Asia Pacific (Sydney), and Asia Pacific (Tokyo). To get started, create a domain on OpenSearch 3.9 with OI2 instances. To learn more, see the Amazon OpenSearch Service homepage .",
+      "summary": "OpenSearch Service gère désormais des recherches vectorielles à l'échelle du trillion avec latence <25 ms et coût réduit de 40x.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "recherche-vectorielle"
+    }
+  ],
+  "themes": [
+    {
+      "id": "ccaa-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "AWS étend les fonctionnalités d'Amazon Connect et d'AWS avec des intégrations IA avancées (Contact Lens, Lex) et des outils de traçabilité des données (Glue Data Catalog). Les nouvelles offres de certificats (ACM Essentials/Pro) et les workers Graviton pour Glue visent à réduire les coûts et améliorer la résilience des plateformes CCaaS.",
+      "topArticles": [
+        "2ba39c3b3c97",
+        "c3330b858bf8",
+        "9e4a67de1632",
+        "1f88f7245dd5",
+        "579e9b109395"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs vulnérabilités critiques et avancées cryptanalytiques (Anthropic) impactent les chaînes d'approvisionnement logicielles. Les incidents comme l'expiration de certificats SSL (British Airways) et les corrections de sécurité dans OpenTofu soulignent l'importance des scans SBOM et des politiques d'admission strictes.",
+      "topArticles": [
+        "15d72e071d4d",
+        "595ecc5724d4",
+        "a034944dd9a6",
+        "05c0878cf3c2",
+        "74bd35bb1a96"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Les releases nightly du Collector OpenTelemetry et les mises à jour de compatibilité Grafana (plugin-compat) montrent une accélération des évolutions dans l'écosystème observabilité. OpenSearch Service annonce des capacités de recherche vectorielle à l'échelle du trillion, tandis que les versions nightly du Collector et de l'OpAMP Supervisor améliorent la collecte et l'agrégation des données.",
+      "topArticles": [
+        "d7459f1a9a05",
+        "7e77ce91cd00",
+        "12b069a9b009",
+        "f03f449a7571",
+        "de81e8970fbe"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "OpenTofu publie deux versions (v1.13.11 et v1.12.13) corrigeant des vulnérabilités critiques (SSH, HTTP/1) et des changements cassants (bastion_host_key). Ces mises à jour renforcent la sécurité des pipelines IaC et la compatibilité avec les registries, essentiel pour les SRE gérant des infrastructures multi-comptes.",
+      "topArticles": [
+        "ad5e6275a344",
+        "7f8832c164c8"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "JDK 28 introduit un plugin jlink pour filtrer les symboles de débogage externes, optimisant les modules de livraison. Spring AI 2.1 remplace ChatMemory par une Session API immuable, améliorant la gestion des contextes de conversation dans les applications Java.",
+      "topArticles": [
+        "03bf83ea5cd1",
+        "b4a75c28a646"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "GitLab Duo Agent Platform introduit un sandbox configurable pour limiter les risques de fuites ou d'attaques via les agents IA, reflétant une tendance forte vers la sécurisation des outils d'IA dans les environnements de contact center.",
+      "topArticles": [
+        "b05e4983c371"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité et monitoring",
+      "trend": "Le Collector OpenTelemetry voit plusieurs mises à jour nightly avec des corrections et améliorations pour les binaires. Les mises à jour de compatibilité des plugins Grafana visent à corriger des vulnérabilités critiques, renforçant la fiabilité des outils de monitoring.",
+      "topArticles": [
+        "d7459f1a9a05",
+        "7e77ce91cd00",
+        "12b069a9b009",
+        "f03f449a7571"
+      ]
+    },
+    {
+      "id": "optimisation-aws",
+      "label": "Optimisation sur AWS",
+      "trend": "AWS Glue réduit jusqu'à 40% les coûts avec des workers Graviton et des vues Iceberg incrémentales, tout en améliorant les performances. OpenSearch Service gère désormais des recherches vectorielles à l'échelle du trillion avec une latence inférieure à 25 ms et un coût réduit de 40x.",
+      "topArticles": [
+        "c3330b858bf8",
+        "9e4a67de1632"
+      ]
+    },
+    {
+      "id": "releases-majeures",
+      "label": "Releases et mises à jour majeures",
+      "trend": "OpenTofu corrige des vulnérabilités critiques dans ses provisioners SSH et limite le téléchargement des métadonnées des providers. Grafana met à jour ses plugins pour corriger des vulnérabilités critiques. AWS ACM propose deux plans (Essentials/Pro) pour une gestion centralisée des certificats multi-comptes.",
+      "topArticles": [
+        "ad5e6275a344",
+        "7f8832c164c8"
+      ]
+    },
+    {
+      "id": "quantum-computing",
+      "label": "Informatique quantique",
+      "trend": "Les algorithmes quantiques quasi-polynomiaux révolutionnent la résolution de problèmes de réseaux, avec des implications majeures pour la cryptographie et la sécurité. Une avancée cryptanalytique majeure d'Anthropic bouleverse les standards de sécurité des modèles d'IA, soulignant l'urgence d'adopter des solutions post-quantiques.",
+      "topArticles": [
+        "9e4c0a3ae723"
+      ]
+    },
+    {
+      "id": "connectivite-reseau",
+      "label": "Connectivité et réseaux",
+      "trend": "AWS étend ses solutions de connectivité privée avec AT&T, offrant des connexions jusqu'à 100 Gbps et un chiffrement MACsec pour des infrastructures résilientes. Un bug critique dans le noyau Linux révèle un throttling TCP non documenté, impactant les performances réseau des applications.",
+      "topArticles": [
+        "2ba39c3b3c97"
+      ]
+    },
+    {
+      "id": "securite-infrastructure",
+      "label": "Sécurité des infrastructures",
+      "trend": "British Airways subit une panne WiFi prolongée due à un certificat SSL expiré, illustrant les risques liés à la gestion des certificats. Une faille RCE dans ARTEX permet une exécution de code à distance via Go, exploitable sans authentification. Cloudflare adopte le chiffrement post-quantique pour anticiper les menaces futures.",
+      "topArticles": [
+        "15d72e071d4d"
+      ]
+    },
+    {
+      "id": "securite-agents-ia",
+      "label": "Sécurité des agents IA",
+      "trend": "GitLab Duo Agent Platform restreint l'accès réseau et système des agents IA via un sandbox configurable pour limiter les risques de fuites ou d'attaques. Les défenseurs cyber du secteur public US détectent des vulnérabilités via Mythos déployé dans AWS GovCloud.",
+      "topArticles": [
+        "b05e4983c371"
+      ]
+    },
+    {
+      "id": "outils-open-source",
+      "label": "Outils open source",
+      "trend": "FujiKit propose une spécification open-source et des outils Swift/CLI pour contrôler les appareils Fujifilm X-series. Nvdriver développe un pilote Rust open-source pour GPU Nvidia, compatible Linux, sans dépendre du code propriétaire. Roc 0.1.0 sort après huit ans de développement, un nouveau langage compilé fonctionnel.",
+      "topArticles": [
+        "1a5d51e8d2b7"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 48,
+    "promptTokens": 20092,
+    "completionTokens": 6665,
+    "estimatedCostEur": 0.007376007999999999
+  }
+}
