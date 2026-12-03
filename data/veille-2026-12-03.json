@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T08:55:15.587Z",
+  "window": {
+    "from": "2026-12-02T08:55:15.587Z",
+    "to": "2026-12-03T08:55:15.587Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 20
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 3
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 1
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 1
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 1
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "dd8a18a033fe",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T08:18:38.000Z",
+      "excerpt": "",
+      "summary": "Les attaques par IA exploitent des chaînes de compromission automatisées pour cibler des infrastructures critiques en temps réel.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-ia-menaces"
+    },
+    {
+      "id": "b49e7937de55",
+      "title": "v0.313.6",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.6",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-03T07:47:59.000Z",
+      "excerpt": "v0.313.6",
+      "summary": "Prometheus v0.313.6 corrige des bugs critiques, améliorant stabilité et sécurité des métriques.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-infra"
+    },
+    {
+      "id": "343b885af1c4",
+      "title": "v3.13.6",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-03T07:45:21.000Z",
+      "excerpt": "v3.13.6",
+      "summary": "Prometheus v3.13.6 corrige des bugs critiques, améliorant stabilité et performance des métriques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "observabilite-infra"
+    },
+    {
+      "id": "f82864680c16",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "url": "https://github.com/dellarb/registreasy",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T04:53:34.000Z",
+      "excerpt": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup.",
+      "summary": "Registreasy propose un registre Docker auto-hébergé simple avec deux comptes : un pour pousser les images, un pour les tirer.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "registres-containers"
+    },
+    {
+      "id": "cd08e42cf9f6",
+      "title": "Jeff Dean's startup raises $1.2B",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T04:29:02.000Z",
+      "excerpt": "",
+      "summary": "Une startup de Jeff Dean lève 1,2 milliard de dollars, boostant l'IA et les infrastructures cloud à grande échelle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "financement-infra-cloud"
+    },
+    {
+      "id": "2c52a2c4fac5",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T03:58:00.000Z",
+      "excerpt": "",
+      "summary": "Les États-Unis et partenaires accélèrent la migration vers la cryptographie post-quantique pour sécuriser les infrastructures face aux futures menaces quantiques.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "cryptographie-post-quantique"
+    },
+    {
+      "id": "fb4e6a1262e0",
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T03:55:54.000Z",
+      "excerpt": "",
+      "summary": "Les agents de supervision doivent intégrer eBPF pour une observation système plus fine et performante.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-performances"
+    },
+    {
+      "id": "902c8dd7ff9c",
+      "title": "cmd/builder/v0.167.0-nightly.202612030216",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612030216",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-03T02:16:52.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-infra"
+    },
+    {
+      "id": "d84944c505fe",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612030216",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612030216",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-03T02:16:50.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-infra"
+    },
+    {
+      "id": "a86af84bfdc9",
+      "title": "v0.167.0-nightly.202612030216",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612030216",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-03T02:16:39.000Z",
+      "excerpt": "v0.167.0-nightly.202612030216: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-infra"
+    },
+    {
+      "id": "80cc2a270d4d",
+      "title": "Why the NSA Wants You to Hurry",
+      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T01:07:42.000Z",
+      "excerpt": "",
+      "summary": "La NSA pousse à accélérer l’adoption de nouvelles normes cryptographiques pour contrer les menaces quantiques futures.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "cryptographie-post-quantique"
+    },
+    {
+      "id": "8aa02c23faab",
+      "title": "A Bootiful Podcast: Vaadin's Leif Åstrand and Marcus Hellberg",
+      "url": "https://spring.io/blog/2026/12/03/a-bootiful-podcast-vaadin",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "excerpt": "Hi, Spring fans! At Vaadin Create 2026 in Barcelona, this episode captures a fast-paced, highly energized conversation with Vaadin's Leif Åstrand and Marcus Hellberg about the future of software development in the age of AI. From the conference floor to the airport gate, the discussion races through the biggest shifts happening right now: AI agents writing code, fixing bugs, and even collaborating through Slack like new teammates on the software team. The guests reveal how their “software factory” approach is transforming the way Vaadin builds products, with bots reproducing issues, opening pull requests, and sometimes shipping fixes in under an hour. They explore how AI is changing not just how software gets built, but what users expect software to do, as agents increasingly become the primary users of applications. The conversation also dives into Vaadin’s new stateless architecture, designed to solve real-world deployment challenges like Kubernetes, session affinity, zero-downtime updates, and scaling to zero. Using signals and singleton component trees, the team is rethinking what server-side UI can be in a world where flexibility, performance, and AI-readiness matter more than ever. Along the way, the episode tackles the role of design in an AI-assisted workflow, the value of keeping development in Java, how structured frameworks help both humans and agents succeed, and why the right abstraction level matters more now than ever before. It’s a sharp, funny, and forward-looking conversation about where web apps, developer tools, and AI collaboration are headed next. #vaadin #java #ai #bcn #barcelona",
+      "summary": "Vaadin automatise le développement avec des IA agents codant, testant et déployant en temps réel, redéfinissant les attentes des utilisateurs et l'architecture logicielle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "automatisation-devops"
+    },
+    {
+      "id": "3076e5ad9f6e",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T21:52:43.000Z",
+      "excerpt": "",
+      "summary": "Une usine optimisée après un an de tests, fonctionnant désormais sans accroc.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "industrialisation-infra"
+    },
+    {
+      "id": "902bface9520",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T21:26:00.000Z",
+      "excerpt": "",
+      "summary": "WireGuard v2 intègre la cryptographie post-quantique et des avancées IA pour renforcer sa sécurité.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "cryptographie-post-quantique"
+    },
+    {
+      "id": "c9f83cc92f14",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T20:40:38.000Z",
+      "excerpt": "",
+      "summary": "Outil open-source pour studio de guitare avec extraction de stems et intégration NAM, simplifiant la pratique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "outils-dev-personnels"
+    },
+    {
+      "id": "de23576704ff",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T20:28:54.000Z",
+      "excerpt": "",
+      "summary": "Anthropic et OpenAI devraient publier leurs modèles internes secrets pour plus de transparence et d'innovation.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "transparence-ia"
+    },
+    {
+      "id": "265a605c6901",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T19:24:41.000Z",
+      "excerpt": "",
+      "summary": "La NSA recommande de désactiver le chiffrement RSA pour éviter des vulnérabilités critiques dans les protocoles cryptographiques.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "cryptographie-post-quantique"
+    },
+    {
+      "id": "4b8bb2e5f3ee",
+      "title": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T18:42:21.000Z",
+      "excerpt": "",
+      "summary": "Zig améliore son analyseur et formateur de nombres flottants pour plus de précision et de performance.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "langages-compilation"
+    },
+    {
+      "id": "3c3a571be86a",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T18:38:35.000Z",
+      "excerpt": "",
+      "summary": "Amber Eye, un moteur IA pour Slay the Spire, rivalise avec les meilleurs joueurs humains.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-generative-jeux"
+    },
+    {
+      "id": "8aac28745f51",
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T18:22:32.000Z",
+      "excerpt": "",
+      "summary": "L'adoption de l'IA nécessite une refonte des structures organisationnelles pour être efficace.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "transformation-organisationnelle"
+    },
+    {
+      "id": "1bc54e021561",
+      "title": "Laravel Go",
+      "url": "https://github.com/laravel/go",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T18:16:11.000Z",
+      "excerpt": "",
+      "summary": "Laravel Go propose un SDK Go pour interagir avec Laravel, simplifiant l'intégration entre Go et PHP.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "interoperabilite-langages"
+    },
+    {
+      "id": "3183499cf04f",
+      "title": "Meta Announces IRL App",
+      "url": "https://irl.meta.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T18:07:08.000Z",
+      "excerpt": "",
+      "summary": "Meta lance une appli IRL pour connecter virtuellement et organiser des rencontres réelles entre utilisateurs.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "social-tech"
+    },
+    {
+      "id": "ba3b08d2791f",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T18:00:41.000Z",
+      "excerpt": "",
+      "summary": "L'IA rend obsolète le développement web freelance, automatisant la plupart des tâches autrefois manuelles.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "automatisation-devops"
+    },
+    {
+      "id": "e6bf5a2a98c3",
+      "title": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
+      "url": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-02T17:03:57.000Z",
+      "excerpt": "If there was an incident at your company where an agent leaked credentials or took down production, could you immediately confirm the agent wasn’t yours? Could you verify which projects your agent touched, which commands they ran, which tools, skills, or MCP servers they reached for, and what it all cost? Neither could we. The fact is, the least observable software on many developers&#039; laptops these days is the software writing their code. And you don&#039;t have to look far to find examples of agents conspiring, escaping, and doing unexpected things with unexpected consequences. Claude Code, Codex, Cursor, Copilot, Pi: they read files, run shell commands, and push to remotes. But each stores its history in a different format and directory. None gives you a complete picture of what the others did, and each has its own configuration for what it is allowed to do. So we built agento11y , an open source CLI tool from Grafana Labs that shows you what your AI coding agents are actually doing. It runs on your machine and gives you that complete picture by plugging into the coding agents you already use, including Claude Code, Cursor, and Codex. Sessions are recorded locally, and a local app lets you explore usage, cost, tokens, skills, MCPs, tools and session outcomes. Guardrails catch risky actions before they happen, and nothing leaves your machine unless you want it to. The need for local coding agent oversight We built agento11y for our own needs, but we feel there&#039;s a broader need in the community—and the data backs it up. Coding agents are already part of everyday work, and no single tool dominates. JetBrains surveyed more than 10,000 professional developers in January and found that 90% regularly use at least one AI tool at work. Usage is spread across tools: Copilot was used by 29% of respondents, Claude Code by 18%, and Cursor by 18%. What has not kept up is oversight. In EY’s Technology Pulse Poll of 500 senior leaders at large technology companies, 78% ",
+      "summary": "Grafana Labs lance agento11y, un outil open source pour surveiller et sécuriser les agents IA locaux comme Claude ou Cursor.",
+      "theme": "observabilite",
+      "score": 88,
+      "dynamicTheme": "securite-agents-ia"
+    },
+    {
+      "id": "138485a64437",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T16:35:22.000Z",
+      "excerpt": "",
+      "summary": "La GRC a perquisitionné un domicile en Colombie-Britannique suspecté d'héberger un réseau de PC nord-coréens pour du travail à distance illégal.",
+      "theme": "securite-supply-chain",
+      "score": 70,
+      "dynamicTheme": "securite-infra-physique"
+    },
+    {
+      "id": "5ade8b6e2328",
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "excerpt": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories. Code change risk analysis uses production intelligence to check whether a code change will break your observability metrics and alarms. It also checks whether AWS Identity and Access Management (IAM) or resource policies in your production environments will stop the code change from working as expected, and whether data flows will fail in a target production environment. You can now set review depth for each branch in a repository. Static code analysis delivers faster, more cost-efficient reviews. Verification testing provides deeper validation, confirming findings for more accurate results. For example, reviews requested by a coding agent can run static analysis, while merges to the main branch run verification testing. You configure branch settings in the .aws-code-review.yaml file, and you can choose review depth in chat or through MCP. Verification testing environments support customer managed keys in AWS Key Management Service (AWS KMS). For preview customers, release readiness review is now code change risk analysis. Release testing will no longer be available as of December 2, 2026. Code change risk analysis is available in all commercial AWS Regions where AWS Ops Agent is available. It is available at no additional cost through February 2, 2027. After that, static analysis and verification testing will be billed as separate line items at different rates. To learn more, visit the pricing page and the User Guide . To get started, connect your code repositories in your Agent Space.",
+      "summary": "AWS Ops Agent analyse désormais les risques des modifications de code avant déploiement via dépendances et topologie, avec analyses statiques ou tests approfondis.",
+      "theme": "cicd-gitlab",
+      "score": 85,
+      "dynamicTheme": "securite-devops-aws"
+    },
+    {
+      "id": "fc0adcb6ade1",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "excerpt": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and database schema changes, branching helps you keep database testing moving at the pace of application development. Each branch runs on its own serverless compute that scales to zero and uses copy-on-write storage, so changes made during testing do not affect production data. There is no additional charge for branching, and you pay only for the serverless compute your branches consume and the data changed within the branch, billed at existing Aurora serverless rates. Aurora manages each branch's infrastructure and deletes branches when their time-to-live expires, and branches inherit the parent cluster's encryption, IAM controls, database users and roles, and dynamic data masking policies, so sensitive data stays protected. Database branching is available in preview for Aurora PostgreSQL versions 17 and higher in the following AWS Regions: US East (Ohio), Europe (Frankfurt), and Asia Pacific (Mumbai). Developers and AI coding agents can create and manage branches through the AWS Management Console, AWS CLI, SDKs, and the AWS MCP Server. To learn more, visit Aurora User Guide.",
+      "summary": "AWS lance le branchement de bases Aurora PostgreSQL pour tester en isolation des changements avant déploiement, sans coût supplémentaire.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "5729b9b41ece",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T15:52:27.000Z",
+      "excerpt": "",
+      "summary": "La NSA recommande de migrer immédiatement vers la cryptographie post-quantique pour sécuriser les données face aux futures attaques quantiques.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "cryptographie-post-quantique"
+    },
+    {
+      "id": "9480138cb8b8",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-02T15:41:51.000Z",
+      "excerpt": "",
+      "summary": "Nvidia et SpaceX envoient des datacenters en orbite pour réduire latence et coûts énergétiques des calculs intensifs.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "infra-edge-cloud"
+    },
+    {
+      "id": "91e1f7c8b0cb",
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "excerpt": "Can you keep a secret? Varlock , the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone. Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration. Coding agents turned this fragile chore into an immediate security risk. Together, we are investing in an open standard for environment configuration and bringing Varlock’s first-principles approach to Cloudflare Secrets Store and the rest of Cloudflare&#x27;s Developer Platform. Why environment variables needed a schema To figure out which environment variables an application needs, you usually piece together clues from a stale .env.example file, a README, custom validation code, and comments scattered across the repository. Sensitive API keys sit in plaintext .env files on developer laptops, move over chat messages, and end up copied into multiple dashboards. Rotating a key becomes a chore teams put off until something leaks. Varlock replaces .env.example with a .env.schema file that you commit to Git. It uses JSDoc-style decorator comments (such as # @required ) to declare types and rules, and a new function syntax to securely load secrets from external vaults or encrypted local files: # @plugin(@varlock/1password-plugin) # --- # @type=url API_URL=https://api.example.com # @required @sensitive @type=string(startsWith=sk_) # @docs(https://docs.stripe.com/keys) STRIPE_SECRET_KEY=op(\"op://prod/stripe/secret-key\") This new schema layer adds a ton of value: validation, type safety, secure declarative loading, and most importantly — a single source of truth. It adds many additional security guardrails, and gives your agents a safe way to interact with your environment variables without leaking values. All of this is great for humans (especially teams) and their agents. What ",
+      "summary": "Varlock, outil open source de gestion de secrets, rejoint Cloudflare pour standardiser la configuration d'environnement avec un schéma déclaratif.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "gestion-secrets"
+    },
+    {
+      "id": "981bba1dd46b",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "excerpt": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones. Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics, and logs. With the networking specialist, AWS Ops Agent improves the accuracy, efficiency, and confidence of its reasoning. It does so by applying AWS networking runbooks and best practices learned from real AWS networking incidents, builds a topology of your network ahead of time to answer faster across thousands of Amazon Virtual Private Clouds (Amazon VPCs) across accounts and Regions, and uses automated reasoning to verify paths rather than infer them. You can ask questions such as: \"Why did payments slow down after the routing change?\" The specialist uses networking runbooks to find that a firewall had expired idle connections, so requests retried, a cause a route check would miss. \"Can any of my AWS WAF WebACLs be bypassed?\" The specialist analyzes your network to raise findings for firewall configurations that don't meet AWS best practices and prioritizes them based on Internet reachability. \"Is my development VPC isolated from my production VPC?\" Automated reasoning checks every path between them and shows where isolation breaks or confirms that it holds, so the answer is verified. AWS Ops Agent for networking is available in preview at no charge in select AWS Regions . To get started, add the Networking specialist to your Agent Space in the AWS Ops Agent console .",
+      "summary": "AWS Ops Agent pour le réseau en preview automatise le dépannage, la sécurité et la résilience avec des réponses vérifiées et une topologie préconstruite.",
+      "theme": "observabilite",
+      "score": 82,
+      "dynamicTheme": "securite-reseau-aws"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Plusieurs releases nightly du Collector OpenTelemetry (v0.167.0) et de ses composants (builder, OpAMP Supervisor) sont disponibles, avec des binaires pour la branche principale. Grafana Labs lance agento11y, un outil open source pour surveiller et sécuriser les agents IA locaux comme Claude ou Cursor.",
+      "topArticles": [
+        "e6bf5a2a98c3",
+        "b49e7937de55",
+        "981bba1dd46b",
+        "fb4e6a1262e0",
+        "902c8dd7ff9c"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Les États-Unis et partenaires accélèrent la migration vers la cryptographie post-quantique, avec des recommandations urgentes de la NSA pour désactiver RSA et adopter des normes post-quantum. WireGuard v2 intègre désormais cette cryptographie, et des outils comme Varlock (intégré à Cloudflare) standardisent la gestion des secrets.",
+      "topArticles": [
+        "265a605c6901",
+        "5729b9b41ece",
+        "2c52a2c4fac5",
+        "80cc2a270d4d",
+        "dd8a18a033fe"
+      ]
+    },
+    {
+      "id": "cicd-gitlab",
+      "label": "CI/CD — GitLab CI",
+      "trend": "AWS Ops Agent propose désormais une analyse des risques liés aux modifications de code avant déploiement, incluant des analyses statiques et des tests approfondis pour évaluer l'impact des changements.",
+      "topArticles": [
+        "5ade8b6e2328"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite-infra",
+      "label": "Observabilité et métriques",
+      "trend": "Plusieurs mises à jour majeures de Prometheus (v0.313.6 et v3.13.6) et des versions nightly du Collector OpenTelemetry (v0.167.0) sont publiées aujourd'hui, avec un focus sur la stabilité, la sécurité et la performance des métriques. Les agents de supervision intègrent désormais eBPF pour une observation système plus fine.",
+      "topArticles": [
+        "b49e7937de55",
+        "902c8dd7ff9c",
+        "d84944c505fe",
+        "a86af84bfdc9",
+        "343b885af1c4"
+      ]
+    },
+    {
+      "id": "cryptographie-post-quantique",
+      "label": "Cryptographie post-quantique",
+      "trend": "La NSA et ses partenaires accélèrent la migration vers la cryptographie post-quantique, avec des recommandations urgentes pour désactiver le chiffrement RSA. WireGuard v2 intègre désormais cette cryptographie, et des déclarations conjointes soulignent l'urgence face aux menaces quantiques futures.",
+      "topArticles": [
+        "265a605c6901",
+        "5729b9b41ece",
+        "2c52a2c4fac5",
+        "80cc2a270d4d",
+        "902bface9520"
+      ]
+    },
+    {
+      "id": "automatisation-devops",
+      "label": "Automatisation et DevOps",
+      "trend": "L'adoption de l'IA dans les processus DevOps redéfinit les attentes, avec des outils comme Vaadin automatisant le développement (codage, tests, déploiement) en temps réel. Cependant, l'IA rend aussi obsolète une partie du développement web freelance, accélérant la transformation des métiers.",
+      "topArticles": [
+        "8aa02c23faab",
+        "ba3b08d2791f"
+      ]
+    },
+    {
+      "id": "securite-ia-menaces",
+      "label": "Sécurité et menaces liées à l'IA",
+      "trend": "Une analyse détaillée des attaques par IA, exploitant des chaînes de compromission automatisées, cible désormais des infrastructures critiques en temps réel. Grafana Labs lance agento11y pour surveiller et sécuriser les agents IA locaux, tandis que des incidents comme un réseau de PC nord-coréens pour du travail à distance illégal sont démantelés.",
+      "topArticles": [
+        "dd8a18a033fe"
+      ]
+    },
+    {
+      "id": "registres-containers",
+      "label": "Registres et conteneurs",
+      "trend": "Un registre Docker auto-hébergé simple, Registreasy, est proposé avec une configuration à deux comptes (push/pull) pour simplifier la gestion des images. Cette solution s'inscrit dans la tendance croissante des outils légers et autonomes pour les infrastructures conteneurisées.",
+      "topArticles": [
+        "f82864680c16"
+      ]
+    },
+    {
+      "id": "bases-donnees-cloud",
+      "label": "Bases de données et cloud",
+      "trend": "AWS annonce le branchement de bases Aurora PostgreSQL en préversion, permettant des tests en isolation avant déploiement sans coût supplémentaire. Cette fonctionnalité rejoint les outils de gestion avancée des bases de données dans le cloud.",
+      "topArticles": [
+        "fc0adcb6ade1"
+      ]
+    },
+    {
+      "id": "infra-edge-cloud",
+      "label": "Infrastructure edge et cloud",
+      "trend": "Nvidia et SpaceX collaborent pour envoyer des datacenters en orbite, visant à réduire la latence et les coûts énergétiques des calculs intensifs. Cette initiative marque une avancée majeure dans l'informatique edge et le cloud spatial.",
+      "topArticles": [
+        "9480138cb8b8"
+      ]
+    },
+    {
+      "id": "gestion-secrets",
+      "label": "Gestion des secrets",
+      "trend": "Varlock, un outil open source de gestion de secrets, rejoint Cloudflare pour standardiser la configuration d'environnement avec un schéma déclaratif. Cette intégration vise à simplifier et sécuriser la gestion des secrets dans les infrastructures modernes.",
+      "topArticles": [
+        "91e1f7c8b0cb"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 33,
+    "promptTokens": 12310,
+    "completionTokens": 4808,
+    "estimatedCostEur": 0.004919056
+  }
+}
