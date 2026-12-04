@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T15:50:08.862Z",
+  "window": {
+    "from": "2026-12-03T15:50:08.862Z",
+    "to": "2026-12-04T15:50:08.862Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 25
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 1
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 1
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 1
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 1
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "ca0a7fe17e30",
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T14:37:23.000Z",
+      "excerpt": "",
+      "summary": "Les 0,01 % les plus riches détiennent leur part de richesse la plus élevée aux États-Unis depuis 1929.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "economie-et-inegalites"
+    },
+    {
+      "id": "4f5bd0c1e552",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T13:52:04.000Z",
+      "excerpt": "",
+      "summary": "Les craintes d'OpenAI de manquer ses objectifs de revenus provoquent une chute des actions technologiques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "marches-et-investissements-tech"
+    },
+    {
+      "id": "89df08a5f6c2",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T13:35:38.000Z",
+      "excerpt": "",
+      "summary": "GCP a facturé 76 000 $ avec 10h de retard à cause d'une alerte IA Vertex déclenchée 20 min trop tard.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "facturation-cloud-et-gestion-des-couts"
+    },
+    {
+      "id": "c5cd353e3e39",
+      "title": "Why Aren't We Working Less?",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T13:21:58.000Z",
+      "excerpt": "",
+      "summary": "La productivité technologique n’a pas réduit la durée du travail malgré les gains d’efficacité.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "productivite-et-organisations-du-travail"
+    },
+    {
+      "id": "119c98c3b6ef",
+      "title": "OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo",
+      "url": "https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events/",
+      "source": "opentelemetry-blog",
+      "sourceName": "OpenTelemetry Blog",
+      "publishedAt": "2026-12-04T13:14:46.000Z",
+      "excerpt": "Getting code from a developer&rsquo;s editor into production means building it,&#10;testing it, deploying it, and then understanding how it behaves once it&rsquo;s&#10;running. Internal Developer Platforms (IDPs) promise a &ldquo;golden path&rdquo; through all&#10;of that, so developers can focus on business logic instead of wiring up tooling.&#10;Observability is one important step in that path as it helps to understand what&#10;your workloads are doing. But there are too many observability tools to choose&#10;from, too many components to wire together and too many dashboards to manage. So&#10;observability has become a platform problem.",
+      "summary": "OpenChoreo unifie le tracing distribué et les événements Kubernetes via OpenTelemetry pour simplifier l'observabilité dans les plateformes IDP.",
+      "theme": null,
+      "score": null,
+      "dynamicTheme": "observabilite-et-tracing-distribue"
+    },
+    {
+      "id": "8cea213a3eed",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T12:37:52.000Z",
+      "excerpt": "",
+      "summary": "Les banques américaines partagent les numéros de sécurité sociale avec des géants de la publicité comme Reddit et X.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-des-donnees-et-vie-privee"
+    },
+    {
+      "id": "c6c65620594d",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T11:50:20.000Z",
+      "excerpt": "",
+      "summary": "Got PQC propose des solutions post-quantum cryptography pour sécuriser les infrastructures face aux futures menaces quantiques.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "cryptographie-post-quantique"
+    },
+    {
+      "id": "8a932c0e64dc",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T09:34:13.000Z",
+      "excerpt": "",
+      "summary": "Le modèle acteur supprime les threads traditionnels, simplifiant la concurrence avec des unités légères et isolées.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-de-concurrence-et-systemes"
+    },
+    {
+      "id": "aee9a77e6c0c",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T09:15:31.000Z",
+      "excerpt": "",
+      "summary": "Un chercheur a failli exposer la clé privée d'une autorité de certification indienne, eMudhra, via une faille de sécurité.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-des-infrastructures-et-failles"
+    },
+    {
+      "id": "0f23977655c8",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T07:29:18.000Z",
+      "excerpt": "",
+      "summary": "Les erreurs coûteuses pour éviter la honte poussent les entreprises à investir massivement dans la prévention des incidents.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "gestion-des-risques-et-prevention-des-incidents"
+    },
+    {
+      "id": "f199246e9990",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "excerpt": "",
+      "summary": "L'IA générative crée une dette intellectuelle en automatisant des processus sans compréhension profonde des solutions.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-generative-et-dette-technique"
+    },
+    {
+      "id": "771c530a052e",
+      "title": "Future of Software Is Open Source",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T06:34:56.000Z",
+      "excerpt": "",
+      "summary": "L'open source domine l'avenir des logiciels, transformant leur développement et leur adoption à grande échelle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "open-source-et-futur-du-logiciel"
+    },
+    {
+      "id": "9cef87e0fc90",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T05:16:56.000Z",
+      "excerpt": "",
+      "summary": "Chrome renforce la sécurité des connexions HTTPS en limitant les certificats obsolètes et les vulnérabilités.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-des-connexions-web"
+    },
+    {
+      "id": "60fd698706f7",
+      "title": "Plain Text Accounting",
+      "url": "https://plaintextaccounting.org/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T04:29:23.000Z",
+      "excerpt": "",
+      "summary": "Plain Text Accounting simplifie la gestion financière avec des fichiers texte et des outils open source.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "comptabilite-et-gestion-financiere"
+    },
+    {
+      "id": "2a7b6cbaff9e",
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T04:17:06.000Z",
+      "excerpt": "",
+      "summary": "Memtest86+ v9.10 supporte désormais NUMA, optimisant les tests mémoire sur serveurs multi-sockets.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "tests-materiels-et-optimisation"
+    },
+    {
+      "id": "8b48e6790f3a",
+      "title": "cmd/builder/v0.167.0-nightly.202612040213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612040213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-04T02:13:21.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.167.0) disponible pour tests.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "releases-opentelemetry-collector"
+    },
+    {
+      "id": "e5808b6ec1a4",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612040213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612040213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-04T02:13:19.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, publiée le 4 décembre 2026.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "releases-opentelemetry-opamp"
+    },
+    {
+      "id": "5f4f7c11b3f2",
+      "title": "v0.167.0-nightly.202612040213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612040213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-04T02:13:08.000Z",
+      "excerpt": "v0.167.0-nightly.202612040213: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour techniques mineures.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "releases-opentelemetry-core"
+    },
+    {
+      "id": "d7c31a933606",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T02:12:12.000Z",
+      "excerpt": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b",
+      "summary": "Qwen4-35B-A3B, un modèle IA léger et performant, réduit les coûts tout en maintenant une haute qualité.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-ia-legers-et-performants"
+    },
+    {
+      "id": "5b995cfacaac",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T01:49:01.000Z",
+      "excerpt": "",
+      "summary": "L'article questionne la frontière entre développeur compétent et simple utilisateur efficace de moteurs de recherche.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "competences-developpeurs-et-bonnes-pratiques"
+    },
+    {
+      "id": "6adc200fb4c4",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T00:55:48.000Z",
+      "excerpt": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver&#x2F;LLM boundaries, or the 89→15 step rebuild.",
+      "summary": "Un ingénieur quitte Big Tech pour créer seul un moteur physique déterministe avec des agents IA, réduisant 100k lignes de code en 2 mois.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovation-et-developpement-individuel"
+    },
+    {
+      "id": "17fc667f10bb",
+      "title": "How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock",
+      "url": "https://about.gitlab.com/blog/deploy-ai-gateway-duo-agent-platform/",
+      "source": "gitlab",
+      "sourceName": "GitLab (about.gitlab.com)",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "excerpt": "Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to infrastructure they do not control. Running models through Amazon Bedrock lets them use approved AWS-hosted models while maintaining control over their inference data, security policies, and compliance requirements. For an AWS-hosted GitLab Self-Managed instance, the AI Gateway provides the connection between GitLab, Amazon Bedrock, and your AWS environment. It must be configured before administrators can enable and manage these capabilities in GitLab. The gateway runs on AWS EC2, routes model requests to Bedrock, and verifies tokens issued by your GitLab instance. This setup spans four configuration surfaces, each dependent on the others: your GitLab instance, the AWS EC2 host, AWS IAM, and GitLab admin settings. This guide walks through each surface in order, with a verification check at each step so failures stay locatable. Confirm two prerequisites on your GitLab instance Test HTTPS reachability from outside your network. A curl to /users/sign_in should return 200. A certificate error at this point surfaces as a 401 error later. A runner is registered with the tag gitlab--duo. GitLab Duo Agent Platform flows run as CI/CD pipelines. Without a runner carrying that exact tag, flows queue with no error and no indication that a runner is the problem. Check Admin > CI/CD > Runners and confirm the tag. Register one if it's absent. Build the gateway on EC2 with bidirectional TLS The gateway calls back to your GitLab instance at startup to fetch the OpenID Connect (OIDC) discovery document and JSON Web Key Set, and during operation to reach the API. Network rules must allow traffic in both directions to set up the gateway successfully. Launch an AWS EC2 instance with Ubuntu Server 24.04 LTS. A t3.small handles GitLab Duo Chat and Code Suggestions. If you plan to run concurrent GitLab Duo Agent Platform workflows, use t3.medium",
+      "summary": "GitLab Duo Agent Platform s'auto-héberge via Amazon Bedrock pour contrôler données et sécurité, avec un AI Gateway sur EC2.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "deploiement-et-gestion-d-agents-ia"
+    },
+    {
+      "id": "8f44cc31907a",
+      "title": "Managed Secrets with Spring Vault revisited",
+      "url": "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "excerpt": "Managing Secrets with Vault was our first blog post on how Vault helps to manage secrets at scale. Here we are again, 10 years later. This blog post is first of two parts on managed secrets and managed certificates, a topic that looked rather innocent when we started writing. This part covers credentials in motion and a refined arrangement for declaring and consuming secrets in your application. Managing secrets Vault started as storage for credentials in a Key-Value store. It evolved quickly towards a suite of integrations across various databases and services yet the core idea remained stable: A place for secrets that humans or machines can manage. Spring Vault's support for lease renewal and secret rotation is a key component to keep leases alive as long as your application remains alive. Upon application shutdown leases are revoked or, in the case the application shuts down unintentionally (or loses network connectivity to Vault), leases expire and become invalid. With Vault, the days of a database password staying the same for years are over. Vault uses two approaches to credential rotation: Dynamic roles create a login from a permission scheme, and Vault renews the associated lease until it eventually expires. Static roles rotate the password of an existing user and are not tied to a lease, so their rotation requires either polling or some way to refresh them. With the latest release, we revised our reference documentation on credential rotation so you can find the relevant guidance more easily. Introducing motion to credentials had by far the most impact on how applications are operated. Yet, rotating credentials on the server is only one part of the issue. The other part is how the credentials get into your application, and specifically into your connection pool. Libraries for cloud services were built with rotating API keys in mind. Connection pools were not. They share long-lived connections across the application because establishing a database connection",
+      "summary": "Spring Vault simplifie la gestion des secrets avec rotation automatique et révocation des accès, éliminant les mots de passe statiques.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "gestion-des-secrets-et-identites"
+    },
+    {
+      "id": "e203a407005d",
+      "title": "JEP targeted to JDK 28: 548: Vector API (13th Incubator)",
+      "url": "https://inside.java/2026/12/04/jep548-target-jdk28/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "excerpt": "The following JEP is targeted to JDK 28: 548: Vector API (13th Incubator)",
+      "summary": "JDK 28 intègre la 13e version incubatrice de l'API Vector pour optimiser les calculs SIMD.",
+      "theme": "java-jvm",
+      "score": 80,
+      "dynamicTheme": "optimisation-des-performances-java"
+    },
+    {
+      "id": "68bf163bbab6",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T20:30:54.000Z",
+      "excerpt": "",
+      "summary": "DeepSeek-v4.1-Flash tourne sans modification sur un seul RTX 4090, réduisant les coûts d'inférence.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "inference-ia-et-optimisation-materielle"
+    },
+    {
+      "id": "236ba297209e",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T20:15:19.000Z",
+      "excerpt": "",
+      "summary": "Un hard-fork est proposé pour sécuriser les fonds des utilisateurs face à une menace quantique imminente.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-quantique-et-hard-forks"
+    },
+    {
+      "id": "8b113d0944f0",
+      "title": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
+      "url": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-03T19:36:44.000Z",
+      "excerpt": "New York is the city that never sleeps, which makes it a fitting home for a community that&#039;s always on call. GrafanaCON 2027 is coming to New York City, April 27-29, 2027 . Join us at Convene Brookfield Place in Lower Manhattan for our flagship community conference, where you can discover what&#039;s new, what’s next, and what&#039;s possible in open source observability for the AI era. Come together with observability practitioners, experts, and contributors to tackle hard questions and shape the next chapter in AI and open source. Registration for GrafanaCON 2027 will open in early 2027, but you can sign up now to get early access to tickets and special pricing. What to expect at GrafanaCON 2027 The latest news in open source. Find out how Grafana 14 is redefining visualizations and monitoring, plus the latest updates in Loki, Mimir, Tempo, Pyroscope, and the extended open source observability ecosystem. Inspiration from the community. See how Grafana helps the community accomplish everything from measuring livestock emissions to advancing nuclear materials research . Plus, learn what AI capabilities can take your project further and test out community projects at our annual Science Fair. Hands-on sessions. Watch new features in action during technical sessions, walk through guided tutorials in hands-on labs, bring your stack problems to our popular Ask the Experts booth, or check out a live demo in the hallway track. New skills and connections. Meet your Community Forum friends, LinkedIn connections, and fellow observability pros in person, whether it&#039;s between sessions, at the community party, or during a Birds of a Feather discussion. Convene Brookfield Place is located steps from the Hudson River waterfront with views of the Statue of Liberty. It&#039;s easy to reach by PATH train and most subway lines, and close to hotels in Battery Park City, Tribeca, and the Financial District. Here&#039;s a first look at the schedule. The full agenda will be publ",
+      "summary": "GrafanaCON 2027 aura lieu à New York du 27 au 29 avril 2027 pour explorer l'observabilité open source et l'IA.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "evenements-et-conferences-tech"
+    },
+    {
+      "id": "7a1fb5cf2686",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T18:29:02.000Z",
+      "excerpt": "",
+      "summary": "Tailscale v1.106 intègre un échange de clés post-quantique pour sécuriser les connexions VPN contre les attaques quantiques.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-reseau-et-vpn-post-quantique"
+    },
+    {
+      "id": "27013ee30fa1",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T17:32:51.000Z",
+      "excerpt": "",
+      "summary": "Prelude 9B est un nouveau modèle open source européen, optimisé pour les tâches européennes.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-ia-europeens-et-open-source"
+    },
+    {
+      "id": "82167a400b8f",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T17:20:53.000Z",
+      "excerpt": "",
+      "summary": "Rex, outil d'automatisation DevOps, est désormais accessible gratuitement à tous les utilisateurs.",
+      "theme": "cicd-gitlab",
+      "score": 75,
+      "dynamicTheme": "outils-devops-et-automatisation"
+    },
+    {
+      "id": "28f674e0985d",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T16:37:44.000Z",
+      "excerpt": "",
+      "summary": "Un projet open source permet d'exécuter du COBOL via Laravel, modernisant des applications legacy.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modernisation-des-legacy-et-langages"
+    },
+    {
+      "id": "e320273d07e8",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T16:22:57.000Z",
+      "excerpt": "",
+      "summary": "Les modèles open-weight accusent un retard de 6 à 12 mois sur les modèles propriétaires en performances.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "comparaison-modeles-ia-open-vs-proprietaires"
+    },
+    {
+      "id": "386f9e1a0080",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-03T15:52:34.000Z",
+      "excerpt": "",
+      "summary": "MiniMax-M4, modèle open-weight multimodal à experts multiples, disponible sur GitHub.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-multimodaux-et-mixture-of-experts"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry continue son expansion avec des releases nightly du Collector et de ses composants (v0.167.0), intégrant désormais le tracing distribué et les événements Kubernetes via OpenChoreo. Grafana annonce GrafanaCON 2027 à New York, mettant en avant l'observabilité open source et l'IA.",
+      "topArticles": [
+        "89df08a5f6c2",
+        "8b48e6790f3a",
+        "e5808b6ec1a4",
+        "5f4f7c11b3f2",
+        "8b113d0944f0"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & Supply Chain",
+      "trend": "Plusieurs vulnérabilités critiques sont signalées : une faille dans une autorité de certification indienne (eMudhra) et des risques liés aux échanges de clés post-quantum (Tailscale v1.106). Google a facturé 76 000 $ avec 10h de retard en raison d'une alerte IA Vertex mal configurée.",
+      "topArticles": [
+        "aee9a77e6c0c",
+        "236ba297209e",
+        "9cef87e0fc90",
+        "7a1fb5cf2686",
+        "8cea213a3eed"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "JDK 28 intègre la 13e version incubatrice de l'API Vector pour optimiser les calculs SIMD. Memtest86+ v9.10 ajoute le support NUMA pour les serveurs multi-sockets, améliorant les tests mémoire.",
+      "topArticles": [
+        "e203a407005d",
+        "2a7b6cbaff9e"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "GitLab Duo Agent Platform s'auto-héberge via Amazon Bedrock pour contrôler données et sécurité, avec un AI Gateway sur EC2, marquant une avancée dans l'intégration IA pour les plateformes contact center.",
+      "topArticles": [
+        "17fc667f10bb"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & Tooling",
+      "trend": "Spring Vault simplifie la gestion des secrets avec rotation automatique et révocation des accès, éliminant les mots de passe statiques.",
+      "topArticles": [
+        "8f44cc31907a"
+      ]
+    },
+    {
+      "id": "cicd-gitlab",
+      "label": "CI/CD — GitLab CI",
+      "trend": "Rex, outil d'automatisation DevOps, devient accessible gratuitement à tous les utilisateurs, élargissant son adoption.",
+      "topArticles": [
+        "82167a400b8f"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "economie-et-inegalites",
+      "label": "Inégalités économiques et concentration de richesse",
+      "trend": "Les 0,01 % les plus riches aux États-Unis détiennent leur part de richesse la plus élevée depuis 1929, reflétant une concentration historique des capitaux. Cette tendance interroge les dynamiques de redistribution et les impacts sur les politiques fiscales et sociales.",
+      "topArticles": [
+        "ca0a7fe17e30"
+      ]
+    },
+    {
+      "id": "marches-et-investissements-tech",
+      "label": "marches-et-investissements-tech",
+      "trend": "Les craintes de non-atteinte des objectifs de revenus par OpenAI ont provoqué un repli des actions technologiques, illustrant la volatilité des marchés face aux anticipations de performance des géants de l'IA.",
+      "topArticles": [
+        "4f5bd0c1e552"
+      ]
+    },
+    {
+      "id": "facturation-cloud-et-gestion-des-couts",
+      "label": "Gestion des coûts et facturation cloud",
+      "trend": "Un incident majeur chez GCP montre comment un retard de détection d'alerte IA peut entraîner une facture de 76 000 $, soulignant l'importance des systèmes de monitoring en temps réel et des seuils d'alerte précis pour éviter des coûts imprévus.",
+      "topArticles": [
+        "89df08a5f6c2"
+      ]
+    },
+    {
+      "id": "observabilite-et-tracing-distribue",
+      "label": "Observabilité et tracing distribué",
+      "trend": "OpenChoreo unifie le tracing distribué et les événements Kubernetes via OpenTelemetry, simplifiant l'observabilité pour les plateformes IDP. Cette approche centralisée répond aux besoins croissants de visibilité dans les architectures cloud-native.",
+      "topArticles": [
+        "119c98c3b6ef"
+      ]
+    },
+    {
+      "id": "securite-des-donnees-et-vie-privee",
+      "label": "Sécurité des données et protection de la vie privée",
+      "trend": "Les banques américaines partagent des numéros de sécurité sociale avec des géants de la publicité comme Reddit et X, révélant des failles dans la protection des données sensibles et posant des questions sur la conformité RGPD.",
+      "topArticles": [
+        "8cea213a3eed"
+      ]
+    },
+    {
+      "id": "cryptographie-post-quantique",
+      "label": "Cryptographie post-quantique",
+      "trend": "La post-quantum cryptography (PQC) gagne en importance avec des solutions comme Got PQC pour sécuriser les infrastructures face aux futures menaces quantiques. Les entreprises accélèrent leurs migrations pour anticiper les risques.",
+      "topArticles": [
+        "c6c65620594d"
+      ]
+    },
+    {
+      "id": "securite-des-infrastructures-et-failles",
+      "label": "Sécurité des infrastructures et gestion des failles",
+      "trend": "Un chercheur a failli exposer la clé privée d'une autorité de certification indienne, eMudhra, via une faille de sécurité, rappelant l'importance des audits réguliers et des bonnes pratiques de gestion des secrets.",
+      "topArticles": [
+        "aee9a77e6c0c"
+      ]
+    },
+    {
+      "id": "gestion-des-risques-et-prevention-des-incidents",
+      "label": "Gestion des risques et prévention des incidents",
+      "trend": "Les entreprises investissent massivement dans la prévention des incidents pour éviter des erreurs coûteuses en termes de réputation et de coûts financiers, reflétant une prise de conscience accrue des risques opérationnels.",
+      "topArticles": [
+        "0f23977655c8"
+      ]
+    },
+    {
+      "id": "open-source-et-futur-du-logiciel",
+      "label": "Open source et futur du logiciel",
+      "trend": "L'open source domine l'avenir des logiciels, transformant leur développement et leur adoption à grande échelle. Les modèles open-weight et les initiatives européennes comme Prelude 9B illustrent cette dynamique.",
+      "topArticles": [
+        "771c530a052e"
+      ]
+    },
+    {
+      "id": "modeles-ia-legers-et-performants",
+      "label": "Modèles IA légers et performants",
+      "trend": "Des modèles comme Qwen4-35B-A3B et DeepSeek-v4.1-Flash montrent qu'il est possible de réduire les coûts d'inférence tout en maintenant une haute qualité, ouvrant la voie à des déploiements plus accessibles.",
+      "topArticles": [
+        "d7c31a933606"
+      ]
+    },
+    {
+      "id": "releases-opentelemetry-collector",
+      "label": "Releases majeures - OpenTelemetry Collector",
+      "trend": "Plusieurs versions nightly du Collector OpenTelemetry (v0.167.0) ont été publiées, avec des mises à jour techniques mineures mais régulières pour améliorer la collecte et le traitement des télémétries.",
+      "topArticles": [
+        "8b48e6790f3a"
+      ]
+    },
+    {
+      "id": "releases-opentelemetry-opamp",
+      "label": "Releases majeures - OpenTelemetry OpAMP Supervisor",
+      "trend": "Une nouvelle version nightly de l'OpAMP Supervisor (v0.167.0) a été publiée, renforçant la gestion des agents OpenTelemetry et leur supervision centralisée.",
+      "topArticles": [
+        "e5808b6ec1a4"
+      ]
+    },
+    {
+      "id": "evenements-et-conferences-tech",
+      "label": "Événements et conférences tech",
+      "trend": "GrafanaCON 2027 est annoncé pour avril 2027 à New York, mettant en avant l'observabilité open source et l'IA comme thèmes centraux pour les années à venir.",
+      "topArticles": [
+        "8b113d0944f0"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 35,
+    "promptTokens": 12560,
+    "completionTokens": 5610,
+    "estimatedCostEur": 0.00540776
+  }
+}
