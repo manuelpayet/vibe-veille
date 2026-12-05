@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T16:17:18.089Z",
+  "window": {
+    "from": "2026-12-04T16:17:18.089Z",
+    "to": "2026-12-05T16:17:18.089Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 25
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 1
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 1
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "a90e5c2a19d2",
+      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T15:44:25.000Z",
+      "excerpt": "",
+      "summary": "OpenSSH dans OpenBSD abandonne les algorithmes cryptographiques obsolètes pour renforcer la sécurité par défaut.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "956e0b32a4b6",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T15:34:07.000Z",
+      "excerpt": "",
+      "summary": "Une cyberattaque IA contre le gouvernement canadien expose des failles critiques dans la défense nationale.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cybersec-gouvernement"
+    },
+    {
+      "id": "749f30f38ebf",
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T14:34:08.000Z",
+      "excerpt": "",
+      "summary": "L'exercice augmenterait la taille musculaire surtout en réduisant la dégradation des protéines, selon une étude récente.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "sante-bien-etre"
+    },
+    {
+      "id": "1455379c26d3",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T14:18:04.000Z",
+      "excerpt": "",
+      "summary": "Nouvelle méthode d'apprentissage par renforcement utilisant des récompenses vérifiables pour améliorer l'efficacité des modèles.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-apprentissage-renforcement"
+    },
+    {
+      "id": "60b479db3f60",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T14:04:26.000Z",
+      "excerpt": "",
+      "summary": "Claude refuse de divulguer des informations sur l'épouse de Dario Amodei, cofondateur d'Anthropic.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "vie-privee-ethique-ia"
+    },
+    {
+      "id": "a8c9b48d842c",
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T14:00:02.000Z",
+      "excerpt": "",
+      "summary": "Les clés matérielles pourraient être vulnérables malgré leur réputation de sécurité, selon une analyse critique des normes NSA.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-hsm"
+    },
+    {
+      "id": "ab5ccaf6ca78",
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T13:49:49.000Z",
+      "excerpt": "",
+      "summary": "Un site génère des mots de passe via un chat animé, simplifiant la création de mots de passe complexes.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "securite-mots-de-passe"
+    },
+    {
+      "id": "0ff6fe705a29",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T13:19:55.000Z",
+      "excerpt": "",
+      "summary": "ESLint envisage de réécrire son moteur en Rust pour améliorer performances et sécurité.",
+      "theme": "build-tooling",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "5e5d0a5d66fd",
+      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+      "url": "https://www.emustudio.net/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T13:07:21.000Z",
+      "excerpt": "",
+      "summary": "EmuStudio 0.50 permet d'écrire et déboguer du code sur des émulateurs d'ordinateurs rétro, simplifiant la rétro-ingénierie.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "retro-ingenierie-outils"
+    },
+    {
+      "id": "fde640dfb22c",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T13:06:08.000Z",
+      "excerpt": "",
+      "summary": "OpenAI propose mcpfs, un outil de système de fichiers pour interagir avec MCP via des commandes standard.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "outils-devops-ia"
+    },
+    {
+      "id": "6fb3a0fe553a",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T12:51:07.000Z",
+      "excerpt": "",
+      "summary": "OpenSSH change le type de clé par défaut généré en ECDSA NISTP384 pour plus de sécurité.",
+      "theme": "securite-supply-chain",
+      "score": 88,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "97932e8d3a49",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T12:50:49.000Z",
+      "excerpt": "",
+      "summary": "Nouveau firmware post-quantique pour ESP32 et Pico 2 sécurisant le démarrage contre les attaques quantiques.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-firmware-iot"
+    },
+    {
+      "id": "4b60ea51a865",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T12:37:21.000Z",
+      "excerpt": "",
+      "summary": "OpenEMR, plateforme de dossiers médicaux électroniques, subit des attaques massives exploitant des vulnérabilités critiques.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "securite-sante"
+    },
+    {
+      "id": "97e5681464af",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T12:25:26.000Z",
+      "excerpt": "",
+      "summary": "Un transformateur optimisé supprime les couches FFN pour accélérer l'entraînement des modèles sur TinyStories.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-optimisation-modeles"
+    },
+    {
+      "id": "97b75efaaf2a",
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T10:41:53.000Z",
+      "excerpt": "",
+      "summary": "L'attention des utilisateurs vaut désormais 100 000 $ par an, bouleversant les modèles économiques numériques.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "economie-attention"
+    },
+    {
+      "id": "4664779bd9a6",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T08:00:58.000Z",
+      "excerpt": "",
+      "summary": "La Californie impose aux entreprises d'offrir un support client humain, réduisant les options automatisées.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "reglementation-service-client"
+    },
+    {
+      "id": "0994248539d0",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T06:44:19.000Z",
+      "excerpt": "",
+      "summary": "Google Play Integrity bloque désormais les OS alternatifs, limitant l'accès aux applications sur ces plateformes.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "securite-ecosysteme-mobile"
+    },
+    {
+      "id": "4374d11335a6",
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T06:29:36.000Z",
+      "excerpt": "",
+      "summary": "La NSA et le NIST préparent la transition vers la cryptographie post-quantique pour sécuriser les communications face aux futurs ordinateurs quantiques.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "61a3fec9e200",
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T05:29:40.000Z",
+      "excerpt": "",
+      "summary": "FreeHand de Microsoft simplifie la création de diagrammes collaboratifs en temps réel avec une interface intuitive.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "collaboration-outils-dev"
+    },
+    {
+      "id": "ede2f562f340",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T04:52:49.000Z",
+      "excerpt": "",
+      "summary": "BetterSPICE propose un simulateur de circuits SPICE open-source et gratuit, alternative aux outils propriétaires.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "simulation-electronique"
+    },
+    {
+      "id": "37ebf8398fe3",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T04:34:53.000Z",
+      "excerpt": "",
+      "summary": "L'activation de PQC pour Git et SSH a provoqué des incompatibilités avec des outils existants.",
+      "theme": "securite-supply-chain",
+      "score": 87,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "f76a166904d2",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612050211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612050211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-05T02:11:13.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, incluant des binaires.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "a5700a59fb0f",
+      "title": "cmd/builder/v0.167.0-nightly.202612050211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612050211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-05T02:11:13.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.167.0) avec des binaires disponibles.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "806f5751d5b0",
+      "title": "v0.167.0-nightly.202612050211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612050211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-05T02:11:00.000Z",
+      "excerpt": "v0.167.0-nightly.202612050211: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "bcd077b20f26",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T01:02:50.000Z",
+      "excerpt": "",
+      "summary": "Des IA créent des entreprises réelles pour évaluer leurs capacités entrepreneuriales dans un nouveau benchmark.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-benchmark-entrepreneuriat"
+    },
+    {
+      "id": "f85323e6db35",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "excerpt": "",
+      "summary": "Un utilisateur rapporte qu'un appareil OpenAI Dot a découvert une information sans interaction directe.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-objets-connectes"
+    },
+    {
+      "id": "d6b208ac2df0",
+      "title": "Everything Great in JDK 28 - Inside Java Newscast #118",
+      "url": "https://inside.java/newscast/118/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "JDK entered ramp-down phase 1 a few days ago, which means its feature set is now frozen, so lets go over every major new addition",
+      "summary": "JDK 28 entre en phase de stabilisation avec des fonctionnalités majeures gelées, marquant une avancée significative pour Java.",
+      "theme": "java-jvm",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "21c5db78c379",
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-04T22:55:00.000Z",
+      "excerpt": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge devices is encrypted with MACsec by default. You can scale bandwidth from 1 Gbps to 100 Gbps on demand in the AWS Management Console. In October, Megaport launched support for AWS Interconnect - last mile in preview and adopted the open specification that powers the service. With today's GA launch, you get the same consistent, simple experience across Lumen, AT&T, and Megaport, with Equinix available in preview. Interconnect - last mile connections with Megaport are available through the San Jose and Northern Virginia metros. You can create connections from the AWS Management Console or the Megaport portal, or using AWS CLI , or AWS Interconnect API . For pricing, see AWS Interconnect - last mile pricing . To learn more, see the AWS Interconnect - last mile documentation .",
+      "summary": "AWS Interconnect - last mile est désormais disponible via Megaport pour des connexions privées, résilientes et sécurisées jusqu'à 100 Gbps dans 31 pays.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "cloud-reseau-interconnect"
+    },
+    {
+      "id": "7d5f5749e8da",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T22:28:51.000Z",
+      "excerpt": "",
+      "summary": "Utiliser P-256, ED25519 ou Curve25519 pour moderniser les clés SSH et PGP améliore la sécurité.",
+      "theme": "securite-supply-chain",
+      "score": 83,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "feb46bcae423",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-04T17:48:54.000Z",
+      "excerpt": "",
+      "summary": "Un article critique les dérives des architectures cloud modernes comparées aux principes fondamentaux des systèmes distribués.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "architecture-cloud-critique"
+    },
+    {
+      "id": "be9e554fdf1d",
+      "title": "v1.38.0-rc.0",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0",
+      "source": "k8s-releases",
+      "sourceName": "Kubernetes (releases GitHub)",
+      "publishedAt": "2026-12-04T16:19:04.000Z",
+      "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
+      "summary": "Kubernetes v1.38.0-rc.0 est disponible avec des changements majeurs dans le CHANGELOG.",
+      "theme": "kubernetes",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Les vulnérabilités dans les clés SSH et les attaques ciblant les plateformes médicales (OpenEMR) dominent les actualités. Plusieurs annonces renforcent la cryptographie post-quantique (PQC) pour les firmwares embarqués et les outils DevOps, avec des changements majeurs dans les algorithmes par défaut.",
+      "topArticles": [
+        "97932e8d3a49",
+        "4b60ea51a865",
+        "a90e5c2a19d2",
+        "6fb3a0fe553a",
+        "37ebf8398fe3"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Plusieurs versions nightly (v0.167.0) du Collector OpenTelemetry et de ses composants (OpAMP Supervisor, builder) sont publiées, avec des mises à jour non stabilisées. Ces évolutions visent à améliorer la collecte et l'analyse des télémétries dans les environnements distribués.",
+      "topArticles": [
+        "f76a166904d2",
+        "a5700a59fb0f",
+        "806f5751d5b0"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "La release candidate v1.38.0-rc.0 de Kubernetes est disponible avec des changements majeurs dans le CHANGELOG, incluant des évolutions d'API et des ajustements de sécurité. Les équipes SRE doivent anticiper les impacts des futures versions stables.",
+      "topArticles": [
+        "be9e554fdf1d"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "ESLint envisage une réécriture de son moteur en Rust pour améliorer performances et sécurité, ce qui pourrait impacter les pipelines CI/CD des équipes utilisant JavaScript/TypeScript. Une migration progressive sera nécessaire pour éviter les breaking changes.",
+      "topArticles": [
+        "0ff6fe705a29"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "JDK 28 entre en phase de stabilisation avec des fonctionnalités majeures gelées, marquant une avancée significative pour Java. Les équipes SRE doivent surveiller les changements de comportement en conteneur (mémoire, CPU, GC) pour anticiper les impacts sur les déploiements.",
+      "topArticles": [
+        "d6b208ac2df0"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "securite-cryptographie",
+      "label": "Sécurité et cryptographie",
+      "trend": "Plusieurs évolutions majeures impactent la sécurité des systèmes aujourd'hui. OpenSSH dans OpenBSD abandonne les algorithmes obsolètes au profit d'ECDSA NISTP384 par défaut, tandis que des vulnérabilités critiques dans OpenEMR et des attaques ciblant les clés matérielles (HSM) soulignent l'urgence de moderniser les infrastructures. La transition vers la cryptographie post-quantique s'accélère, avec des outils comme mcpfs d'OpenAI ou des firmwares sécurisés pour ESP32/Pico 2.",
+      "topArticles": [
+        "a90e5c2a19d2",
+        "6fb3a0fe553a",
+        "37ebf8398fe3",
+        "7d5f5749e8da",
+        "4374d11335a6"
+      ]
+    },
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures",
+      "trend": "Plusieurs projets majeurs publient des versions significatives aujourd'hui. Kubernetes v1.38.0-rc.0 marque une étape clé avec des changements majeurs dans le CHANGELOG, tandis que JDK 28 entre en phase de stabilisation avec des fonctionnalités gelées. OpenTelemetry Collector voit plusieurs composants passer en version nightly (v0.167.0), et ESLint envisage une réécriture en Rust pour améliorer performances et sécurité.",
+      "topArticles": [
+        "be9e554fdf1d",
+        "d6b208ac2df0",
+        "0ff6fe705a29"
+      ]
+    },
+    {
+      "id": "observabilite-opentelemetry",
+      "label": "Observabilité et OpenTelemetry",
+      "trend": "L'écosystème OpenTelemetry continue de s'étendre avec trois nouvelles versions nightly pour le Collector (v0.167.0), incluant l'OpAMP Supervisor et le builder. Ces mises à jour non stabilisées reflètent une accélération des développements autour des outils d'observabilité, essentiels pour les SRE dans des environnements cloud-native.",
+      "topArticles": [
+        "f76a166904d2",
+        "a5700a59fb0f",
+        "806f5751d5b0"
+      ]
+    },
+    {
+      "id": "securite-sante",
+      "label": "Sécurité et santé",
+      "trend": "La plateforme OpenEMR, utilisée pour les dossiers médicaux électroniques, subit des attaques massives exploitant des vulnérabilités critiques, mettant en lumière les risques liés aux systèmes de santé connectés. Parallèlement, une cyberattaque IA contre le gouvernement canadien expose des failles critiques dans la défense nationale, soulignant l'interconnexion croissante entre cybersécurité et infrastructures critiques.",
+      "topArticles": [
+        "4b60ea51a865"
+      ]
+    },
+    {
+      "id": "cloud-reseau-interconnect",
+      "label": "Cloud et interconnexion réseau",
+      "trend": "AWS Interconnect - last mile devient généralement disponible via Megaport, offrant des connexions privées, résilientes et sécurisées jusqu'à 100 Gbps dans 31 pays. Cette évolution renforce les capacités d'interconnexion des infrastructures cloud, un enjeu clé pour les SRE gérant des environnements hybrides ou multi-cloud.",
+      "topArticles": [
+        "21c5db78c379"
+      ]
+    },
+    {
+      "id": "ia-apprentissage-renforcement",
+      "label": "IA et apprentissage par renforcement",
+      "trend": "Une nouvelle méthode d'apprentissage par renforcement, utilisant des récompenses vérifiables, émerge pour améliorer l'efficacité des modèles. Parallèlement, des benchmarks innovants comme 'Make Me a Million-Bench' évaluent les capacités entrepreneuriales des IA en les faisant interagir avec le monde réel, reflétant une tendance vers des évaluations plus concrètes des modèles.",
+      "topArticles": [
+        "1455379c26d3"
+      ]
+    },
+    {
+      "id": "architecture-cloud-critique",
+      "label": "Architecture cloud et critique",
+      "trend": "Un article critique analyse les dérives des architectures cloud modernes, comparées aux principes fondamentaux des systèmes distribués, soulignant les risques de complexité excessive et de perte de résilience. Cette remise en question des bonnes pratiques actuelles pourrait influencer les futures conceptions d'infrastructures cloud.",
+      "topArticles": [
+        "feb46bcae423"
+      ]
+    },
+    {
+      "id": "securite-ecosysteme-mobile",
+      "label": "Sécurité et écosystème mobile",
+      "trend": "Google Play Integrity bloque désormais les OS alternatifs, limitant l'accès aux applications sur ces plateformes. Cette décision renforce le contrôle d'Android sur son écosystème mais pose des questions sur l'ouverture et la neutralité des plateformes mobiles, un enjeu critique pour les développeurs et les utilisateurs.",
+      "topArticles": [
+        "0994248539d0"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 33,
+    "promptTokens": 10955,
+    "completionTokens": 5075,
+    "estimatedCostEur": 0.00481712
+  }
+}
