@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T16:18:06.111Z",
+  "window": {
+    "from": "2026-12-05T16:18:06.111Z",
+    "to": "2026-12-06T16:18:06.111Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 20
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "87d1cf356f2b",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T14:46:23.000Z",
+      "excerpt": "",
+      "summary": "OpenAI a surévalué son chiffre d'affaires publicitaire de 3 milliards en annualisant une seule journée.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "economie-finance"
+    },
+    {
+      "id": "889cf8bf0a04",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T14:28:54.000Z",
+      "excerpt": "",
+      "summary": "Mt. Gox, après 12 ans, n’a toujours pas remboursé tous ses créanciers malgré sa faillite.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "economie-finance"
+    },
+    {
+      "id": "4a21e27e3d0a",
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "url": "https://rootbar.app/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T14:23:59.000Z",
+      "excerpt": "",
+      "summary": "Rootbar ajoute une barre macOS triant les fenêtres par projet, optimisant l'organisation des espaces de travail.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "ergonomie-outils-dev"
+    },
+    {
+      "id": "ee15c5b8f713",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "excerpt": "",
+      "summary": "Les interfaces utilisateur des LLM cachent des anti-patterns à éviter pour des interactions plus efficaces et fiables.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "interfaces-ia"
+    },
+    {
+      "id": "70da2683838b",
+      "title": "An Antikythera Field Trip",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T12:57:20.000Z",
+      "excerpt": "",
+      "summary": "Un chercheur explore l'Anticythère, site archéologique lié à un mécanisme antique complexe.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "recherche-archeologie"
+    },
+    {
+      "id": "59391ecc1c09",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T12:32:50.000Z",
+      "excerpt": "",
+      "summary": "Les modèles locaux offrent désormais des performances suffisantes pour remplacer les solutions cloud dans de nombreux cas.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "ia-locale-vs-cloud"
+    },
+    {
+      "id": "98cd7671b794",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T07:53:47.000Z",
+      "excerpt": "",
+      "summary": "Intel confirme une faille non corrigible dans le Hyper-Threading de ses CPU Alder Lake, Raptor Lake et Meteor Lake.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-materielle"
+    },
+    {
+      "id": "096e562cfe0f",
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T06:49:14.000Z",
+      "excerpt": "",
+      "summary": "Minisign 2 améliore la signature de fichiers avec une sécurité renforcée et une simplicité accrue.",
+      "theme": "securite-supply-chain",
+      "score": 60,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "5995cf01a403",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "excerpt": "",
+      "summary": "OpenSSH intègre désormais la signature composite ML-DSA 87/ECDSA p384 pour renforcer la sécurité des connexions.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "a7a4aabf90b2",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "excerpt": "",
+      "summary": "MAI Transcribe 2.5 améliore la reconnaissance vocale avec une précision accrue et des latences réduites.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "reconnaissance-vocale"
+    },
+    {
+      "id": "a95398b28961",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T02:14:12.000Z",
+      "excerpt": "",
+      "summary": "Gaia publie une carte détaillée de 2 milliards d'étoiles, révolutionnant l'astronomie galactique et au-delà.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "astronomie-donnees-massives"
+    },
+    {
+      "id": "abbd97f93f39",
+      "title": "cmd/builder/v0.167.0-nightly.202612060211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612060211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-06T02:11:31.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.167.0) disponible pour tests.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "0eb1b03ca19b",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612060211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612060211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-06T02:11:27.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "e322226595fc",
+      "title": "v0.167.0-nightly.202612060211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612060211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-06T02:11:16.000Z",
+      "excerpt": "v0.167.0-nightly.202612060211: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour expérimentales.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "f8a509066973",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T02:03:12.000Z",
+      "excerpt": "",
+      "summary": "Open Music Theory publie un manuel de théorie musicale en accès libre et modifiable pour l'enseignement et la pratique.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "education-culture-libre"
+    },
+    {
+      "id": "5f6ffa6a47dc",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T00:37:45.000Z",
+      "excerpt": "",
+      "summary": "Linux 7.3 fonctionne sur un Macintosh Plus avec seulement 4 Mo de RAM, prouvant sa légèreté extrême.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "systemes-legers"
+    },
+    {
+      "id": "25ccf90f4c6e",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "excerpt": "",
+      "summary": "Les agents IA sans mémoire surpassent ceux avec mémoire, changeant l'approche des systèmes autonomes.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-agentique"
+    },
+    {
+      "id": "4067f4c7924d",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "excerpt": "",
+      "summary": "Un développeur a testé l'autonomie de Claude en lui confiant un drone et des instructions pour un vol autonome.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-agentique"
+    },
+    {
+      "id": "514cc46d94ef",
+      "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+      "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T21:46:45.000Z",
+      "excerpt": "",
+      "summary": "Une méthode forensic pour distinguer prédation, charognage et kleptoparasitisme chez les pumas.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "forensique-biologie"
+    },
+    {
+      "id": "a80877ee8529",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T21:31:51.000Z",
+      "excerpt": "",
+      "summary": "OpenBridge propose un standard moderne pour les interfaces industrielles, simplifiant leur développement et leur maintenance.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "interfaces-industrielles"
+    },
+    {
+      "id": "0be79c41bea7",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T19:30:07.000Z",
+      "excerpt": "",
+      "summary": "Un troisième OS mobile est nécessaire pour éviter la domination d'Android et iOS, limitant l'innovation et les choix utilisateurs.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ecosysteme-mobile"
+    },
+    {
+      "id": "82592450e9ba",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T17:37:21.000Z",
+      "excerpt": "",
+      "summary": "L'algorithme de cryptographie P-256 est vulnérable, rendant les clés basées sur cette courbe cryptographiquement faibles.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "e60e38ec0b08",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-05T17:22:31.000Z",
+      "excerpt": "https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...",
+      "summary": "Anthropic et OpenAI annoncent des progrès majeurs en cryptographie, impactant la sécurité des modèles d'IA.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-cryptographie"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs vulnérabilités majeures impactent les supply chains : une faille non corrigible dans le Hyper-Threading d'Intel (Alder Lake, Raptor Lake, Meteor Lake), des faiblesses dans l'algorithme P-256, et des mises à jour de sécurité pour Minisign et OpenSSH renforçant les signatures composites.",
+      "topArticles": [
+        "82592450e9ba",
+        "98cd7671b794",
+        "5995cf01a403",
+        "e60e38ec0b08",
+        "096e562cfe0f"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry Collector et son écosystème (builder, OpAMP Supervisor) évoluent rapidement avec des versions nightly (v0.167.0) intégrant des fonctionnalités expérimentales pour améliorer la collecte et la supervision des métriques.",
+      "topArticles": [
+        "e322226595fc",
+        "abbd97f93f39",
+        "0eb1b03ca19b"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Les interfaces utilisateur des LLM révèlent des anti-patterns critiques pour l'intégration dans les outils de contact center, nécessitant une refonte des architectures pour éviter des interactions inefficaces ou non fiables.",
+      "topArticles": [
+        "ee15c5b8f713"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "securite-cryptographie",
+      "label": "Sécurité et cryptographie",
+      "trend": "Plusieurs vulnérabilités majeures sont confirmées aujourd'hui : une faille non corrigible dans le Hyper-Threading d'Intel, une remise en cause de l'algorithme P-256, et des progrès en cryptographie annoncés par Anthropic et OpenAI. Ces enjeux impactent directement la sécurité des systèmes et des communications.",
+      "topArticles": [
+        "82592450e9ba",
+        "5995cf01a403",
+        "e60e38ec0b08",
+        "096e562cfe0f"
+      ]
+    },
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures",
+      "trend": "Le projet OpenTelemetry Collector publie plusieurs versions nightly (v0.167.0) avec des mises à jour expérimentales, renforçant les capacités de monitoring et d'observabilité pour les plateformes modernes.",
+      "topArticles": [
+        "e322226595fc",
+        "abbd97f93f39",
+        "0eb1b03ca19b"
+      ]
+    },
+    {
+      "id": "economie-finance",
+      "label": "Économie et finance",
+      "trend": "Les pratiques de communication financière d'OpenAI sont remises en question après une surévaluation massive de ses revenus publicitaires. Par ailleurs, la faillite de Mt. Gox illustre les retards persistants dans les remboursements aux créanciers, soulignant les risques systémiques des actifs cryptographiques.",
+      "topArticles": [
+        "87d1cf356f2b",
+        "889cf8bf0a04"
+      ]
+    },
+    {
+      "id": "ia-agentique",
+      "label": "IA agentique et autonomie",
+      "trend": "Les agents IA sans mémoire surpassent ceux avec mémoire dans certains scénarios, remettant en cause les approches traditionnelles. Des tests concrets, comme l'utilisation d'un drone par un modèle, illustrent cette tendance.",
+      "topArticles": [
+        "25ccf90f4c6e",
+        "4067f4c7924d"
+      ]
+    },
+    {
+      "id": "ergonomie-outils-dev",
+      "label": "Ergonomie et outils pour développeurs",
+      "trend": "Les outils d'organisation des espaces de travail macOS gagnent en précision avec des solutions comme Rootbar, qui optimisent la gestion des fenêtres par projet. Ces innovations répondent à des besoins croissants en productivité pour les développeurs et les utilisateurs avancés.",
+      "topArticles": [
+        "4a21e27e3d0a"
+      ]
+    },
+    {
+      "id": "interfaces-ia",
+      "label": "Interfaces et UX pour l'IA",
+      "trend": "Les interfaces utilisateur des LLM révèlent des anti-patterns à éviter pour garantir des interactions fiables et efficaces. Ces retours d'expérience sont cruciaux pour l'adoption massive des outils basés sur l'IA.",
+      "topArticles": [
+        "ee15c5b8f713"
+      ]
+    },
+    {
+      "id": "ia-locale-vs-cloud",
+      "label": "IA locale vs cloud",
+      "trend": "Les modèles d'IA locaux atteignent désormais des performances suffisantes pour remplacer les solutions cloud dans de nombreux cas, réduisant les coûts et les dépendances externes. Cette tendance s'accélère avec l'amélioration des infrastructures matérielles.",
+      "topArticles": [
+        "59391ecc1c09"
+      ]
+    },
+    {
+      "id": "securite-materielle",
+      "label": "Sécurité matérielle",
+      "trend": "Intel confirme une faille non corrigible dans le Hyper-Threading de plusieurs générations de CPU, posant un défi majeur pour la sécurité des systèmes embarqués et des infrastructures critiques.",
+      "topArticles": [
+        "98cd7671b794"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 25,
+    "promptTokens": 8233,
+    "completionTokens": 3617,
+    "estimatedCostEur": 0.0035114559999999996
+  }
+}
