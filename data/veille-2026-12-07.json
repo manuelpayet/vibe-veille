@@ -1,0 +1,738 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T20:41:26.894Z",
+  "window": {
+    "from": "2026-12-06T20:41:26.894Z",
+    "to": "2026-12-07T20:41:26.894Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 19
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 6
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 1
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 1
+    }
+  ],
+  "articles": [
+    {
+      "id": "a309e17eedca",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T19:49:54.000Z",
+      "excerpt": "",
+      "summary": "Cohere lance Transcribe 2, un modèle open-weight de reconnaissance vocale plus performant et accessible.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-generative-et-modeles"
+    },
+    {
+      "id": "5ee9eea34e57",
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T19:30:37.000Z",
+      "excerpt": "",
+      "summary": "GitHub Actions subit une panne majeure perturbant les workflows CI/CD et les déploiements automatisés.",
+      "theme": "cicd-gitlab",
+      "score": 95,
+      "dynamicTheme": "incidents-infrastructure"
+    },
+    {
+      "id": "40e42ef34569",
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T19:00:00.000Z",
+      "excerpt": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rate responses. This gives organizations the visibility they need for usage reporting, resource planning, and internal cost allocation. A guided, open source setup script delivers Quick usage logs to an Amazon S3 bucket in the customer's AWS account. The script creates four Quick datasets for chat activity, agent hours, feedback, and index usage, and an optional starter dashboard with daily refresh. Administrators can ask questions about usage in natural language in Quick chat or explore the dashboard. Only the dataset owner can view the data until the datasets and dashboard are shared with authorized users and groups. Additional setup scripts extend the datasets with Kiro per-user activity reports and organizational attributes from AWS IAM Identity Center. Organizations can view Quick and Kiro adoption together and analyze Quick usage by division, department, and cost center. Usage datasets are available for Quick Enterprise and Professional subscriptions in all AWS Regions where AWS Quick is available. Standard charges apply for Amazon Athena, Amazon S3, Amazon CloudWatch Logs, and SPICE capacity. To get started, read the blog post or visit the setup guide on GitHub .",
+      "summary": "AWS Quick propose des jeux de données d'usage pour surveiller l'adoption et la consommation des ressources dans toute l'organisation.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-et-usage-cloud"
+    },
+    {
+      "id": "d07eeac94883",
+      "title": "Security Incident Follow-Up",
+      "url": "https://hex.pm/blog/security-incident-follow-up",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T18:57:37.000Z",
+      "excerpt": "",
+      "summary": "Hex.pm corrige une faille de sécurité critique affectant les dépendances privées et publiques.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-et-vulnerabilites"
+    },
+    {
+      "id": "31c1d11634b6",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "excerpt": "",
+      "summary": "Des développeurs intègrent des émotions et de l'énergie dans leur code, changeant la culture du développement.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "culture-dev-et-pratiques"
+    },
+    {
+      "id": "a145a27b7a1d",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T16:54:26.000Z",
+      "excerpt": "",
+      "summary": "GitHub envisage des outils de modération collective pour mieux gérer les projets open source.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "gestion-projets-open-source"
+    },
+    {
+      "id": "54e6ee77c4ab",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T16:44:34.000Z",
+      "excerpt": "",
+      "summary": "Les petits actes de gentillesse réduisent l'écart de perception et améliorent les relations mieux qu'on ne le pense.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "societe-et-tech"
+    },
+    {
+      "id": "4c5e91a61efa",
+      "title": "Little Snitch 7 is available",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T16:35:15.000Z",
+      "excerpt": "",
+      "summary": "Little Snitch 7 améliore le contrôle réseau macOS avec de nouvelles règles et une interface modernisée.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "securite-reseau-et-outils"
+    },
+    {
+      "id": "2431274af3c4",
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T16:26:54.000Z",
+      "excerpt": "",
+      "summary": "Les proxys résidentiels exploitent des infrastructures de backhaul vulnérables, révélant des risques majeurs pour la sécurité des réseaux.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-reseau-et-outils"
+    },
+    {
+      "id": "5c72539376cc",
+      "title": "Introducing the new Amazon Bedrock console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T15:43:00.000Z",
+      "excerpt": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production. Start in the model catalog to discover the latest frontier and open-weight models from leading providers, then compare them in Workbench before writing code. When you're ready to build, connect your application through the Anthropic- and OpenAI-compatible APIs you already use, or through Amazon Bedrock's Converse and InvokeModel APIs. As your applications grow, monitor usage across your account from the dashboard and turn on model invocation logging to record requests for more details. The new console is now available in all commercial AWS Regions. To get started, open the Amazon Bedrock console .",
+      "summary": "Amazon Bedrock lance une nouvelle console unifiée pour découvrir, tester et déployer des modèles d'IA générative plus rapidement.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-generative-et-modeles"
+    },
+    {
+      "id": "c89160626087",
+      "title": "Bento: Take Software Apart",
+      "url": "https://takeitapart.app/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T15:30:00.000Z",
+      "excerpt": "",
+      "summary": "Bento permet de décomposer des logiciels en modules réutilisables pour une maintenance et une évolutivité simplifiées.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "architecture-logicielle"
+    },
+    {
+      "id": "90ac76e5f96e",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T15:19:41.000Z",
+      "excerpt": "",
+      "summary": "Des législateurs enquêtent sur la sécurité des données des entreprises de vérification d'identité après des failles potentielles.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-et-vulnerabilites"
+    },
+    {
+      "id": "ee0ef457493f",
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T15:11:00.000Z",
+      "excerpt": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without switching endpoints, and use it with cross-Region inference to route requests across AWS Regions for higher throughput. Web Search is a built-in, server-side tool that performs web search entirely within AWS, maintaining data residency within your secured AWS environment with zero data egress. It includes domain filtering and user location, and supports English, Spanish, French, German, Italian, and Japanese. Web Search combines an Amazon-operated web index of tens of billions of continually refreshed documents with a knowledge graph of verified facts. It returns semantic snippets instead of raw pages, so results fit efficiently in the model's context window with low latency. With one tool added to your OpenAI Responses API request, Bedrock handles the search server-side and returns a grounded response with citations. Web Search on bedrock-runtime is generally available today from IAD, PDX, and CMH through US and Global cross-Region inference profiles. Authorization, tool invocation, and AWS CloudTrail logging stay in your source Region. Model inference runs in a Region that your selected inference profile allows. To get started, see the Amazon Bedrock User Guide . For cost details, visit the Amazon Bedrock pricing page .",
+      "summary": "Amazon Bedrock propose désormais la recherche web sur bedrock-runtime pour les modèles OpenAI GPT, avec résilience et données locales.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "ia-generative-et-modeles"
+    },
+    {
+      "id": "d461728f4ccc",
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T14:35:00.000Z",
+      "excerpt": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud. ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads such as long-term memory for AI agents, agent workflow state, retrieval-augmented generation (RAG) knowledge bases, payment tokenization, and real-time inventory management. Durability is supported for Valkey 9.0 and newer. You can enable it when you create a new cluster through the AWS Management Console, AWS SDK, or AWS CLI. To learn more, see the ElastiCache durability documentation and Amazon ElastiCache pricing .",
+      "summary": "Amazon ElastiCache pour Valkey propose désormais la durabilité en Europe (cloud souverain allemand) avec zéro perte de données ou latence microseconde.",
+      "theme": "kubernetes",
+      "score": 70,
+      "dynamicTheme": "stockage-et-durabilite-cloud"
+    },
+    {
+      "id": "b8cf42f2cd08",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T14:32:15.000Z",
+      "excerpt": "",
+      "summary": "Materia-UI propose une bibliothèque de composants React inspirés de Final Fantasy VII pour des interfaces modernes.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "design-et-ux"
+    },
+    {
+      "id": "9358910592b9",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T13:37:15.000Z",
+      "excerpt": "",
+      "summary": "L'IA accélère l'uniformisation culturelle mondiale en standardisant contenus et créations.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "impact-social-de-l-ia"
+    },
+    {
+      "id": "77d9247d3f2c",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T13:02:00.000Z",
+      "excerpt": "",
+      "summary": "L'algorithme de cryptographie P-256, utilisé depuis 29 ans, est considéré comme obsolète et vulnérable aux attaques.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "cryptographie-et-securite"
+    },
+    {
+      "id": "aeba406b47f2",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T12:12:10.000Z",
+      "excerpt": "https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-... https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5...",
+      "summary": "Tesla et SpaceX abandonnent leur projet de fusion après des discussions infructueuses.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "actualites-economiques-tech"
+    },
+    {
+      "id": "10ae8c369347",
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T11:53:21.000Z",
+      "excerpt": "",
+      "summary": "La conjecture de Poincaré lisse en dimension 4 est fausse, invalidant une hypothèse mathématique majeure.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "recherche-et-theorie"
+    },
+    {
+      "id": "97e21cfd9562",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T11:35:17.000Z",
+      "excerpt": "",
+      "summary": "Une chaîne de vulnérabilités critiques dans TeamViewer permet une exécution de code à distance, corrigée par des mises à jour urgentes.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-et-vulnerabilites"
+    },
+    {
+      "id": "5c1eb4c95579",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T10:46:20.000Z",
+      "excerpt": "",
+      "summary": "Une cabane alpine utilise LoRa pour une connectivité hors ligne, résolvant l'absence d'internet.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "connectivite-et-reseaux-alternatifs"
+    },
+    {
+      "id": "4e6df3a75f14",
+      "title": "@grafana/plugin-compat@0.13.2",
+      "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.2",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-07T09:57:20.000Z",
+      "excerpt": "@grafana/plugin-compat@0.13.2",
+      "summary": "Mise à jour de compatibilité des plugins Grafana corrigeant des bugs critiques pour les versions 10.x.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-et-outils"
+    },
+    {
+      "id": "26ddf1b7e972",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T09:06:27.000Z",
+      "excerpt": "",
+      "summary": "Android 17 fonctionne dans un onglet navigateur Linux via WebAssembly, simplifiant les tests et démos.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "emulation-et-virtualisation"
+    },
+    {
+      "id": "1431546ca00e",
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T08:43:46.000Z",
+      "excerpt": "",
+      "summary": "Les licences logicielles gratuites financées par la publicité ou les données remplacent les modèles payants traditionnels.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-economiques-du-logiciel"
+    },
+    {
+      "id": "880377bf1179",
+      "title": "v3.8.1",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.1",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-07T08:32:41.000Z",
+      "excerpt": "Important: Please read the migration guide . Bug fixes: [acme] Bump github.com/go-acme/lego/v5 to v5.8.2 ( #14413 @ldez ) [fastproxy] Do not block FastProxy requests waiting for the response headers ( #14308 @kevinpollet ) [http3] Bump github.com/quic-go/quic-go to v0.66.0 ( #14373 @jnoordsij ) [k8s/crd, k8s/gatewayapi] Consider endpoints with a nil ready condition as ready ( #14223 @zl86790 ) [k8s/ingress] Fallback to ClusterIP when published service has no ExternalIPs ( #13357 @goingforstudying-ctrl ) [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [kv] Bump go.etcd.io/etcd modules to v3.7.4 ( #14429 @amazon7737 ) [metrics] Fix open connections gauge with StatsD and InfluxDB2 ( #14374 @rtribotte ) [plugins] Resolve WASM plugin mounts with os.Root ( #14435 @juliens ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls] Fix panic when serving a nil default TLS certificate ( #14407 @lingyicute ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley ) Documentation: [k8s] Fix crossProviderNamespaces default in documentation ( #14399 @kevinpollet ) [middleware, service] Warn on unlimited body buffering in mirroring, failover and forwardAuth ( #14415 @kunalvirwal ) [plugins] Document Yaegi v2 opt-in on the Extend Traefik page ( #14368 @nmengin ) Add v3.8 to supported version docs ( #14369 @jnoordsij ) Document that the Forwarded header is passed through unchanged ( #14385 @emilevauge ) Update active support end date for v3.7 ( #14370 @kevinpollet )",
+      "summary": "Traefik v3.8.1 corrige des bugs critiques dont des problèmes TLS, HTTP/3 et Kubernetes, avec des améliorations de sécurité et de stabilité.",
+      "theme": "helm-traefik",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "0741ceb06174",
+      "title": "v3.7.21",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.7.21",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-07T08:31:51.000Z",
+      "excerpt": "Important: Please read the migration guide . Bug fixes: [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [plugins] Resolve WASM plugin mounts with os.Root ( #14435 @juliens ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley ) Documentation: [k8s] Fix crossProviderNamespaces default in documentation ( #14399 @kevinpollet ) [middleware, service] Warn on unlimited body buffering in mirroring, failover and forwardAuth ( #14415 @kunalvirwal ) Update active support end date for v3.7 ( #14370 @kevinpollet )",
+      "summary": "Traefik v3.7.21 corrige des bugs Kubernetes, TLS et plugins, avec des avertissements sur les configurations critiques.",
+      "theme": "helm-traefik",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "13cbbedf446e",
+      "title": "v2.11.65",
+      "url": "https://github.com/traefik/traefik/releases/tag/v2.11.65",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-07T08:30:32.000Z",
+      "excerpt": "Important: Please read the migration guide . Bug fixes: [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley )",
+      "summary": "Traefik v2.11.65 corrige des bugs Kubernetes, TLS et services, avec des alertes sur les configurations critiques.",
+      "theme": "helm-traefik",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "1b329dbc489c",
+      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "excerpt": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language. The set of languages is configured in a single flow block, eliminating the need for conditional logic or multiple flow blocks. For example, a flow can start by enabling conversational analytics, then provide customers with a greeting and a choice of language. Conversational analytics seamlessly transitions across the language choice and continues tracking language switches throughout the interaction. To learn more about conversational analytics, see the Connect Customer Administrator Guide . For a list of conversational analytics features by AWS Region, refer to Availability of Connect Customer features by Region . To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website .",
+      "summary": "Amazon Connect Customer analyse désormais les conversations en 5 langues avec détection automatique et résumé dans la langue dominante.",
+      "theme": "ia-contact-center",
+      "score": 80,
+      "dynamicTheme": "ia-generative-et-modeles"
+    },
+    {
+      "id": "5ea1bc405ccc",
+      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "excerpt": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs. To learn more about conversational analytics, see the Connect Customer Administrator Guide . For a list of conversational analytics features by AWS Region, refer to Availability of Connect Customer features by Region . To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website.",
+      "summary": "Amazon Connect Customer offre des analyses conversationnelles en temps réel pour améliorer l'IA et l'assistance humaine dans les interactions clients.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "ia-generative-et-modeles"
+    },
+    {
+      "id": "1850c2081417",
+      "title": "SRE Weekly Issue #546",
+      "url": "https://sreweekly.com/sre-weekly-issue-546/",
+      "source": "sre-weekly",
+      "sourceName": "SRE Weekly (newsletter)",
+      "publishedAt": "2026-12-07T04:58:33.000Z",
+      "excerpt": "View on sreweekly.com A message from our sponsor, JAMS Software : Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams escalation until someone acknowledges every feature free for 14 days, no credit card ☞ Start a side-by-side test Preventing stress injuries in software incident response Dr. Laura Maguire wants to know: what impact does the stress of incident response have on us? This is a form where you can express interest in being in this working group to learn more. Dr. Laura Maguire Why you shouldn&#8217;t do application-level sharding A very detailed argument for locating your sharding logic in a separate layer between the application and the database. Of course, this is exactly what you&#8217;d expect to hear from a sharding-as-a-service vendor, but the sales pitch is limited and late in the article after a lot of really great content. Ahmed Darwich &mdash; PlanetScale Nightmare mode: simulating disk failures How do you simulate abrupt power failure and lost disk writes? These folks did it with a purpose-built FUSE filesystem. Anjana Ratnayake and Teymour Aldridge &mdash; Antithesis Outgrowing Lambda Functions, Not Lambda Honeycomb has spoken at length about their massive use of massive AWS Lambda concurrency to achieve fast queries. It came with a price, and it&#8217;s pretty cool to see how they knocked that price down with their own private Lambda fleet. Liz Fong-Jones &mdash; Honeycomb The side quest that freed 10% of our database This is how we took a single query from using 34% of our DB cpu time to just 0.3%, all in the gaps between doing what we were supposed to be doing. The bit about convincing Postgres to use the new index is especially interesting. Bertie White &mdash; incident.io September 29 Outage Incident Report: What we learnt This outage was triggered by a series of changes to our deployment platforms that resu",
+      "summary": "Atlassian arrête Opsgenie en 2027, nécessitant une migration vers une solution alternative avant cette date.",
+      "theme": "ccaas-genesys",
+      "score": 85,
+      "dynamicTheme": "outils-et-plateformes-sre"
+    },
+    {
+      "id": "0d6ac4e5b580",
+      "title": "Helm v4.3.3",
+      "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
+      "source": "helm-releases",
+      "sourceName": "Helm (releases GitHub)",
+      "publishedAt": "2026-12-07T04:16:01.000Z",
+      "excerpt": "Helm v4.3.3 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack : for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwjh-ccg7 GHSA-qjw6-785x-f32h GHSA-h9jf-x595-f46h (a blog post will be written with an overview and these release notes updated with the link once published) Installation and Upgrading Download Helm v4.3.3. The common platform binaries are here: MacOS amd64 ( checksum / 5507653dc84c6df03802241446486777b421737ea15cf16f5bc59db8b31244fe) MacOS arm64 ( checksum / f9159afca8952e25e7fd4f9b74b07cb402b11a6c38c5366f930cfd2ef27f5462) Linux amd64 ( checksum / 6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656) Linux arm ( checksum / 747d3a201387f067c263c4a1f4262215fb4484434c39fe83f148dfe318776c7b) Linux arm64 ( checksum / 4df87b2eb63600185b960efb3eb16524e4cc50a0165555943639fae4ca462637) Linux i386 ( checksum / b31d9e3ca7271e2ac299022e6b28cd364d5ec3c83a8346b3e9d66dda0a430f91) Linux loong64 ( checksum / b8dba892dff4cb7dd128aa222edbe02b739dcf675ff10aacf122658ebfddd344) Linux ppc64le ( checksum / 5aac63dde5f64ba186985b4410a04e582cafa2009a3fbf4c3647dc113d7a4982) Linux s390x ( checksum / 29c62fadb96944fe5f058f2cd51f672add647bb8d3244e6d8935be168b34eede) Linux riscv64 ( checksum / e5f4329fe9d14c03792786b6ed80ea37f064d10de0c9d3f4b402ba317da98f0b) Windows amd64 ( checksum / ba71dfd72058f833fdbda342c8679afe934e5685b453c8adb5eea32ed56b8d18) Windows arm64 ( checksum / 1ceedde39647d3ea2a06d1d2af3ef0e9133834400948339243c0032fb6b0a074) The Quickstart Guide will get you going from there. For upgrade instructions or detailed installation notes, check the install guide . You can also use a scr",
+      "summary": "Helm v4.3.3 corrige plusieurs vulnérabilités de sécurité, incitant à une mise à jour immédiate pour les utilisateurs.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "b62a89bb4299",
+      "title": "Helm v3.22.2",
+      "url": "https://github.com/helm/helm/releases/tag/v3.22.2",
+      "source": "helm-releases",
+      "sourceName": "Helm (releases GitHub)",
+      "publishedAt": "2026-12-07T04:15:22.000Z",
+      "excerpt": "Helm v3.22.2 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack : for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwjh-ccg7 GHSA-qjw6-785x-f32h GHSA-h9jf-x595-f46h (a blog post will be written with an overview and these release notes updated with the link once published) Installation and Upgrading Download Helm v3.22.2. The common platform binaries are here: MacOS amd64 ( checksum / 207f2af3587941c4556e78ed8ef00ec6cefd0c4bb9e467aed7e468c2038b7896) MacOS arm64 ( checksum / b27f240a5dd58a5a13173b90427fcd6a231f99dc8f3a5ae0246bac3766d0f189) Linux amd64 ( checksum / ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd) Linux arm ( checksum / 268c5dcf8dfe561a43d706bcdb8b93bd0ee8702682f2c8e6b371f222dd67dfdd) Linux arm64 ( checksum / 1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d) Linux i386 ( checksum / 002dd6526e704e8b68ee072aca9346cda8409c1fe3983a562f0531ae47341edb) Linux ppc64le ( checksum / 05ca6746929e80b7589ae91cdbf4973535b0e59f4f873c12ea963cdd78a801dd) Linux s390x ( checksum / 4e4ad2436aa02594613d2e51b840d66869d2cd4ec22cd4d9f044f53df2cb0c1c) Linux riscv64 ( checksum / 3c941a1becda174203557ecd9d347e0c089192d8f87b876430923176fb5d2379) Windows amd64 ( checksum / 2e61fef33f1cf2ba7ec08e6d17b7863d5b1ce1a008bef8a5077237fedce1e33d) Windows arm64 ( checksum / e27ce6fbff78c6fc010e7fa670cf1a07f699fbb2ce2fb70377b153dc023e42da) The Quickstart Guide will get you going from there. For upgrade instructions or detailed installation notes, check the install guide . You can also use a script to install on any system with bash . What's Next 3.22.3 will contain only bug fixes. 3.",
+      "summary": "Helm v3.22.2 corrige des vulnérabilités de sécurité critiques, incitant à une mise à jour immédiate.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "791bf212cece",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612070212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612070212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-07T02:12:29.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, avec des binaires disponibles.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-et-outils"
+    },
+    {
+      "id": "8faa522fb762",
+      "title": "cmd/builder/v0.167.0-nightly.202612070212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612070212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-07T02:12:27.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.167.0) avec des binaires disponibles.",
+      "theme": "observabilite",
+      "score": 55,
+      "dynamicTheme": "observabilite-et-outils"
+    },
+    {
+      "id": "fbcb45b39317",
+      "title": "v0.167.0-nightly.202612070212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612070212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-07T02:12:17.000Z",
+      "excerpt": "v0.167.0-nightly.202612070212: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour et corrections mineures.",
+      "theme": "observabilite",
+      "score": 50,
+      "dynamicTheme": "observabilite-et-outils"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "AWS Quick introduit des jeux de données d'usage pour une observabilité organisationnelle, tandis que Grafana et OpenTelemetry publient des mises à jour de compatibilité et de sécurité.",
+      "topArticles": [
+        "4e6df3a75f14",
+        "40e42ef34569",
+        "791bf212cece",
+        "8faa522fb762",
+        "fbcb45b39317"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs vulnérabilités critiques sont signalées : faille dans Hex.pm, chaîne de vulnérabilités dans TeamViewer, obsolescence de P-256, et corrections majeures dans Helm 3.22.2 et 4.3.3.",
+      "topArticles": [
+        "97e21cfd9562",
+        "0d6ac4e5b580",
+        "b62a89bb4299",
+        "d07eeac94883",
+        "77d9247d3f2c"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Amazon Connect étend ses capacités d'analyse conversationnelle multilingue et en temps réel, renforçant l'intégration de l'IA dans les interactions clients.",
+      "topArticles": [
+        "ee0ef457493f",
+        "5ea1bc405ccc",
+        "1b329dbc489c"
+      ]
+    },
+    {
+      "id": "helm-traefik",
+      "label": "Helm / Traefik",
+      "trend": "Traefik publie plusieurs versions (v3.8.1, v3.7.21, v2.11.65) corrigeant des bugs critiques en TLS, HTTP/3 et Kubernetes, avec des alertes sur les configurations sensibles.",
+      "topArticles": [
+        "880377bf1179",
+        "0741ceb06174",
+        "13cbbedf446e"
+      ]
+    },
+    {
+      "id": "cicd-gitlab",
+      "label": "CI/CD — GitLab CI",
+      "trend": "GitHub Actions subit une panne majeure perturbant les workflows CI/CD et les déploiements automatisés, mettant en lumière la dépendance critique aux solutions externes.",
+      "topArticles": [
+        "5ee9eea34e57"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Amazon ElastiCache pour Valkey annonce une durabilité en Europe (cloud souverain allemand) avec zéro perte de données, tandis que les releases Kubernetes restent stables.",
+      "topArticles": [
+        "d461728f4ccc"
+      ]
+    },
+    {
+      "id": "ccaas-genesys",
+      "label": "CCaaS — Genesys Cloud",
+      "trend": "Atlassian annonce l'arrêt d'Opsgenie en 2027, nécessitant une migration vers une solution alternative pour les équipes SRE utilisant cette plateforme.",
+      "topArticles": [
+        "1850c2081417"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures et correctifs critiques",
+      "trend": "Plusieurs correctifs majeurs sont publiés aujourd'hui, notamment pour Traefik (versions 3.8.1, 3.7.21, 2.11.65) et Helm (v4.3.3, v3.22.2), avec des alertes sur des vulnérabilités de sécurité et des problèmes TLS/Kubernetes. Ces mises à jour impactent directement la stabilité et la sécurité des infrastructures.",
+      "topArticles": [
+        "0d6ac4e5b580",
+        "b62a89bb4299",
+        "880377bf1179",
+        "0741ceb06174",
+        "13cbbedf446e"
+      ]
+    },
+    {
+      "id": "ia-generative-et-modeles",
+      "label": "IA générative et modèles de langage",
+      "trend": "Cohere lance Transcribe 2, un modèle open-weight de reconnaissance vocale amélioré, tandis qu'Amazon Bedrock étend ses capacités avec une console unifiée et la recherche web pour les modèles OpenAI GPT. Amazon Connect intègre aussi des analyses conversationnelles multilingues en temps réel.",
+      "topArticles": [
+        "ee0ef457493f",
+        "5ea1bc405ccc",
+        "1b329dbc489c",
+        "a309e17eedca",
+        "5c72539376cc"
+      ]
+    },
+    {
+      "id": "observabilite-et-outils",
+      "label": "Observabilité et outils de monitoring",
+      "trend": "AWS Quick introduit des jeux de données d'usage pour une observabilité organisationnelle, tandis que Grafana et OpenTelemetry publient des mises à jour de compatibilité et de nouvelles versions nightly pour renforcer le monitoring des infrastructures.",
+      "topArticles": [
+        "4e6df3a75f14",
+        "791bf212cece",
+        "8faa522fb762",
+        "fbcb45b39317"
+      ]
+    },
+    {
+      "id": "securite-et-vulnerabilites",
+      "label": "Sécurité et vulnérabilités critiques",
+      "trend": "Plusieurs failles critiques sont signalées : Hex.pm corrige une faille dans les dépendances, TeamViewer publie des correctifs urgents pour des vulnérabilités d'exécution de code à distance, et des législateurs enquêtent sur la sécurité des données des entreprises de vérification d'identité.",
+      "topArticles": [
+        "97e21cfd9562",
+        "d07eeac94883",
+        "90ac76e5f96e"
+      ]
+    },
+    {
+      "id": "securite-reseau-et-outils",
+      "label": "Sécurité réseau et outils de protection",
+      "trend": "Little Snitch 7 améliore le contrôle réseau sur macOS avec de nouvelles règles et une interface modernisée, tandis qu'une étude révèle les risques des infrastructures de backhaul des proxys résidentiels, exploitant des vulnérabilités majeures.",
+      "topArticles": [
+        "2431274af3c4",
+        "4c5e91a61efa"
+      ]
+    },
+    {
+      "id": "incidents-infrastructure",
+      "label": "Incidents et perturbations d'infrastructure",
+      "trend": "GitHub Actions subit une panne majeure perturbant les workflows CI/CD et les déploiements automatisés, illustrant la dépendance critique aux outils d'intégration continue dans les pipelines modernes.",
+      "topArticles": [
+        "5ee9eea34e57"
+      ]
+    },
+    {
+      "id": "architecture-logicielle",
+      "label": "Architecture logicielle et modularité",
+      "trend": "Bento propose une approche pour décomposer les logiciels en modules réutilisables, facilitant la maintenance et l'évolutivité. Par ailleurs, Atlassian annonce la fin d'Opsgenie en 2027, poussant les équipes à migrer vers des alternatives.",
+      "topArticles": [
+        "c89160626087"
+      ]
+    },
+    {
+      "id": "cryptographie-et-securite",
+      "label": "Cryptographie et sécurité des données",
+      "trend": "L'algorithme P-256, utilisé depuis 29 ans, est considéré comme obsolète et vulnérable, marquant un tournant dans les standards de cryptographie. Les entreprises de vérification d'identité font aussi l'objet d'enquêtes pour des failles potentielles.",
+      "topArticles": [
+        "77d9247d3f2c"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 37,
+    "promptTokens": 15900,
+    "completionTokens": 5422,
+    "estimatedCostEur": 0.005918544
+  }
+}
