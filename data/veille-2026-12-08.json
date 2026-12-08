@@ -1,0 +1,747 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T19:27:28.025Z",
+  "window": {
+    "from": "2026-12-07T19:27:28.025Z",
+    "to": "2026-12-08T19:27:28.025Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 22
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 2
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 1
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 6
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 2
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "1070e61b012f",
+      "title": "Making sites using Cloudflare easier to find",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-08T19:06:08.000Z",
+      "excerpt": "In October, we shared early results from our research pilot. Using insights from sites that made up only about 1% of Cloudflare&#x27;s network, OpenAI discovered and indexed hundreds of millions of web pages it hadn&#x27;t seen before. Those pages were public — they were just hard to find. The other 99% of our network wasn&#x27;t part of the pilot. Starting January 15, 2027, we&#x27;re extending this to every site on Cloudflare, on every plan. A new setting, Share site and page insights , helps your site get discovered, and helps search and AI services keep up as it changes. The goal is for more of your pages to be found, with fewer wasted requests to your site. We&#x27;re enabling it for everyone, but you remain in control. A single switch in your dashboard turns it off. Here&#x27;s what we share, what we don&#x27;t, how your existing controls apply, and how to opt out. Being found comes first How people find information is changing. Think about why you choose the small businesses in your life. You go to the deli because the person behind the counter remembers your name, or to the dry cleaner because it&#x27;s on your way home. More and more, though, an AI assistant or agent does the looking for you, and it cares about neither. It has all the time it needs, and it picks what it knows the most about. That favors whoever is already well known. A lot of what&#x27;s useful on the web is specific and rarely linked to: the application deadline for a local arts grant, the events calendar at an independent bookshop, this week&#x27;s timetable at a local swimming pool. Crawlers find most pages by following links, so pages like these get missed. And if an assistant or agent doesn&#x27;t know your page exists, it can&#x27;t cite it, recommend it, or send anyone to it. Cloudflare knows these pages exist because requests for them pass through our network. That traffic tells us a page is there, whether it loads, and how much interest it gets. Each of these is an insight: a line ",
+      "summary": "Cloudflare active l'indexation de tous ses sites par IA dès 2027 pour améliorer leur visibilité et réduire les requêtes inutiles.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cloud-ia-indexation"
+    },
+    {
+      "id": "148b03902e4a",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T18:09:27.000Z",
+      "excerpt": "",
+      "summary": "19 sénateurs américains ont reçu 1,2M$ de dons liés à Anthropic lors d'une audition sur Nvidia et les puces chinoises.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "geopolitique-ia"
+    },
+    {
+      "id": "0d5f0719e6b2",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T17:50:55.000Z",
+      "excerpt": "",
+      "summary": "GitHub Copilot Fusion domine les agents de codage avec un tiers du coût des solutions concurrentes.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-dev-ia"
+    },
+    {
+      "id": "fdbeda72aadb",
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T17:15:28.000Z",
+      "excerpt": "",
+      "summary": "Frank Miller, créateur de Batman: Dark Knight et Sin City, meurt à 69 ans, marquant la fin d'une ère dans la BD.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "culture-pop"
+    },
+    {
+      "id": "e57e32f7c1be",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T17:03:55.000Z",
+      "excerpt": "",
+      "summary": "Google lance Nano Banana 3, un modèle IA léger optimisé pour les appareils mobiles et embarqués.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "ia-mobile-embarque"
+    },
+    {
+      "id": "bb3d53942d34",
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "excerpt": "",
+      "summary": "L'IA en 2026 sera 10 fois plus performante et accessible, bouleversant les infrastructures et outils existants.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "futur-ia-infrastructure"
+    },
+    {
+      "id": "c35d5278e12b",
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T16:59:41.000Z",
+      "excerpt": "",
+      "summary": "L'UE impose discrètement une surveillance de masse via Chat Control, contournant les débats publics.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "reglementation-surveillance"
+    },
+    {
+      "id": "11a77dd5a0e9",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T16:36:12.000Z",
+      "excerpt": "",
+      "summary": "La vie a sept secrets mais l'auteur n'en retient qu'un à la fois, révélant une approche simplifiée de la complexité.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "divers-humour"
+    },
+    {
+      "id": "ff763366b879",
+      "title": "Kite Gas/Fuel Ship",
+      "url": "https://www.oceanergy.com/kite-gas-fuel-ship/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T16:33:59.000Z",
+      "excerpt": "",
+      "summary": "Un navire cargo utilise une voile kite pour réduire de 30% sa consommation de carburant et ses émissions.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "green-tech-logistique"
+    },
+    {
+      "id": "8a3fcc6c0e74",
+      "title": "3.17.0-rc.1 / 2026-12-08",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-08T16:29:04.000Z",
+      "excerpt": "Small rc bump to include big opt-in optimization for remote write users 🤗 [FEATURE] Remote Write: Add experimental queue_config.shard_by_labels to shard remote-write queues by configured label values. #20714",
+      "summary": "Prometheus 3.17.0-rc.1 optimise l'écriture distante via un sharding expérimental par labels.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "523b063e82e9",
+      "title": "The Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T16:16:49.000Z",
+      "excerpt": "",
+      "summary": "L’article discute de la singularité technologique, un point où l’IA dépasserait l’intelligence humaine, bouleversant l’avenir.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "futur-ia-theorique"
+    },
+    {
+      "id": "650077d09765",
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T16:04:57.000Z",
+      "excerpt": "",
+      "summary": "Les avancées en physique des plasmas rapprochent la fusion nucléaire d'une énergie propre et illimitée.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "energie-fusion"
+    },
+    {
+      "id": "4871ac2c1e2a",
+      "title": "13.4.0",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-08T15:35:08.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-88965 Features and enhancements Alerting: Ignore Threshold expression evaluators in rule fingerprint #136385 , @yuri-tceretian AuthN: Fetch tenant quota settings (Enterprise) BrowseDashboards: Stop the request per selected search result #139695 , @Clarity-89 Combobox: Truncate clipped values with an ellipsis #135856 , @Clarity-89 Command palette: Ignore Shift+Enter for result activation #137579 , @Clarity-89 Dashboards: Keep ad hoc multi-value operators after a version restore, JSON save or discard #137380 , @nicwestvold Dashboards: Restore deleted dashboards when their legacy ID was taken #138152 , @Clarity-89 Data Source: Add series_limit option to fail Prometheus queries with too many series #137921 , @adamyeats Folders: Enable starred folders for all users #136846 , @Clarity-89 Folders: Remove the foldersAppPlatformAPI feature toggle #136936 , @Clarity-89 Git Sync: Track queue entries separately and exclude retry backoff #134741 , @ferruvich Home: Show your next on-call shift up to six months ahead #139206 , @Clarity-89 Homepage: Show the redesigned homepage to all users #136272 , @Clarity-89 Log Details Stack Trace: Add support to display full screen #137088 , @matyax Log Details: Fully deprecate displayed fields controls - #136291 #136332 , @matyax Log Line: Show in the list when a log line containts log-related fields or a stack trace #136039 , @matyax Logs Panel: Extract infinite scroll log line renderer for better performance #136345 , @matyax Logs Table: Show in the list when a log line containts log-related fields or a stack trace #136161 , @matyax Logs: Add support for infinite scrolling in the top direction #138121 , @matyax Middleware: Stop logging gzip warnings for 304 and 204 responses #136097 , @lazerg Notebooks: Open a new notebook from the kind registry in edit mode #139573 , @Clarity-89 Playlists: Add per-dashboard interval support #137146 , @evictorero Plugins: Preinstall Grafan",
+      "summary": "Grafana 13.4.0 corrige une faille critique et améliore l'alerte, l'authentification et l'interface utilisateur.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "d96c261218c3",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T15:34:23.000Z",
+      "excerpt": "",
+      "summary": "Anthropic paie 1,1 milliard de livres sterling pour régler un litige majeur, un record dans le secteur.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "litiges-ia-economiques"
+    },
+    {
+      "id": "4dd9e693ac6d",
+      "title": "13.3.3",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.3.3",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-08T15:29:23.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-111006 Security: Fix CVE-2026-88965 Bug fixes Homepage: Fix firing alerts failing to load for users in many teams #139098 , @grafana-writer[bot]",
+      "summary": "Grafana 13.3.3 corrige deux vulnérabilités critiques et un bug d'alertes pour les équipes multiples.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "f99a440ff6b9",
+      "title": "13.2.8",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.2.8",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-08T15:22:47.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-111006 Security: Fix CVE-2026-88965 Bug fixes Dashboards: Keep tags set on a new dashboard when saving it #131499 , @grafana-writer[bot]",
+      "summary": "Grafana 13.2.8 corrige deux CVE critiques et préserve les tags des dashboards lors de leur sauvegarde.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "ded1a0c43b21",
+      "title": "13.1.12",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.1.12",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-08T15:18:55.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-111006 Security: Fix CVE-2026-88965 Security: Fix CVE-2026-89048",
+      "summary": "Grafana 13.1.12 corrige trois vulnérabilités critiques de sécurité (CVE-2026-111006, CVE-2026-88965, CVE-2026-89048).",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "4cf464d1ad9d",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T15:15:31.000Z",
+      "excerpt": "",
+      "summary": "Australia Post victime d'un piratage exposant les données de 5 millions de clients.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "cybersec-incidents"
+    },
+    {
+      "id": "978cae283c10",
+      "title": "Updates to R2 Pricing in 2027",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T15:11:58.000Z",
+      "excerpt": "",
+      "summary": "Cloudflare annonce une révision des tarifs de R2 en 2027, impactant les coûts de stockage et de bande passante.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cloud-prix-strategie"
+    },
+    {
+      "id": "9a4f30e6712a",
+      "title": "13.0.15",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.0.15",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-08T15:09:16.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-111006 Security: Fix CVE-2026-88965 Security: Fix CVE-2026-89048",
+      "summary": "Grafana 13.0.15 corrige trois vulnérabilités de sécurité critiques (CVE-2026-111006, CVE-2026-88965, CVE-2026-89048).",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "47b03abde8cb",
+      "title": "12.4.17",
+      "url": "https://github.com/grafana/grafana/releases/tag/v12.4.17",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-08T15:05:14.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-111006 Security: Fix CVE-2026-88965 Security: Fix CVE-2026-89048",
+      "summary": "Grafana 12.4.17 corrige trois vulnérabilités de sécurité critiques (CVE-2026-111006, CVE-2026-88965, CVE-2026-89048).",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "88d5387b9160",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T14:48:53.000Z",
+      "excerpt": "",
+      "summary": "Donald Knuth révèle des détails inédits sur l’influence de Claude Shannon dans ses travaux sur *The Art of Computer Programming*.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "histoire-informatique"
+    },
+    {
+      "id": "ca26fe07fae3",
+      "title": "v0.317.0-rc.1",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.1",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-08T14:35:00.000Z",
+      "excerpt": "v0.317.0-rc.1",
+      "summary": "Prometheus v0.317.0-rc.1 corrige des bugs critiques et améliore la stabilité avant la sortie stable.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "663ac73a4391",
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T14:01:33.000Z",
+      "excerpt": "",
+      "summary": "Tous les outils d'infrastructure finissent par héberger un serveur Minecraft, souvent par détournement ludique.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "infra-humour"
+    },
+    {
+      "id": "984b97d61b2c",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T12:57:15.000Z",
+      "excerpt": "",
+      "summary": "HashiCorp corrige une faille critique dans ses systèmes CI, impactant la sécurité de ses outils cloud.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "cybersec-outils"
+    },
+    {
+      "id": "5913f6a41785",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T12:47:49.000Z",
+      "excerpt": "Setup: https:&#x2F;&#x2F;x.com&#x2F;DanyBittel&#x2F;status&#x2F;2097631968401777102 Morpho Achilles: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f51d32be Morpho Rhetenor: Helena: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;e9214ff8 Morpho Telemachus: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f01c6926 Morpho Peleides: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;baaae044",
+      "summary": "Des splats gaussiens 3D ultra-réalistes de papillons Morpho Didius rendent la modélisation d'insectes plus précise et immersive.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "3d-modelisation"
+    },
+    {
+      "id": "5f2a21e9819a",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T12:47:36.000Z",
+      "excerpt": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude&#x2F;Codex when I need them. It&#x27;s free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CLI does summaries, tags, drafts and auto-spam 4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don&#x27;t know I opened it What it can&#x27;t, yet: 1. It&#x27;s local, so no mobile support 2. Gmail only 3. No local models support. AI features use Claude CLI, so that text goes to Anthropic You can run a quick demo without connecting anything: \"bun i && bun run demo\". If you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes. I know that many spend hours in email every day and want to optimize&#x2F;automate different things. I see Minimail as a primitive or starting point for others to build on. So fork it and tell your Claude&#x2F;Codex what you wish your Gmail would do. Any feedback is welcome.",
+      "summary": "Minimail centralise plusieurs comptes Gmail avec IA locale (Claude) pour automatiser tri, réponses et désinscriptions sans frais.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-dev-ia"
+    },
+    {
+      "id": "7a555a4b816e",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T12:29:24.000Z",
+      "excerpt": "",
+      "summary": "Le forum de War Thunder, connu pour fuiter des secrets d'État, ferme définitivement après des années de controverses.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "cybersec-controverses"
+    },
+    {
+      "id": "719fb748b2d4",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "excerpt": "",
+      "summary": "Le développement de modèles LLM locaux devient accessible, réduisant la dépendance au cloud et aux APIs externes.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "ia-locale"
+    },
+    {
+      "id": "3b9dbfbea15a",
+      "title": "cmd/builder/v0.167.0-nightly.202612080211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612080211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-08T02:11:36.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.167.0) disponible pour tests et intégrations.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-telemetrie"
+    },
+    {
+      "id": "e70792198571",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612080211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612080211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-08T02:11:35.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly v0.167.0 du superviseur OpAMP pour le Collector OpenTelemetry.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-telemetrie"
+    },
+    {
+      "id": "d4d5e8a8e7ca",
+      "title": "v0.167.0-nightly.202612080211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612080211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-08T02:11:22.000Z",
+      "excerpt": "v0.167.0-nightly.202612080211: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour et corrections.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-telemetrie"
+    },
+    {
+      "id": "fefa7d5fa48c",
+      "title": "This Week in Spring - December 8th, 2026 ",
+      "url": "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Hi, Spring fans! I’m in beautiful Brisbane for the amazing YOW! show. It’s summertime here in the southern hemisphere, so the experience is doubly great: fantastic content indoors and great fun outdoors. It’s been a bit hectic for me, though, because while all this has been happening, two projects I’ve been looking forward to for a long time finally landed: Spring AI Agent, built in collaboration with the wonderful JetBrains Koog team, and the supporting Stream Source library. As you can imagine, there’s a lot to cover, so let’s jump right into this week’s roundup. The New Spring AI Agent Module - YouTube - I, of course, made a video covering the release announcement, and I’ll have a deeper demo and explainer coming soon. Spring AI Agent Introduction and Recipes - Craig Walls introduces the new Spring AI project, Spring AI Agent, and says he’s also publishing an extra Spring AI Recipes post to help people get started. The post highlights strongly typed agent contracts, agent composition, graph-based orchestration, durable execution, session memory, and compaction. He says this article walks through building the first agent and previews more recipes soon. Spring AI Agents for Java Developers - Richard Seroter says Spring’s developer experience makes it a strong fit for Java and JVM-based agents. He also says he used an AI tool to build a graph orchestrator and multi-agent system from Spring AI Agent and deployed it successfully to Google Cloud Run. The announcement highlights type-safe agent foundations for Java and Kotlin, including graph composition, durable execution, interoperability, and streaming support. The New Session Memory in Spring AI 2.1 - YouTube - I took a look at the new Session Memory capability in Spring AI 2.1. This is an important building block for agentic systems and services. Spring AI Session API for Agent State - Christian Tzolov explains that in Spring AI 2.1, a session is an append-only event log rather than the model’s context, which lets ",
+      "summary": "Spring AI Agent et Stream Source sortent, simplifiant les agents IA et leur orchestration pour les développeurs Java.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "frameworks-java-ia"
+    },
+    {
+      "id": "893b74298f9d",
+      "title": "Fullstack rendering with Spring and Compose HTML",
+      "url": "https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "In the last few months, I have been exploring a new way to render web pages in Spring applications with Compose HTML in collaboration with JetBrains, who recently shared their side of the story in the Exploring Compose HTML for Server-Side Rendering blog post. Today, I am happy to share spring-compose-html , an experimental Spring integration for the Compose HTML Early Access Preview. It renders typed @Composable functions as HTML pages on the server side with Spring MVC (or Spring WebFlux), with optional client-side hydration with Kotlin/Wasm which is now stable or Kotlin/JS. Components are written in Kotlin, but the rest of your application can be written in Java, as shown below . The server renders the whole page (1), the browser displays it immediately (2), and only the interactive islands are hydrated (3). Why Compose HTML? One language from server to browser : the same typed components can be rendered on the server and, when needed, made interactive in the browser, without a separate frontend project. Rendering pages on the server and hydrating only the interactive parts shares some principles with the Astro Islands architecture or Next.js Server-Side Rendering . Type-safe and secure : pages are regular Kotlin functions compiled at build time, with no template parsed or expression language evaluated at runtime, which makes Compose HTML immune by design to the server-side template injection vulnerabilities that have regularly affected template engines. Components only receive typed parameters, so errors like a misspelled property are caught at compile time, and text and attribute values are HTML-escaped by default. Fast : since there is no template to interpret, Compose HTML renders roughly 5x to 10x more pages per second than Thymeleaf or JMustache, as shown in the performance section below. Proven : it reuses the declarative programming model and runtime that millions of Android developers rely on to build mobile UIs with Jetpack Compose , applied to HTML and",
+      "summary": "Spring intègre Compose HTML pour du rendu serveur complet avec hydratation partielle, unifiant backend/frontend en Kotlin.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "frameworks-java-frontend"
+    },
+    {
+      "id": "5a8e0929f182",
+      "title": "JDK 28: Discontinued Primitive Pattern Preview - Quality Outreach Heads-up",
+      "url": "https://inside.java/2026/12/08/quality-heads-up/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "JDK 28 discontinues the preview of primitive patterns and removes the feature, which was first previewed in JDK 23.",
+      "summary": "JDK 28 supprime définitivement le prévisualisation des motifs primitifs, une fonctionnalité introduite dans JDK 23.",
+      "theme": "java-jvm",
+      "score": 85,
+      "dynamicTheme": "langages-jdk"
+    },
+    {
+      "id": "c30163424069",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T23:34:06.000Z",
+      "excerpt": "",
+      "summary": "Alpöge affirme avoir prouvé des conjectures majeures en théorie des nombres comme ABC et Vojta.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "math-theorie-nombres"
+    },
+    {
+      "id": "3bd6ee5dbca1",
+      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T22:21:00.000Z",
+      "excerpt": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications. MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to purge processed data from repartition topics. These applications can clean up that data as required, preventing unnecessary data accumulation and storage charges. DeleteRecords API support is available for new and existing clusters in all AWS Regions where Express brokers are available, at no additional cost. You can use the API through existing Kafka tools, including kafka-delete-records.sh. To learn more, see the Amazon MSK Developer Guide .",
+      "summary": "Amazon MSK Express supporte désormais l'API DeleteRecords pour supprimer des données avant un offset, réduisant les coûts de stockage.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cloud-bases-donnees"
+    },
+    {
+      "id": "80c9984d9231",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "excerpt": "https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;",
+      "summary": "Les utilisateurs non privilégiés peuvent détourner des ports TCP sur Linux depuis le noyau 4.11.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-linux"
+    },
+    {
+      "id": "d5c15ebfea65",
+      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "excerpt": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet. For more information on the over 150 Direct Connect locations worldwide, visit the locations section of the Direct Connect product detail pages . Or, visit our getting started page to learn more about how to purchase and deploy Direct Connect.",
+      "summary": "AWS ajoute un nouveau site Direct Connect près de Columbus, Ohio, offrant des connexions privées sécurisées à 10/100 Gbps vers toutes les régions AWS.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "cloud-infrastructure-reseau"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Plusieurs releases critiques de Grafana (13.4.0, 13.3.3, 13.2.8, 13.1.12, 13.0.15, 12.4.17) et de Prometheus (3.17.0-rc.1, v0.317.0-rc.1) sont publiées aujourd'hui, avec des corrections de vulnérabilités de sécurité majeures et des améliorations d'alertes. OpenTelemetry Collector voit aussi des versions nightly (v0.167.0) disponibles pour tests.",
+      "topArticles": [
+        "4871ac2c1e2a",
+        "8a3fcc6c0e74",
+        "4dd9e693ac6d",
+        "f99a440ff6b9",
+        "ca26fe07fae3"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Deux vulnérabilités critiques sont signalées : une faille dans les systèmes CI de HashiCorp et une faille permettant le détournement de ports TCP sur Linux depuis le noyau 4.11. Par ailleurs, Australia Post annonce un piratage exposant les données de 5 millions de clients.",
+      "topArticles": [
+        "80c9984d9231",
+        "4cf464d1ad9d",
+        "984b97d61b2c"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "JDK 28 supprime définitivement le prévisualisation des motifs primitifs, une fonctionnalité introduite dans JDK 23. Spring annonce des évolutions majeures avec Spring AI Agent, Stream Source et le rendu fullstack avec Compose HTML.",
+      "topArticles": [
+        "5a8e0929f182",
+        "fefa7d5fa48c",
+        "893b74298f9d"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures (outils observabilité, monitoring, bases de données)",
+      "trend": "Plusieurs mises à jour critiques et majeures sont publiées aujourd'hui, notamment pour Grafana (versions 13.x et 12.x) et Prometheus (3.17.0-rc.1), avec des corrections de vulnérabilités et des optimisations. Ces outils sont centraux pour les plateformes SRE et nécessitent une attention immédiate pour éviter des risques de sécurité ou des incompatibilités.",
+      "topArticles": [
+        "4871ac2c1e2a",
+        "8a3fcc6c0e74",
+        "4dd9e693ac6d",
+        "f99a440ff6b9",
+        "ca26fe07fae3"
+      ]
+    },
+    {
+      "id": "observabilite-telemetrie",
+      "label": "Observabilité et télémétrie",
+      "trend": "Le projet OpenTelemetry Collector voit plusieurs mises à jour nightly (v0.167.0) pour ses composants builder et superviseur, avec des corrections et améliorations. Ces évolutions sont essentielles pour les équipes SRE qui dépendent de la collecte et de l'analyse des données de télémétrie pour garantir la stabilité et la performance des systèmes.",
+      "topArticles": [
+        "3b9dbfbea15a",
+        "e70792198571",
+        "d4d5e8a8e7ca"
+      ]
+    },
+    {
+      "id": "outils-dev-ia",
+      "label": "Outils de développement et agents IA",
+      "trend": "GitHub Copilot Fusion domine le marché des agents de codage avec un coût réduit d'un tiers par rapport aux concurrents, tandis que Minimail propose une solution centralisée pour gérer plusieurs comptes Gmail avec IA locale. Ces outils transforment les workflows des développeurs et des équipes DevOps en automatisant des tâches répétitives et en améliorant la productivité.",
+      "topArticles": [
+        "0d5f0719e6b2",
+        "5f2a21e9819a"
+      ]
+    },
+    {
+      "id": "cloud-ia-indexation",
+      "label": "Cloud et IA : indexation et visibilité",
+      "trend": "Cloudflare annonce l'activation de l'indexation par IA de tous ses sites dès 2027, une évolution majeure pour la visibilité des plateformes et la réduction des requêtes inutiles. Cette initiative s'inscrit dans une tendance plus large où les fournisseurs cloud intègrent l'IA pour optimiser la découverte et l'efficacité des services hébergés.",
+      "topArticles": [
+        "1070e61b012f"
+      ]
+    },
+    {
+      "id": "ia-mobile-embarque",
+      "label": "IA légère et embarquée",
+      "trend": "Google lance Nano Banana 3, un modèle IA optimisé pour les appareils mobiles et embarqués, reflétant une tendance forte vers des solutions légères et performantes pour les environnements contraints. Cette évolution est cruciale pour les plateformes SRE qui doivent gérer des infrastructures distribuées et des ressources limitées.",
+      "topArticles": [
+        "e57e32f7c1be"
+      ]
+    },
+    {
+      "id": "cybersec-incidents",
+      "label": "Cybersécurité : incidents et vulnérabilités",
+      "trend": "Australia Post a subi un piratage exposant les données de 5 millions de clients, tandis que HashiCorp corrige une faille critique dans ses systèmes CI. Ces incidents soulignent l'importance de la surveillance proactive et des mises à jour de sécurité pour protéger les infrastructures critiques.",
+      "topArticles": [
+        "4cf464d1ad9d"
+      ]
+    },
+    {
+      "id": "cloud-prix-strategie",
+      "label": "Stratégies tarifaires et cloud",
+      "trend": "Cloudflare annonce une révision des tarifs de son service R2 en 2027, impactant les coûts de stockage et de bande passante. Cette décision s'inscrit dans une tendance où les fournisseurs cloud ajustent leurs modèles économiques pour refléter l'évolution des usages et des infrastructures.",
+      "topArticles": [
+        "978cae283c10"
+      ]
+    },
+    {
+      "id": "cloud-infrastructure-reseau",
+      "label": "Infrastructure cloud et réseau",
+      "trend": "AWS ajoute un nouveau site Direct Connect près de Columbus, Ohio, offrant des connexions privées sécurisées à 10/100 Gbps vers toutes les régions AWS. Cette expansion renforce la résilience et la performance des réseaux cloud, un enjeu clé pour les plateformes SRE et les équipes DevOps.",
+      "topArticles": [
+        "d5c15ebfea65"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 41,
+    "promptTokens": 16107,
+    "completionTokens": 5954,
+    "estimatedCostEur": 0.006250296000000001
+  }
+}
