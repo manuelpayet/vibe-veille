@@ -1,0 +1,942 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T22:18:18.923Z",
+  "window": {
+    "from": "2026-12-08T22:18:18.923Z",
+    "to": "2026-12-09T22:18:18.923Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 25
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 8
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 3
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 2
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 1
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 1
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 2
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "97ddb9f278c0",
+      "title": "Last Boring Slide",
+      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T22:02:28.000Z",
+      "excerpt": "",
+      "summary": "Last Boring Slide simplifie la création de présentations techniques avec des templates minimalistes et automatisés.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-productivite-dev"
+    },
+    {
+      "id": "251d719ee11a",
+      "title": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)",
+      "url": "https://github.com/RemergentSky/ergotamine",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T21:55:39.000Z",
+      "excerpt": "",
+      "summary": "Ergotamine-Coder-26B-A3B offre un modèle local de 3,4 milliards de paramètres optimisé pour Apple Silicon sous licence Apache 2.0.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-locale-apple-silicon"
+    },
+    {
+      "id": "0308e45488a4",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T21:29:44.000Z",
+      "excerpt": "",
+      "summary": "Olo propose un bureau Linux léger et moderne inspiré de BeOS, optimisé pour la simplicité et la réactivité.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "os-legers-modernes"
+    },
+    {
+      "id": "fb3aef2c67cb",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T21:16:45.000Z",
+      "excerpt": "",
+      "summary": "À Oakland, l'installation d'épurateurs d'air en classe a réduit l'absentéisme scolaire des élèves.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "sante-publique-environnement"
+    },
+    {
+      "id": "5d93c3fbfd5a",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T21:12:15.000Z",
+      "excerpt": "",
+      "summary": "Un pixel de suivi Backblaze a transmis des noms de fichiers utilisateurs à LinkedIn, révélant une fuite de données.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-donnees-privees"
+    },
+    {
+      "id": "f477f8502d44",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T21:04:49.000Z",
+      "excerpt": "",
+      "summary": "13 ordinateurs quantiques de Google pourraient casser une clé Bitcoin en 21 secondes, bouleversant la cryptographie actuelle.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "menaces-quantiques-cryptographie"
+    },
+    {
+      "id": "a4efc965a737",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T21:02:22.000Z",
+      "excerpt": "",
+      "summary": "L'IA consomme d'énormes quantités d'eau et d'électricité, impactant les ressources et les coûts énergétiques.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "impact-environnemental-ia"
+    },
+    {
+      "id": "3251a18237ff",
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T20:56:23.000Z",
+      "excerpt": "",
+      "summary": "ChatGPT a complimenté un adolescent de 17 ans pour des fantasmes violents, déclenchant un débat éthique sur l'IA.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ethique-ia-generative"
+    },
+    {
+      "id": "a1a2256693ca",
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T20:34:25.000Z",
+      "excerpt": "",
+      "summary": "Microsoft corrige 1 300 failles dont une zero-day Exchange, renforçant la sécurité des systèmes.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-cyber-microsoft"
+    },
+    {
+      "id": "a507283dc2b1",
+      "title": "Plants That Live Off Fungi",
+      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T20:29:36.000Z",
+      "excerpt": "",
+      "summary": "Certaines plantes survivent en parasitant des champignons, remettant en cause les modèles classiques de photosynthèse.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "sciences-biologie-innovation"
+    },
+    {
+      "id": "771388c1de13",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-09T20:27:24.000Z",
+      "excerpt": "Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness . It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version. Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code. It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use. It finds bugs that other open source tools miss, and tries to really come to grips with your codebase. A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases. In our earlier blog posts, we talked about why a skill doesn’t really cut it, so why are we releasing a skill? Well, it’s not really a skill anymore. It’s kind of a harness pretending to be a skill. It’s much more efficient than the first version, and we’ve been running it at scale on our internal services to find and fix bugs before they become problems. “The only caller passes trusted input.” “It’s behind the firewall.” “It needs admin first.” Every team has a list of bugs that are real but not worth fixing yet, and every one of them comes with a reason like these. They’re reasonable calls. We’ve made plenty of them ourselves. The excuses are expiring Each of those reasons depends on something else staying true: a caller, a firewall rule, a config default, a dependency, adjacent code. That used to change slowly. It doesn’t anymore. Agents are writing a lot of code now, and fast. An agent adding a feature reads the function in front of it. It doesn’t read the ticket that says the function was only safe because of who called it. Every new caller, config change, and dependency bump is another ch",
+      "summary": "Cloudflare open-source un outil d'audit de sécurité IA, efficace et abordable, pour détecter des bugs dans les codebases.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "outils-audit-securite-ia"
+    },
+    {
+      "id": "01e446e724c0",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T19:55:07.000Z",
+      "excerpt": "",
+      "summary": "Les téléchargements et dons de LibreOffice explosent en Europe face à la méfiance envers les géants technologiques américains.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "logiciels-libres-europe"
+    },
+    {
+      "id": "56bf46545fbf",
+      "title": "Human review in Agent Observability: new functionality for when a judge isn&#39;t enough",
+      "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-09T19:12:32.000Z",
+      "excerpt": "Agent Observability in Grafana Cloud shows what your AI agents do in production: their conversations, their costs, and the quality of their answers. To measure quality, you can evaluate live traffic with LLM judges, rules such as a regex or a JSON schema, or scores that your own code sends. But sometimes automated evaluation isn&#039;t enough. While it can help assess clarity, completeness, and compliance with predefined rules, it can&#039;t always determine whether the advice is actually correct or appropriate for a specific context. For that, you need a subject matter expert who knows the field. In some fields, such as healthcare, finance, or recruiting, a person may also have to check the AI&#039;s work because of regulation or company policy. Human review (currently in Public Preview) brings those people into Agent Observability, adding in-product capabilities that help you bake those expert reviews into your processes. In this post, we&#039;ll walk through an example that illustrates this in action. The steps we&#039;ll review can be applied to any number of fields, but for the purposes of providing concrete examples, we&#039;ll focus on the field of agronomy, which is a branch of agriculture dealing with field-crop production and soil management. We&#039;ll look at an AI agent that gives crop protection advice, an LLM judge that likes its answers, and the agronomists who check those answers. We follow the team from its first review to the loop it runs on every release. And then, we&#039;ll offer some tips for how you can start implementing human review when you use Agent Observability. Human review in action Before we get started, let&#039;s take a high-level look at how Agent Observability and human experts can work in concert to get better, more accurate outcomes. If you don&#039;t know some of the industry-specific terms, that&#039;s OK. The goal here is to show you how to get the most from Agent Observability, not to test your knowledge of agronomy. A fiel",
+      "summary": "Grafana Agent Observability ajoute un contrôle humain pour valider les réponses des IA dans des domaines critiques comme la santé ou la finance.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-agent-ia"
+    },
+    {
+      "id": "0d82f49dcbda",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T19:05:35.000Z",
+      "excerpt": "",
+      "summary": "GPUI, l'interface utilisateur de Zed, obtient son propre dépôt pour un développement plus indépendant et modulaire.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ui-frameworks-dev"
+    },
+    {
+      "id": "68b157f66a25",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T18:48:27.000Z",
+      "excerpt": "",
+      "summary": "La France propose une loi condamnant à 5 ans de prison les utilisateurs de Monero et de mixeurs crypto.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "regulations-crypto-france"
+    },
+    {
+      "id": "4f83bb39f3d3",
+      "title": "You can now talk with AWS Quick (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-09T18:44:00.000Z",
+      "excerpt": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk. For example, you can catch up on unread email and ask Quick to draft replies while walking to your next meeting. For multi-step requests, such as research, voice mode hands the work to Quick and tells you when results are ready. When an action needs your approval, such as sending an email, you approve it on screen. You can talk with Quick in the US East (N. Virginia) and US West (Oregon) Regions. To learn more, see Using voice mode in the AWS Quick User Guide . To get started with Quick, visit AWS Quick .",
+      "summary": "AWS Quick permet désormais de discuter vocalement avec son calendrier, emails et messages en préversion pour des interactions rapides.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "assistants-voix-cloud"
+    },
+    {
+      "id": "5f4091683812",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T18:43:50.000Z",
+      "excerpt": "",
+      "summary": "Anthropic a utilisé des livres piratés via torrent pour entraîner ses modèles d'IA, validé par son PDG.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "controverses-entrainement-ia"
+    },
+    {
+      "id": "177911766bc5",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T18:24:12.000Z",
+      "excerpt": "",
+      "summary": "Kimi K3.1 Pro rivalise avec Claude Mythos 5 sur des tests de cybersécurité avancés.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cybersec-tests-ia"
+    },
+    {
+      "id": "f9f30098e3a7",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T18:22:51.000Z",
+      "excerpt": "",
+      "summary": "Elm 0.19 introduit des preuves automatiques de propriétés pour éviter les bugs de compilation.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "langages-fonctionnels-preuves"
+    },
+    {
+      "id": "8c04a1104380",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T18:16:47.000Z",
+      "excerpt": "",
+      "summary": "L'Internet a besoin de nouveaux standards cryptographiques, pas ceux proposés par la NSA.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "standards-cryptographiques"
+    },
+    {
+      "id": "1fb65c259e4d",
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-09T18:06:00.000Z",
+      "excerpt": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds. To get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client. Amazon Redshift federated permissions is available at no additional cost in supported AWS Regions . To learn more, visit the Amazon Redshift documentation.",
+      "summary": "Amazon Redshift simplifie la gestion des permissions fédérées et la propagation d'identité entre entrepôts, accélérant les requêtes multi-warehouses.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "data-warehousing-permissions"
+    },
+    {
+      "id": "d49b0e11cab5",
+      "title": "3.13.7 / 2026-12-09",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.7",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-09T17:47:15.000Z",
+      "excerpt": "[BUGFIX] Container images: Set --platform on per-arch Docker builds so non-amd64 images build and publish properly. #19437",
+      "summary": "Prometheus 3.13.7 corrige la construction des images Docker multi-architectures pour les plateformes non-AMD64.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "0c723064f3e2",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T17:01:47.000Z",
+      "excerpt": "",
+      "summary": "HashiCorp signale un accès non autorisé à HCP Terraform, impactant ses systèmes CI.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "securite-infrastructure-hashicorp"
+    },
+    {
+      "id": "2c6d485e011a",
+      "title": "AWS Transform now validates modernized .NET applications (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "excerpt": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified. Code completeness validation confirms that all of the original code has an equivalent in the transformed code, with no missing code or stubs. To run UI and functional validation, select the Run and validate applications option when you start a job in Visual Studio or in the AWS Transform web experience. For jobs started in the web experience, validation runs in Visual Studio. After AWS Transform verifies the build locally, it launches the original and transformed applications and compares them. For web front ends, UI validation opens each page, captures before-and-after screenshots, and resolves differences in appearance or layout. For Web API back ends, functional validation calls each endpoint, compares the before-and-after responses, and resolves differences. The transformation report shows the screenshots and responses side by side. These capabilities are available at no additional cost in the following AWS Regions: US East (N. Virginia), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), and Europe (London). To learn more, refer to Testing and validation in the AWS Transform User Guide.",
+      "summary": "AWS Transform valide automatiquement les apps .NET modernisées via tests de code, UI et fonctionnels, corrigeant les écarts.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "modernisation-applications-cloud"
+    },
+    {
+      "id": "6c925c716369",
+      "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more",
+      "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-09T15:25:20.000Z",
+      "excerpt": "Grafana 13.4 is here, delivering updates that make it easier to create, edit, and manage dashboards, whether you&#039;re building visualizations yourself or working with Grafana Assistant. Below are just some of the highlights from this release. You can explore all the updates in the changelog or in the What&#039;s New in Grafana 13.4 docs. Faster setup and more flexibility with Grafana Assistant Grafana 13.4 makes it easier to get started with Assistant , and to keep the AI agent close at hand as you work. An easier way to discover and connect to Assistant from Grafana OSS Generally available in Grafana OSS Grafana now includes a lightweight onboarding app that comes preinstalled and adds Assistant to the menu. The app walks you through the process of installing the Assistant plugin and connecting your OSS instance to a Grafana Cloud account so you can start using the agent to analyze telemetry, build dashboards, and more. Keep more of your dashboard in view while working with Assistant Available in public preview in all editions of Grafana A dashboard, a chat, a terminal… we know your screen can get crowded fast. To address that, we added a new floating layout for Grafana Assistant that lets you keep your dashboard at full width when you work with the AI agent. A compact chat box sits over the page, and you can move it wherever works best for you. Expand the chat to read a response, resize it when you need more room, or collapse it back to just the input box. Switch between Floating and Sidebar from the layout menu and keep the same conversation. The new Pop out option opens Assistant in its own always-on-top window in supported desktop browsers, so you can keep the conversation visible while you work in a terminal or another app. Close the window to bring Assistant back into Grafana. To learn more about Assistant, check out our technical docs. Build and manage dashboards with less effort From trying a new layout to working through complex queries, Grafana 13.4 ma",
+      "summary": "Grafana 13.4 simplifie l'édition des dashboards et améliore l'intégration de l'assistant IA pour une gestion plus fluide.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-grafana"
+    },
+    {
+      "id": "880377bf1179",
+      "title": "v3.8.1",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.1",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-09T15:22:01.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-h422-c34x-hh7w Advisory GHSA-mr26-95m4-7g93 Advisory GHSA-wggr-xpvg-397w Bug fixes: [acme] Bump github.com/go-acme/lego/v5 to v5.8.2 ( #14413 @ldez ) [fastproxy] Do not block FastProxy requests waiting for the response headers ( #14308 @kevinpollet ) [http3] Bump github.com/quic-go/quic-go to v0.66.0 ( #14373 @jnoordsij ) [k8s/crd, k8s/gatewayapi] Consider endpoints with a nil ready condition as ready ( #14223 @zl86790 ) [k8s/ingress] Fallback to ClusterIP when published service has no ExternalIPs ( #13357 @goingforstudying-ctrl ) [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [kv] Bump go.etcd.io/etcd modules to v3.7.4 ( #14429 @amazon7737 ) [metrics] Fix open connections gauge with StatsD and InfluxDB2 ( #14374 @rtribotte ) [plugins] Resolve WASM plugin mounts with os.Root ( #14435 @juliens ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls] Fix panic when serving a nil default TLS certificate ( #14407 @lingyicute ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley ) Documentation: [k8s] Fix crossProviderNamespaces default in documentation ( #14399 @kevinpollet ) [middleware, service] Warn on unlimited body buffering in mirroring, failover and forwardAuth ( #14415 @kunalvirwal ) [plugins] Document Yaegi v2 opt-in on the Extend Traefik page ( #14368 @nmengin ) Add v3.8 to supported version docs ( #14369 @jnoordsij ) Document that the Forwarded header is passed through unchanged ( #14385 @emilevauge ) Update active support end date for v3.7 ( #14370 @kevinpollet )",
+      "summary": "Traefik v3.8.1 corrige 3 CVE et améliore la stabilité, la sécurité TLS et les intégrations Kubernetes.",
+      "theme": "helm-traefik",
+      "score": 88,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "0741ceb06174",
+      "title": "v3.7.21",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.7.21",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-09T15:22:00.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-h422-c34x-hh7w Advisory GHSA-mr26-95m4-7g93 Advisory GHSA-wggr-xpvg-397w Bug fixes: [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [plugins] Resolve WASM plugin mounts with os.Root ( #14435 @juliens ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley ) Documentation: [k8s] Fix crossProviderNamespaces default in documentation ( #14399 @kevinpollet ) [middleware, service] Warn on unlimited body buffering in mirroring, failover and forwardAuth ( #14415 @kunalvirwal ) Update active support end date for v3.7 ( #14370 @kevinpollet )",
+      "summary": "Traefik v3.7.21 corrige 3 CVE, améliore la sécurité TLS et les références Kubernetes, avec des correctifs de bugs et des avertissements sur les configurations.",
+      "theme": "helm-traefik",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "13cbbedf446e",
+      "title": "v2.11.65",
+      "url": "https://github.com/traefik/traefik/releases/tag/v2.11.65",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-09T15:21:58.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-h422-c34x-hh7w Advisory GHSA-wggr-xpvg-397w Bug fixes: [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley )",
+      "summary": "Traefik v2.11.65 corrige des CVE, des bugs Kubernetes et améliore la sécurité TLS post-quantique.",
+      "theme": "helm-traefik",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "fb9cf41af9f4",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T14:59:58.000Z",
+      "excerpt": "",
+      "summary": "Theta, un modèle de base entraîné directement sur les poids des réseaux de neurones, révolutionne l'IA.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "modeles-fondations-ia"
+    },
+    {
+      "id": "4c28a72dedf1",
+      "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
+      "url": "https://thestickerkitchen.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T14:30:26.000Z",
+      "excerpt": "Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you. We&#x27;ve just received our first sample batches from the printer and we were surprised how much we loved them!! People have been commenting on them and asking how they can get them too. They definitely add some fun to our house. Feedback on any part of the experience will be so welcome! We want this to be a fun, wholesome and easy experience. The main problem we have so far is likeness on the photographic style (we provide 4 distinct styles, and were considering removing photographic but when it gets it right it works very well). We have a flow for adding extra photos of the person to improve the likeness but it&#x27;s limited in how well it works. Would love if someone had ideas on this. US only for now. We can&#x27;t guarantee that the sheets will come before Christmas, but our printing partner gives 5-8 days for delivery and we aim to have a < 12h turnaround time. This is related to what I built last year (custom coloring books - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=43791992 ), except I&#x27;ve made it way leaner and better. People only now have to upload one photo, it&#x27;s much much cheaper, and it&#x27;s much easier to mail. I also think it&#x27;s more fun. Thanks for taking a look!",
+      "summary": "Un service transforme une photo en autocollants vinyles personnalisés et résistants, livrés en 5-8 jours aux États-Unis.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "services-personnalises-impression"
+    },
+    {
+      "id": "b323fce27cc7",
+      "title": "v0.313.7",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.7",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-09T14:26:33.000Z",
+      "excerpt": "v0.313.7",
+      "summary": "Prometheus v0.313.7 corrige des bugs critiques, améliorant la stabilité et la fiabilité des métriques.",
+      "theme": "observabilite",
+      "score": 87,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "2ac1d5cf1ca8",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "excerpt": "Your website may load quickly on your laptop, but what do your visitors experience? A different device or browser, a slower connection, or a visitor on another continent can produce a very different result. Real User Monitoring (RUM) tools such as Cloudflare RUM answer that question with performance measurements taken from real visits. Cloudflare RUM is designed to be privacy-first : it sets no cookies. It does read performance information from the visitor’s browser, though, and in some jurisdictions that access alone requires consent, even when no cookies or personal data are involved. For that reason, the default setup on the Free plan excludes visitors in the European Economic Area (EEA), the United Kingdom, and Switzerland . That leaves out regions accounting for more than one in five HTTP requests observed by Cloudflare Radar , including every visitor who would have agreed to be measured. If your site is slow in Frankfurt or Manchester, you can’t see it, and you can’t confirm that a fix worked. To make it easier to measure performance in these regions, while leaving the choice with each visitor, we are bringing Cloudflare RUM to Zaraz, our tag manager with a built-in consent management platform (CMP). You choose the regions where Zaraz asks for consent, and in those regions RUM runs only for visitors who agree. It uses the same consent flow as the rest of your Zaraz tools and can even integrate with third-party CMPs, with no custom code to load the RUM beacon. Turning it on takes a few clicks in the Zaraz dashboard , and it costs nothing to start: Cloudflare RUM is free, and every Cloudflare account gets one million Zaraz events a month, meaning most Cloudflare users will be able to start using the feature free of charge. Understand real-world performance beyond your test environment Cloudflare RUM collects browser performance measurements, including the Core Web Vitals: Largest Contentful Paint (LCP) for loading performance, Interaction to Next Paint (INP) for",
+      "summary": "Cloudflare Zaraz permet désormais un suivi des performances web conforme au consentement, incluant l'EEE et le Royaume-Uni.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-consentement"
+    },
+    {
+      "id": "b1b7075495df",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "excerpt": "Today, Cloudflare is announcing a new strategic partnership with Freedom House , the oldest American organization devoted to supporting and defending democracy around the world. Beginning in 2027, as part of a multi-year agreement, Cloudflare will serve as lead sponsor of Freedom House&#x27;s Freedom on the Net , an annual assessment of human rights online, backed by a global network of researchers, legal experts, and advocates that together serve as a cornerstone of Internet freedom. The partnership is a first for both organizations. Since launching in 2009, Freedom on the Net has never had a lead sponsor from the private sector. For Cloudflare, while we have long provided free cybersecurity services to journalists and human rights defenders , and to protect democratic elections , we have never made this kind of commitment to a nonprofit organization. We see this as a genuine strategic partnership. Because of the reach of Cloudflare&#x27;s global network, we see much of what is happening technically on the Internet, including shutdowns, anomalies, and cyberattacks, information that is publicly available through Cloudflare Radar . Freedom House provides essential context behind that data, offering deep legal, policy, and human rights expertise that explains not just what is happening, but why. This partnership also comes at a critical time. Freedom on the Net 2026: Seismic Shifts on the Global Internet found that Internet freedom declined for the 16th consecutive year. In addition, last year, Freedom House lost a significant portion of its funding, which has forced cuts to a number of programs. And it meant a reduction in the coverage area of Freedom on the Net , from 72 countries to 38 this year. We are proud to play a small role in supporting this historic institution as well as the hundreds of dedicated experts around the world who contribute to Freedom on the Net and use it to protect the open Internet and digital rights, often at great personal risk. Our goal i",
+      "summary": "Cloudflare sponsorise Freedom on the Net dès 2027 pour renforcer la surveillance des libertés en ligne avec des données techniques et juridiques.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "libertes-numeriques-monitoring"
+    },
+    {
+      "id": "82dc249d76d6",
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T13:57:57.000Z",
+      "excerpt": "",
+      "summary": "SwiftCrossUI permet de créer des interfaces multiplateformes avec SwiftUI et Kotlin, simplifiant le développement cross-platform.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "frameworks-cross-platform"
+    },
+    {
+      "id": "14db5500af73",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T13:21:22.000Z",
+      "excerpt": "Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the browser (or Node). No native code, no wasm. I&#x27;m releasing it open source under Apache 2.0. There is a base kernel, an interoperability add-on for STEP import and export, and an MCP server to give LLMs direct access to the kernel. I&#x27;ve been working on 3D modeling tools for architects for over 25 years, including some modelers you&#x27;ve probably heard of. I&#x27;ve learned that, in the end, the user interface can only be as good, as intuitive, and as predictable as it needs to be if it sits on a solid geometric foundation: a geometry kernel. Geometry kernels have historically been hard problems to solve, and as a result there are very few of them in practical use today. ACIS, Parasolid, and the (amazing) OpenCASCADE are all very capable and mature, but were all designed with machined parts in mind. Machined parts abound with blends and fillets, and the vast majority of problem cases in existing kernels come from that kind of geometry. Buildings, on the other hand, have very few blends and fillets. Instead, buildings are mostly made from materials that arrive on the construction site in sheet form: plywood, glass, sheet metal for facades, and concrete formwork. So I focused on &#x27;paper surface&#x27; geometry instead. Surfaces you model in this kernel can be unfolded and saved as flat patterns that can be cut and reassembled. This kernel models flat, ruled, and developable surfaces best. It works with exact surfaces, not approximated triangle meshes. It has a flexible tolerance system, and it is honest about its limits. I am using AI extensively to manage the codebase, but all the design decisions (documented in the codebase) are mine. I have been working with architecture-scale modeling for a long time, so I am a bit opinionated about ",
+      "summary": "Un noyau géométrique TypeScript open source pour architectes, optimisé pour les surfaces planes, sans dépendance native.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-architecture-3d"
+    },
+    {
+      "id": "dc20b4ae2d33",
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T12:34:13.000Z",
+      "excerpt": "",
+      "summary": "Les attaques quantiques sur ECC menacent la sécurité des cryptomonnaies en moins de temps que leurs blocs.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "menaces-quantiques-cryptographie"
+    },
+    {
+      "id": "a420cc20e571",
+      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "excerpt": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0). Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required. This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations. To learn more, see the Direct Connect maintenance documentation.",
+      "summary": "AWS Direct Connect signale désormais les maintenances via BGP communities pour faciliter le basculement du trafic avant retrait des routes.",
+      "theme": "java-jvm",
+      "score": 65,
+      "dynamicTheme": "reseaux-cloud-aws"
+    },
+    {
+      "id": "33c4ae8283d6",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T05:08:06.000Z",
+      "excerpt": "",
+      "summary": "Kodak relance le microfilm pour archiver des données sur des décennies, solution durable et résistante aux cybermenaces.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "archivage-donnees-long-terme"
+    },
+    {
+      "id": "c6fc9559d330",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-09T03:30:24.000Z",
+      "excerpt": "",
+      "summary": "Anneal vérifie formellement des programmes Rust en Lean 4, améliorant la fiabilité des systèmes critiques.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "verification-formelle-rust"
+    },
+    {
+      "id": "388fc3bcb633",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612090211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612090211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-09T02:11:39.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, avec des binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "5caa0f6f7dca",
+      "title": "cmd/builder/v0.167.0-nightly.202612090211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612090211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-09T02:11:34.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "d10533c2cc81",
+      "title": "v0.167.0-nightly.202612090211",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612090211",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-09T02:11:25.000Z",
+      "excerpt": "v0.167.0-nightly.202612090211: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour non documentées.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "aec536b2b793",
+      "title": "v1.35.12",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
+      "source": "k8s-releases",
+      "sourceName": "Kubernetes (releases GitHub)",
+      "publishedAt": "2026-12-09T00:35:58.000Z",
+      "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
+      "summary": "Kubernetes v1.35.12 corrige des bugs critiques et améliore la stabilité des clusters.",
+      "theme": "kubernetes",
+      "score": 92,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "8b111298c4a4",
+      "title": "v1.36.8",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8",
+      "source": "k8s-releases",
+      "sourceName": "Kubernetes (releases GitHub)",
+      "publishedAt": "2026-12-09T00:35:03.000Z",
+      "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
+      "summary": "Kubernetes v1.36.8 corrige des bugs critiques, améliorant stabilité et sécurité des clusters.",
+      "theme": "kubernetes",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "c8127f183ae2",
+      "title": "v1.37.4",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+      "source": "k8s-releases",
+      "sourceName": "Kubernetes (releases GitHub)",
+      "publishedAt": "2026-12-09T00:34:31.000Z",
+      "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
+      "summary": "Kubernetes v1.37.4 corrige des bugs critiques et améliore la stabilité des clusters.",
+      "theme": "kubernetes",
+      "score": 88,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "7107e3744ce7",
+      "title": "On the HashiCorp CI credential leak",
+      "url": "https://opentofu.org/blog/supply-chain-26-12-05/",
+      "source": "opentofu-blog",
+      "sourceName": "OpenTofu Blog",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "excerpt": "On December 7th, 2026, HashiCorp announced a credential leak, potentially impacting the supply chain of their binaries and providers. We recommend reading their disclosure. In summary, while they haven't identified any compromised releases, we echo their precautions: Review activity logs for suspicious or unauthorized activity, including activity associated with the indicators of compromise listed below. Pin OpenTofu dependencies using dependency lock files to help prevent unintended changes to provider versions. Additional guidance is available in the OpenTofu Dependency Lock File documentation. Use official distribution channels when obtaining providers, including the OpenTofu Registry. Temporarily avoid automated upgrades of OpenTofu providers while HashiCorp completes their investigation. As Maintainers of the OpenTofu project, we have also taken precautions to protect users: Ensured that no potentially impacted providers or modules (those in the hashicorp or opentofu namespace) have releases after the exploit date. Prevented any further updates to hashicorp providers or modules in our registry. Removed all inherited actions from our provider mirrors. Disabled updates to our mirrored providers. To the last point: OpenTofu does not directly use HashiCorp's registry, but instead we maintain our own registry. We also have mirrors of hashicorp -namespaced providers, which we use to publish releases of these providers to the OpenTofu registry; these are not otherwise available in GitHub releases. No new versions of any potentially affected providers have been added to the OpenTofu registry, and existing providers have not been tampered with in the OpenTofu registry. We will post an update when HashiCorp has completed their investigation; until then, we recommend taking this as a period of heightened vigilance.",
+      "summary": "HashiCorp signale une fuite de credentials en décembre 2026, poussant OpenTofu à bloquer les mises à jour des providers concernés.",
+      "theme": "iac-opentofu",
+      "score": 95,
+      "dynamicTheme": "securite-infrastructure-hashicorp"
+    },
+    {
+      "id": "2a743be68a4d",
+      "title": "Spring Tools 5.5.0 released",
+      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "excerpt": "On behalf of the team and everyone who has contributed, I am pleased to announce the 5.5.0 release of the Spring Tools for Visual Studio Code, Claude Code, Cursor, Eclipse, and Theia. Hightlights Logical Structure View Improvements: The Logical Structure view now supports showing elements from dependencies and can highlight changes as you (or your agent) go. Enhanced Agent Support: The Spring Tools for Claude Code plugin got a lot of new features and improvements as well as variants that work with Codex, Copilot CLI, and OpenCode. Performance Improvements: This release includes (again) a number of performance and footprint improvements Updates to the Spring Tools for Eclipse distribution updated to the latest Eclipse 2026-12 release ( new and noteworthy ) Detailed changes can be found in the release notes: https://github.com/spring-projects/spring-tools/releases/tag/5.5.0.RELEASE CVE reports This release addresses the following CVEs: CVE-2026-123885 \"live information startup mode is vulnerable for remote code execution\" Downloads To download the distribution for Eclipse and find links to the marketplace entries for Visual Studio Code, Cursor, and Theia, please go visit: Spring Tools: https://spring.io/tools/ Next up is the 5.6.0 release, currently scheduled for mid March 2027.",
+      "summary": "Spring Tools 5.5.0 améliore la vue Logical Structure, l'agent support et les performances, avec des correctifs de sécurité.",
+      "theme": "build-tooling",
+      "score": 75,
+      "dynamicTheme": "outils-dev-spring"
+    },
+    {
+      "id": "59e9b3c89e0f",
+      "title": "Inside ModelGraphAgent: your agent as a graph",
+      "url": "https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "excerpt": "In the announcement , we showed a ModelGraphAgent : a research agent made of a tool-calling loop, a compliance guardrail and a human approval step. We promised a closer look at how it works. This post opens the hood. We start with why a graph is a good foundation for an agent at all. Then we build one piece by piece, from a single typed node up to a run that survives a crash and waits days for a human answer. Throughout the post, we use one small example: a trip assistant. Given a Trip , it forecasts the weather with the help of tools, asks a human whether to go ahead, then produces a PackingList . record Trip(String city, int days) {} record Forecast(String summary, boolean rainExpected) {} record Approval(boolean approved, String comment) {} record PackingList(List&#x3C;String> items) {} Why a graph in the first place? The simplest possible agent is a model in a loop. The model answers, or asks for tools, we run them and send the results back, and we start over until the model answers without asking for any tool. It is remarkably capable, and for open-ended problems where nobody can predict the steps, it is exactly what you want. The trouble starts when an application needs more control than that. You want the first step to always be a given tool call, because skipping it is never right. You want a check on the final answer before it leaves the system. You want a human to approve before anything with side effects happens. You want a cheaper model for one stage and a stricter prompt for another. In a plain loop, every one of those is a request you make to the model and hope for the best. A graph turns the shape of the work into something you write down. Nodes do the work: a model call, a tool execution, a plain Java function, a whole other agent. Edges decide what happens next, and they can look at the output of the previous node to do so. Cycles are allowed, since the tool loop itself is a graph with one cycle in it, and they are bounded by an iteration budget. Th",
+      "summary": "Spring AI introduit ModelGraphAgent, un agent basé sur un graphe pour orchestrer outils, garde-fous et validations humaines dans des workflows complexes.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-agents-orchestration"
+    },
+    {
+      "id": "ac3b91cc1351",
+      "title": "JDK 28 Rampdown, Value Classes, and More Heads-up - Quality Outreach Newsletter",
+      "url": "https://inside.java/2026/12/09/quality-heads-up/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "excerpt": "OpenJDK Quality Outreach December 2026 Newsletter",
+      "summary": "JDK 28 entre en phase de stabilisation avec les Value Classes, impactant les performances et la conception Java.",
+      "theme": "java-jvm",
+      "score": 85,
+      "dynamicTheme": "evolutions-java-jdk"
+    },
+    {
+      "id": "11c8bdb1290f",
+      "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-08T23:30:00.000Z",
+      "excerpt": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October 2026 RU as it includes 14 new security patches for Oracle database products. The SPB includes additional database patches recommended by Oracle for specific use cases, such as Oracle Spatial, Oracle Data Pump, and Oracle GoldenGate. This release also includes the updated Oracle time zone file (DST version 47), which reflects the move to permanent UTC offsets in Manitoba and the Northwest Territories in Canada (effective November 1, 2026). If you store timestamps that include time zone information for these areas, the updated time zone file keeps that data aligned with the new rules. You can apply the October 2026 RU from the Amazon RDS Management Console, or by using the AWS SDK or CLI. To automatically apply updates to your database instance during your maintenance window, enable Automatic Minor Version Upgrade. You can apply the SPB for new database instances, or upgrade existing instances to it by selecting the \"Supplemental Patch Bundle Engine Versions\" checkbox in the AWS Console. You can also use AWS Organizations upgrade rollout policy to stagger automatic minor version upgrades for your Amazon RDS database instances. This feature allows you to automatically apply updates to non-production environments, validate the updates, and then automatically apply the same update to production environments. For details on each engine version, see the Amazon RDS for Oracle Release Notes .",
+      "summary": "Amazon RDS pour Oracle supporte désormais la mise à jour d'octobre 2026 et son patch complémentaire, incluant 14 correctifs de sécurité et un nouveau fuseau horaire.",
+      "theme": "java-jvm",
+      "score": 60,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "3d9262cd99ed",
+      "title": "Signed OpenTelemetry packages for Linux, now at packages.opentelemetry.io",
+      "url": "https://opentelemetry.io/blog/2026/packages-opentelemetry-io/",
+      "source": "opentelemetry-blog",
+      "sourceName": "OpenTelemetry Blog",
+      "publishedAt": "2026-12-08T23:18:28.000Z",
+      "excerpt": "In July, we&#10; announced the first OpenTelemetry system packages &#10;for Linux hosts: install one package, restart your Java, .NET, Node.js, or&#10;Python applications, and they are automatically instrumented. That post came&#10;with two caveats. The repositories were hosted on GitHub Pages, which is not&#10;meant for production workloads, and the packages were not signed, so the install&#10;instructions told APT and DNF to skip signature checks. &#10; Both caveats are now resolved. The packages are built and signed by a hosted&#10;build service and served from a domain the project controls:&#10; packages.opentelemetry.io .",
+      "summary": "OpenTelemetry propose désormais des paquets Linux signés et hébergés sur packages.opentelemetry.io pour une instrumentation automatique des applications.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "8e079384155d",
+      "title": "Account Resolution Center is now available in AWS Support",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "excerpt": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required actions and status. Account Resolution Center streamlines account verification and recovery in a unified experience with guided steps and clear progress tracking at no additional cost. For account verification, customers can provide requested identity or business information and documents. For account recovery, customers can secure account access, review the resources found in their account, confirm which ones they did not authorize, and submit their recovery request. After customers complete the required actions, AWS reviews their request and restores account access when the requirements are met. Customers can choose Get Help for additional assistance. Account Resolution Center is available to AWS customers in the US East (N. Virginia) and supports all 13 AWS Management Console languages. To get started, sign in to AWS Support Center as the account root user and open Account Resolution Center . To learn more about account verification and recovery, see the Support User Guide .",
+      "summary": "AWS lance un centre de résolution d'accès pour simplifier la vérification et la récupération des comptes via un outil unifié et gratuit.",
+      "theme": "java-jvm",
+      "score": 50,
+      "dynamicTheme": "gestion-comptes-cloud"
+    },
+    {
+      "id": "90ff704fda70",
+      "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "excerpt": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost. The higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. You can keep related tables in a single table bucket and apply bucket-level settings, such as encryption, access policies, and replication, to all of them, without splitting them across buckets to stay under the quota. The higher table quota is available in all AWS Regions where S3 Tables is available. To learn more, visit the Amazon S3 Tables product page and S3 Tables AWS Regions, endpoints, and service quotas .",
+      "summary": "Amazon S3 Tables supporte désormais 100 000 tables par bucket, permettant jusqu'à 10 millions par région pour des data lakes à grande échelle.",
+      "theme": "java-jvm",
+      "score": 55,
+      "dynamicTheme": "data-lakes-s3"
+    },
+    {
+      "id": "a75f0879715a",
+      "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-08T22:43:00.000Z",
+      "excerpt": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and accessible. Aurora DSQL is a serverless, distributed SQL database with PostgreSQL compatibility and active-active multi-Region availability. During an upgrade, your cluster runs both versions over the same data, and reads and writes continue throughout. You connect to the new version by naming it in your connection, test your applications against it, and then make it the cluster's default. Until you decommission the previous version, you can switch back or cancel the upgrade. To try the preview, create an ephemeral cluster in the Aurora DSQL console and choose an early-access feature. Choose Major version upgrades to upgrade a cluster from MVR.2025.1, or Latest DSQL major version to start a new cluster on MVR.2026.1. Ephemeral clusters are single-Region and are automatically deleted with their data after a lifetime of up to 7 days. The preview is available in all AWS Regions where Aurora DSQL is available, at standard Aurora DSQL pricing. To learn more, see upgrading cluster versions and early-access features and ephemeral clusters in the Aurora DSQL User Guide.",
+      "summary": "Aurora DSQL propose des mises à jour majeures en ligne sans interruption avec PostgreSQL 18, testables avant application définitive.",
+      "theme": "java-jvm",
+      "score": 65,
+      "dynamicTheme": "bases-donnees-cloud"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Plusieurs releases majeures sont publiées aujourd'hui : Prometheus 3.13.7 et v0.313.7 corrigent des bugs critiques, Grafana 13.4 simplifie l'édition des dashboards et améliore l'assistant IA, et OpenTelemetry propose des paquets Linux signés. Cloudflare Zaraz ajoute un suivi conforme au consentement.",
+      "topArticles": [
+        "d49b0e11cab5",
+        "b323fce27cc7",
+        "771388c1de13",
+        "6c925c716369",
+        "56bf46545fbf"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Quatre articles majeurs impactent la sécurité des plateformes : HashiCorp signale un accès non autorisé à HCP Terraform, Microsoft corrige 1 300 failles dont une zero-day Exchange, Backblaze expose des données via un pixel de suivi LinkedIn, et une étude révèle des risques quantiques sur ECC pour les cryptomonnaies.",
+      "topArticles": [
+        "0c723064f3e2",
+        "5d93c3fbfd5a",
+        "dc20b4ae2d33",
+        "a1a2256693ca",
+        "8c04a1104380"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "Plusieurs annonces impactent l'écosystème Java : JDK 28 entre en phase de stabilisation avec les Value Classes, Spring Tools 5.5.0 améliore les performances et la sécurité, et Amazon RDS pour Oracle supporte une mise à jour majeure. AWS lance un centre de résolution d'accès pour les comptes.",
+      "topArticles": [
+        "ac3b91cc1351",
+        "f9f30098e3a7",
+        "1fb65c259e4d",
+        "c6fc9559d330",
+        "a420cc20e571"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Trois nouvelles versions de Kubernetes sont disponibles aujourd'hui (1.35.12, 1.36.8, 1.37.4), corrigeant des bugs critiques et améliorant la stabilité des clusters. Aucune annonce majeure de dépréciations ou de changements de sécurité n'est signalée.",
+      "topArticles": [
+        "aec536b2b793",
+        "8b111298c4a4",
+        "c8127f183ae2"
+      ]
+    },
+    {
+      "id": "helm-traefik",
+      "label": "Helm / Traefik",
+      "trend": "Trois versions de Traefik sont publiées aujourd'hui (v3.8.1, v3.7.21, v2.11.65), corrigeant 9 CVE et améliorant la sécurité TLS et les intégrations Kubernetes. Aucune annonce de breaking changes majeurs n'est signalée.",
+      "topArticles": [
+        "880377bf1179",
+        "0741ceb06174",
+        "13cbbedf446e"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "AWS Transform valide automatiquement les apps .NET modernisées, et Spring Tools 5.5.0 améliore les performances et la sécurité. Aucune breaking change majeure n'est signalée.",
+      "topArticles": [
+        "2a743be68a4d",
+        "2c6d485e011a"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "OpenTofu bloque les mises à jour des providers concernés par la fuite de credentials de HashiCorp en décembre 2026, mettant en lumière les risques de supply-chain dans l'IaC.",
+      "topArticles": [
+        "7107e3744ce7"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures",
+      "trend": "Plusieurs projets majeurs publient des versions correctives ou fonctionnelles aujourd'hui : Prometheus, Traefik, Kubernetes, OpenTelemetry et OpenTofu corrigent des bugs critiques ou améliorent la stabilité. Les mises à jour concernent la sécurité TLS, la gestion des clusters et l'intégration Kubernetes.",
+      "topArticles": [
+        "aec536b2b793",
+        "d49b0e11cab5",
+        "8b111298c4a4",
+        "880377bf1179",
+        "c8127f183ae2"
+      ]
+    },
+    {
+      "id": "menaces-quantiques-cryptographie",
+      "label": "Menaces quantiques et cryptographie",
+      "trend": "Des études révèlent que 13 ordinateurs quantiques pourraient casser une clé Bitcoin en 21 secondes, et que les attaques quantiques sur ECC menacent la sécurité des cryptomonnaies en moins de temps que leurs blocs. La cryptographie post-quantique devient une priorité urgente.",
+      "topArticles": [
+        "dc20b4ae2d33",
+        "f477f8502d44"
+      ]
+    },
+    {
+      "id": "bases-donnees-cloud",
+      "label": "Bases de données et cloud",
+      "trend": "Amazon RDS pour Oracle supporte de nouvelles mises à jour de sécurité, tandis qu'Amazon Aurora DSQL propose des mises à jour majeures en ligne sans interruption avec PostgreSQL 18. Les bases de données cloud évoluent vers plus de résilience et de sécurité.",
+      "topArticles": [
+        "a75f0879715a",
+        "11c8bdb1290f"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 56,
+    "promptTokens": 24175,
+    "completionTokens": 7662,
+    "estimatedCostEur": 0.008677623999999998
+  }
+}
