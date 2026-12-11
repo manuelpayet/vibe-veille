@@ -1,0 +1,943 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T23:58:11.569Z",
+  "window": {
+    "from": "2026-12-09T23:58:11.569Z",
+    "to": "2026-12-10T23:58:11.569Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 23
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 1
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 9
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 3
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 2
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 2
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "2f395df33c6d",
+      "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T22:24:02.000Z",
+      "excerpt": "",
+      "summary": "Des pirates étrangers auraient compromis le commandement cyber américain, exposant des capacités offensives sensibles.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cybersec-et-souverainete"
+    },
+    {
+      "id": "d96d8b73319b",
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T20:48:43.000Z",
+      "excerpt": "",
+      "summary": "Les netbooks légers et économiques pourraient remplacer les laptops encombrants pour un usage quotidien simplifié.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ergonomie-et-outillage-dev"
+    },
+    {
+      "id": "0f31b85f44ff",
+      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T20:38:34.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.cnn.com&#x2F;world&#x2F;video&#x2F;netanyahu-is-ousted-as-prime...",
+      "summary": "Benjamin Netanyahu est remplacé par Gadi Eisenkot au poste de Premier ministre d'Israël.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "geopolitique-et-tech"
+    },
+    {
+      "id": "0fb51feae6db",
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T20:24:57.000Z",
+      "excerpt": "",
+      "summary": "Visualiser le code améliore significativement la compréhension et la maintenance des systèmes complexes.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "methodologies-dev-et-maintenabilite"
+    },
+    {
+      "id": "1fa63978211a",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T20:13:06.000Z",
+      "excerpt": "",
+      "summary": "GitLab diffuse une faille d'injection de prompts sur toutes ses instances, exposant les données sensibles.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-et-vulnerabilites"
+    },
+    {
+      "id": "97114278bf2b",
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T20:06:35.000Z",
+      "excerpt": "",
+      "summary": "MyTcl propose un IDE dédié à Tcl/Tk pour simplifier le développement et le débogage des applications graphiques.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "outils-dev-et-ide"
+    },
+    {
+      "id": "4a8fa5e8896a",
+      "title": "German restaurant serves up the full grandma experience",
+      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T20:05:21.000Z",
+      "excerpt": "",
+      "summary": "Un restaurant allemand recrée l'expérience d'un repas chez sa grand-mère avec des plats traditionnels et une ambiance chaleureuse.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "culture-et-innovation"
+    },
+    {
+      "id": "073a55148079",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T20:01:47.000Z",
+      "excerpt": "",
+      "summary": "L'article démontre que l'architecture 'Attention Is All You Need' domine désormais le NLP, simplifiant les modèles.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-et-modeles-fondamentaux"
+    },
+    {
+      "id": "565867ee471d",
+      "title": "AWS Quick is now available in the South America (São Paulo) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T19:57:00.000Z",
+      "excerpt": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share. Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys. To learn more, see AWS Regions in the AWS Quick User Guide and the AWS Quick product page .",
+      "summary": "AWS Quick est désormais disponible dans la région São Paulo, offrant chat, recherche et agents pour exploiter les données métiers.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "cloud-et-services-managed"
+    },
+    {
+      "id": "0f8147405317",
+      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T19:52:00.000Z",
+      "excerpt": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share. Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys. To learn more, see AWS Regions in the AWS Quick User Guide and the AWS Quick product page .",
+      "summary": "AWS Quick étend ses fonctionnalités (chat, recherche, agents) à la région Mumbai pour automatiser l'analyse de données métier.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "cloud-et-services-managed"
+    },
+    {
+      "id": "600a2a86fa43",
+      "title": "How Boom Supersonic is building a jet engine from scratch [video]",
+      "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T19:46:01.000Z",
+      "excerpt": "",
+      "summary": "Boom Supersonic développe un réacteur d'avion supersonique en partant de zéro pour relancer les voyages à Mach 1,5.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovation-industrielle-et-tech"
+    },
+    {
+      "id": "0336c48a7394",
+      "title": "AWS Quick is now available in the Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T19:46:00.000Z",
+      "excerpt": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share. Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys. To learn more, see AWS Regions in the AWS Quick User Guide and the AWS Quick product page .",
+      "summary": "AWS Quick est désormais disponible dans la région Europe (Paris), offrant chat, recherche et agents pour exploiter les données métiers et applications connectées.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "cloud-et-services-managed"
+    },
+    {
+      "id": "0f691af3a4e7",
+      "title": "Worst Car Rental Ever",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T19:44:36.000Z",
+      "excerpt": "",
+      "summary": "Une faille critique dans une plateforme de location de voitures expose des données sensibles de millions d'utilisateurs.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-et-vulnerabilites"
+    },
+    {
+      "id": "3cfc2f70f1b5",
+      "title": "Art is best seen in person",
+      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T19:40:09.000Z",
+      "excerpt": "",
+      "summary": "L'art se vit mieux en personne, remettant en cause l'impact des sites web artistiques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "culture-et-innovation"
+    },
+    {
+      "id": "715e59a852b5",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T19:39:30.000Z",
+      "excerpt": "",
+      "summary": "Zaya1.5-8B-Diffusion atteint 61,1% sur SWE-bench Verified avec un décodage 2,1 fois plus rapide.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-et-modeles-fondamentaux"
+    },
+    {
+      "id": "72a108dccaae",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T19:37:37.000Z",
+      "excerpt": "",
+      "summary": "Grafana Labs lance des modèles open-weight pour l'observabilité, améliorant l'analyse des données en temps réel.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "observabilite-et-ia"
+    },
+    {
+      "id": "de151d7d8f6f",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T19:17:07.000Z",
+      "excerpt": "",
+      "summary": "Les vulnérabilités actuelles découlent de 40 ans de dette technique, aggravant les risques de sécurité.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-et-vulnerabilites"
+    },
+    {
+      "id": "5dadbffe1a12",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T19:00:00.000Z",
+      "excerpt": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM). The AWS Advanced Rust Driver Wrapper builds on top of the community tokio-postgres (PostgreSQL) and SQLx (PostgreSQL and MySQL) drivers to provide enhanced functionality beyond standard database connectivity. The wrapper is natively integrated with Aurora and RDS databases, enabling it to monitor database cluster status and quickly connect to newly promoted writers during unexpected failures that trigger database failovers. Furthermore, the wrapper preserves the API of the underlying community driver, so you can adopt it with minimal changes to your application code. It also includes optional connection pooling through deadpool . The driver is available as an open-source project under the Apache 2.0 license. Refer to the instructions on the GitHub repository to get started.",
+      "summary": "AWS propose un wrapper Rust pour RDS/Aurora réduisant les temps de bascule et failover, avec IAM et Secrets Manager.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "cloud-et-drivers"
+    },
+    {
+      "id": "9e37f2e43e65",
+      "title": "CSS Wrapped 2026",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T18:42:38.000Z",
+      "excerpt": "",
+      "summary": "CSS Wrapped 2026 annonce des évolutions majeures pour simplifier et moderniser le développement front-end.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "web-et-frontend"
+    },
+    {
+      "id": "3f23e713a14f",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T18:28:53.000Z",
+      "excerpt": "",
+      "summary": "Evangelion UI propose une interface utilisateur inspirée de l'anime Neon Genesis Evangelion pour moderniser les dashboards techniques.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ergonomie-et-outillage-dev"
+    },
+    {
+      "id": "341e65405cb8",
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T18:25:25.000Z",
+      "excerpt": "",
+      "summary": "Le capital-investissement détériore les soins vétérinaires selon propriétaires et vétérinaires.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "economie-et-impact-social"
+    },
+    {
+      "id": "67dcd30140c7",
+      "title": "v3.8.2",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.2",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-10T17:54:55.000Z",
+      "excerpt": "v3.8.2",
+      "summary": "Traefik v3.8.2 corrige des vulnérabilités de sécurité critiques dans son proxy inverse.",
+      "theme": "helm-traefik",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "ffb8a8726f5e",
+      "title": "v3.7.22",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.7.22",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-10T17:51:16.000Z",
+      "excerpt": "v3.7.22",
+      "summary": "Traefik v3.7.22 corrige des vulnérabilités critiques et améliore la stabilité du reverse proxy.",
+      "theme": "helm-traefik",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "fdb0f087b9f3",
+      "title": "v2.11.66",
+      "url": "https://github.com/traefik/traefik/releases/tag/v2.11.66",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-10T17:49:12.000Z",
+      "excerpt": "v2.11.66",
+      "summary": "Traefik v2.11.66 corrige des bugs critiques et améliore la stabilité du reverse proxy.",
+      "theme": "helm-traefik",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "5c32d3a91dda",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T17:17:34.000Z",
+      "excerpt": "",
+      "summary": "Google lance Gemini Transcribe 1, un modèle de transcription audio en temps réel plus précis et rapide.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-et-modeles-fondamentaux"
+    },
+    {
+      "id": "e71e3abde5ad",
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T17:07:00.000Z",
+      "excerpt": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying them between projects and tools. NeptuneMemory is a Model Context Protocol (MCP) server that works with Kiro CLI, Claude Code, Codex, Cursor, and any other MCP-compatible harness, so memory is not tied to one tool. Several people and several agents can share the same memory, each picking up where another left off. Every turn is captured and the current project's rules are added to each prompt, so agents follow team conventions without being reminded. The graph keeps decisions with their reasoning and evidence, the rules that came from them, and procedures that agents rate after use, so the best ones rise to the top. Agents search it by meaning and follow its links to related knowledge. In internal testing, graph-based retrieval and injection used up to 80 times fewer context tokens than loading the same knowledge from markdown files. NeptuneMemory runs in your own AWS account, on a provisioned Neptune Analytics graph for teams with continuous, heavy use, or on Neptune Graph Sessions for individuals and teams with lighter or occasional use, which scale to zero when idle. It is available on GitHub under the Apache 2.0 license; you pay only for the Neptune Analytics resources it uses.\" To get started, ask your coding agent: \"Set up NeptuneMemory for me using the NeptuneMemory get-started skill .\" The skill chooses the right graph type for you or your team and connects your agents to it.",
+      "summary": "Amazon Neptune lance NeptuneMemory, un système open source de mémoire graphique pour agents IA, partageable et persistante entre sessions et outils.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-et-graphes"
+    },
+    {
+      "id": "b0455f94df78",
+      "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+      "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-10T16:54:10.000Z",
+      "excerpt": "LGTM, meet your model. Whether you&#039;re building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today&#039;s AI era, you shouldn&#039;t have to dig around to understand which services are involved or what telemetry is available. That&#039;s why we built an open model that works with any agent to explore your open source Grafana environment so you can find and use those relevant signals more efficiently. Today, we’re releasing Grafana O11y-1 Flash , an open weight, purpose-built observability model. A fine-tune of Qwen3.8-27B , Grafana O11y-1 Flash is built on an existing 27-billion-parameter open weight vision-language model, adapted to help observability agents build dashboards, write queries, and investigate incidents on your own infrastructure. The fine-tuned weights (the primary BF16 version alongside an FP8 version with a smaller memory footprint) are available under Apache 2.0, the same license as the Qwen3.8-27B base model. Both are designed to work with the open source Grafana MCP server , which gives agents tools to interact with Grafana and its data sources. So if you run the LGTM Stack (Loki, Grafana, Tempo, and Mimir) you now have another piece you can run yourself: an open weight model fine-tuned to help you use it. Why fine-tune an open weight model for observability? Building an open weight model is a natural extension of our open strategy. We have always believed in encouraging open ecosystems, and our big tent philosophy has allowed users to access their data, no matter where it lives, and choose the tools that best suit their observability strategy. The same choice, control, and quality should apply to your LLMs. We wanted to create a model that is available to organizations of all sizes so you can realistically run it on your own infrastructure. After all, not everyone has the hardware to serve a 27B model at home, but running a useful observability model shouldn’t have to mean operating a fr",
+      "summary": "Grafana lance O11y-1 Flash, un modèle open source optimisé pour automatiser l'exploration des données d'observabilité dans Grafana.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-et-ia"
+    },
+    {
+      "id": "da5afe95fa8a",
+      "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+      "url": "https://grafana.com/blog/introducing-gavel-1/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-10T16:54:05.000Z",
+      "excerpt": "Traditional system failures are often hard to miss, with floods of alerts and a cascade of user complaints. But that&#039;s not always the case with AI agents, which can confidently churn out bad responses without ever throwing an error. It&#039;s that quiet failure mode that presents a new challenge, one that requires specialized tooling to give you greater confidence in your agentic workloads. With Agent Observability in Grafana Cloud, you can already use online evaluations to catch these types of failures, relying on a decision model to read each live session and say whether the agent did what the user asked. Online evals have been a valuable resource for our users, but we&#039;re making them even better at determining the accuracy of your agents. Today, we&#039;re introducing Grafana Gavel-1 , a family of decision models optimized to read AI agent conversations and judge whether the agent did what the user asked. The largest, Gavel-1, is currently in Private Preview in Grafana Cloud. The two smaller ones, Gavel-1 Flash and Gavel-1 Nano, are open weight and licensed under Apache 2.0, so you can run them yourself. Model Where it is available Grafana Gavel-1 Grafana Cloud only, fine-tuned from Perplexity Decider 1.3. Contact your account team for access to the Private Preview. Grafana Gavel-1 Flash (5B) Open weights, fine-tuned from Decider Flash 1.3. Download on Hugging Face . Grafana Gavel-1 Nano (2B) Open weights, fine-tuned from d3-nano. Download on Hugging Face . Get better results from your AI with Agent Observability and Gavel-1 Agent Observability tracks the underlying impacts of what your AI agents do in production: conversations, tool calls, traces, token use, latency, and cost. Online evaluations add quality to that view. They score live traffic so you catch unsafe outputs, hallucinations, and regressions early, and you alert on quality the same way you alert on latency. An eval can be a decision model, a heuristic, or a regex. Gavel-1 is a decision mode",
+      "summary": "Grafana lance Gavel-1, un modèle d'évaluation pour détecter les erreurs silencieuses des agents IA en temps réel.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-et-ia"
+    },
+    {
+      "id": "6bdcbdcb799c",
+      "title": "8.14.9",
+      "url": "https://github.com/gradle/gradle/releases/tag/v8.14.9",
+      "source": "gradle-releases",
+      "sourceName": "Gradle (releases GitHub)",
+      "publishedAt": "2026-12-10T15:55:56.000Z",
+      "excerpt": "The Gradle team is excited to announce Gradle 8.14.9. Here are the highlights of this release: Java 24 support GraalVM Native Image toolchain selection Enhancements to test reporting Build Authoring improvements Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: Aurimas , Ben Bader , Björn Kautler , chandre92 , Daniel Hammer , Danish Nawab , Florian Dreier , Ivy Chen , Jendrik Johannes , jimmy1995-gu , Madalin Valceleanu , Na Minhyeok . Upgrade instructions Switch your build to use Gradle 8.14.9 by updating your wrapper: ./gradlew :wrapper --gradle-version=8.14.9 && ./gradlew :wrapper See the Gradle 8.x upgrade guide to learn about deprecations, breaking changes and other considerations when upgrading. For Java, Groovy, Kotlin and Android compatibility, see the full compatibility notes . Reporting problems If you find a problem with this release, please file a bug on GitHub Issues adhering to our issue guidelines. If you're not sure you're encountering a bug, please use the forum . We hope you will build happiness with Gradle, and we look forward to your feedback via Twitter or on GitHub .",
+      "summary": "Gradle 8.14.9 ajoute le support de Java 24 et améliore les rapports de tests et l'outillage GraalVM.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "24aa4f3dbcde",
+      "title": "9.9.4",
+      "url": "https://github.com/gradle/gradle/releases/tag/v9.9.4",
+      "source": "gradle-releases",
+      "sourceName": "Gradle (releases GitHub)",
+      "publishedAt": "2026-12-10T14:32:00.000Z",
+      "excerpt": "The Gradle team is excited to announce Gradle 9.9.4. Here are the highlights of this release: Performance improvements for Kotlin DSL compilation Test filtering for non-method JUnit Platform tests Wrapper settings preserved on upgrade Predefined groups in the Problems API Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: Aurimas , devareddy05 , DragonFSKY , fru1tworld , Ivan Khanas , Jeremy Schoemaker , John Burns , Labh R Jethe , Marcin Mycek , monkey , Nelson Osacky , Roberto Perez Alcolea , Róbert Papp , SeungTaek Lim , Stefan Oehme , 万彬宇 , 한의준 . Upgrade instructions Switch your build to use Gradle 9.9.4 by updating your wrapper: ./gradlew :wrapper --gradle-version=9.9.4 && ./gradlew :wrapper See the Gradle 9.x upgrade guide to learn about deprecations, breaking changes and other considerations when upgrading. For Java, Groovy, Kotlin and Android compatibility, see the full compatibility notes . Reporting problems If you find a problem with this release, please file a bug on GitHub Issues adhering to our issue guidelines. If you're not sure you're encountering a bug, please use the forum . We hope you will build happiness with Gradle, and we look forward to your feedback via Twitter or on GitHub .",
+      "summary": "Gradle 9.9.4 améliore la compilation Kotlin DSL et permet de filtrer les tests JUnit non-méthodes.",
+      "theme": "build-tooling",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "59e896b56ef6",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T14:04:16.000Z",
+      "excerpt": "",
+      "summary": "AlphaFold Kinome cartographie les interactions protéiques cellulaires, révolutionnant la compréhension des mécanismes biologiques.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "science-et-modelisation"
+    },
+    {
+      "id": "c337fb3dbd46",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-10T14:02:57.000Z",
+      "excerpt": "Git is scaling at a rate we have never seen before. Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time. At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts. Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task. When you have tens of millions of repositories instead of one big one, you optimize for a completely different set of things: near-instant repo creation, strict isolation between every repo, zero overhead when a repo is idle, and fast programmatic access without spinning up a sandbox. Over the last 90 days, Cloudflare Artifacts has grown roughly 5x in the last 90 days to more than 40 million repositories, with over 500,000 repositories created a day, serving about 1.5 billion operations per month. Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier. Today we’ll share how we got to our current scale, what we learned along the way, and how we rearchitected our infrastructure for the next wave of growth. What 40M+ repos actually look like Here are the kinds of workloads we’re seeing on Artifacts: First, we are seeing high repository creation rates, peaking at up to 750,000 new repositories in a single day. That is mostly driven by platforms where users spin up new projects on demand, and most of these repos are much smaller and shorter lived than traditional codebases, with a median size of about 120 KB. A large share of those projects don&#x27;t start from an empty repo, either. Platforms on Artifacts fork repositories more than 60,000 times a day, often taking the exact same starter template and forking it over and over as new users start p",
+      "summary": "Cloudflare passe à 40M de dépôts Git en 3 mois en créant des repos à la volée pour isolation et performance, au lieu d'un monorepo géant.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "scalabilite-et-git"
+    },
+    {
+      "id": "99d45dc42a27",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "excerpt": "Most cloud security tools detect misconfigurations after deployment. Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live — adding to a backlog of issues for security teams to investigate, and developers to fix retroactively. Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable. Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs. Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs. It evaluates the API calls made by developers, CI/CD pipelines, or workloads against your defined guardrails. If a request breaks policy, it is blocked inline, returning actionable feedback to the caller. Developers get immediate feedback to fix their deployment code before the infrastructure is ever created, stopping misconfigurations at the source. Meanwhile, security teams can forward all event data directly to SIEMs like Splunk for centralized auditing. Different tools, the same cloud APIs There are countless ways a developer can deploy to the cloud. They might run a set of CLI commands, apply a Terraform template, write code with a cloud SDK, or deploy through an enterprise CI/CD pipeline. Whatever the tooling choice, each deployment results in many API calls being executed by the cloud provider. An API call can pass every native authorization check and still create an unsafe resource. An unencrypted database, a publicly accessible function, or missing resource tags are just a few common examples of the thousands of possible misconfigurations. CWS introduces a control point into the API",
+      "summary": "Cloudflare lance CWS pour bloquer en temps réel les mauvaises configurations cloud via les APIs avant déploiement.",
+      "theme": "securite-supply-chain",
+      "score": 88,
+      "dynamicTheme": "securite-cloud-et-policies"
+    },
+    {
+      "id": "c75683e9a058",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T12:50:21.000Z",
+      "excerpt": "",
+      "summary": "Qwen-SVG génère des images vectorielles à partir de descriptions textuelles via un modèle IA open source.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-et-creativite"
+    },
+    {
+      "id": "6574d83f371d",
+      "title": "Programming Vehicles in Games",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T12:48:51.000Z",
+      "excerpt": "",
+      "summary": "Les véhicules dans les jeux sont désormais programmés avec des algorithmes avancés pour des comportements réalistes et interactifs.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovation-industrielle-et-tech"
+    },
+    {
+      "id": "224e4945f456",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T12:11:35.000Z",
+      "excerpt": "",
+      "summary": "GitHub Sponsors prélève 1000$ de frais sur un don de 1000$, annulant le versement.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "economie-et-impact-social"
+    },
+    {
+      "id": "a345f10dc5f5",
+      "title": "v9.10.0-M1",
+      "url": "https://github.com/gradle/gradle/releases/tag/v9.10.0-M1",
+      "source": "gradle-releases",
+      "sourceName": "Gradle (releases GitHub)",
+      "publishedAt": "2026-12-10T11:43:59.000Z",
+      "excerpt": "Make dependency report tests Isolated Projects compatible ( #40192 )",
+      "summary": "Gradle 9.10.0-M1 rend les tests de rapports de dépendances compatibles avec les projets isolés.",
+      "theme": "build-tooling",
+      "score": 65,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "8eb2d8d2a437",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-10T10:10:33.000Z",
+      "excerpt": "",
+      "summary": "Cloudflare retire son service DNS 1.1.1.1 de Belgique après un litige réglementaire sur la protection des données.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "geopolitique-et-tech"
+    },
+    {
+      "id": "4431eed247e8",
+      "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "excerpt": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice. To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate ( Registro Único Tributario or RUT ) document in Tax Settings i n the AWS Billing and Cost Management console . Buyers receive one commercial invoice per seller tax ID, which identifies the seller as the supplier. Colombian sellers remain responsible for issuing local electronic invoices under Colombian regulations. To support this, AWS shares the transaction details needed to issue local electronic invoices, along with the related commercial invoice. Also new, sellers can now manage tax settings, tax documents, and invoices in AWS Partner Central . These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices, where sellers manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Colombian sellers can complete their tax registration, upload their RUT for verification, track their registration and tax verification status, and download the buyer information they need to issue electronic invoices from their own systems. To learn more, see Tax services: Colombia and Step 2: Provide tax information in the AWS Marketplace Seller Guide, and AWS Tax Help: Colombia .",
+      "summary": "AWS Marketplace collecte désormais automatiquement la TVA colombienne pour les transactions entre acheteurs et vendeurs locaux.",
+      "theme": null,
+      "score": null,
+      "dynamicTheme": "cloud-et-fiscalite"
+    },
+    {
+      "id": "ec222138ad34",
+      "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "excerpt": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was already available on first-generation Outposts racks. Because resolution runs on the rack, DNS keeps working even when the Outpost loses its connection to the parent Region. Route 53 Resolver on multi-rack second-generation Outposts is available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon). Pricing is the same as on first-generation Outposts racks, $0.125 per ENI per hour. To get started, see the Route 53 Resolver on Outposts documentation . For pricing details, see Amazon Route 53 pricing .",
+      "summary": "Route 53 Resolver endpoints sont désormais disponibles sur les racks multi-racks de 2e génération Outposts, permettant une résolution DNS locale et résiliente entre Outpost et réseau on-premises.",
+      "theme": "kubernetes",
+      "score": 70,
+      "dynamicTheme": "cloud-et-reseaux"
+    },
+    {
+      "id": "ef656e26b9e4",
+      "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "excerpt": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and other communications into interactive experiences where recipients can ask questions, make requests, and complete tasks without leaving their email inbox. Autonomous Replies also supports customer-initiated conversations through dedicated email addresses, such as support or booking addresses. With Autonomous Replies, customers can connect AI agents running on Amazon Bedrock AgentCore or integrate their own agents and business logic using AWS Lambda. Amazon SES manages email receiving, message threading, conversation history, and response delivery, enabling developers to focus on their agent's intelligence and business logic. Customers can configure, test, and monitor their conversational email experiences through a guided setup experience in the Amazon SES console or configure the underlying capabilities through APIs. Autonomous Replies is available in all AWS Regions where Amazon SES is available. The guided console experience is available to customers on SES Essentials, Pro, and Enterprise pricing plans in Regions where Amazon Bedrock AgentCore is available. Customers using à la carte pricing can configure the capability through APIs. To get started, open Autonomous replies in the Amazon SES console , where a setup wizard creates every resource in a few steps. To learn more, visit Autonomous Replies in the Amazon SES Developer Guide , and Amazon SES pricing page.",
+      "summary": "Amazon SES lance des réponses autonomes pour transformer les emails en conversations IA interactives sans quitter la boîte mail.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cloud-et-services-managed"
+    },
+    {
+      "id": "4a855f060870",
+      "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-10T05:30:00.000Z",
+      "excerpt": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets. Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, access control lists, and other controls that you had to maintain over time. Now you can place NLBs with TLS listeners in private subnets and make CloudFront the only entry point to your application. This reduces your attack surface and simplifies security management. To get started, add your NLB with a TLS listener as a VPC origin, the same way you add any NLB as a VPC origin. NLBs with TLS listeners as VPC origins are available in all AWS Commercial Regions where VPC origins is supported. There is no additional cost for using NLBs with TLS listeners as VPC origin. To learn more, visit CloudFront VPC origins .",
+      "summary": "CloudFront accepte désormais les NLB avec écouteurs TLS en origines VPC privées, simplifiant la sécurité et réduisant la surface d'attaque.",
+      "theme": "kubernetes",
+      "score": 75,
+      "dynamicTheme": "cloud-et-reseaux"
+    },
+    {
+      "id": "0d6ac4e5b580",
+      "title": "Helm v4.3.3",
+      "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
+      "source": "helm-releases",
+      "sourceName": "Helm (releases GitHub)",
+      "publishedAt": "2026-12-10T05:17:39.000Z",
+      "excerpt": "Helm v4.3.3 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack : for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwjh-ccg7 GHSA-qjw6-785x-f32h GHSA-h9jf-x595-f46h See the blog post for more details: https://helm.sh/blog/security-release-v4.3.3-v3.22.2 Installation and Upgrading Download Helm v4.3.3. The common platform binaries are here: MacOS amd64 ( checksum / 5507653dc84c6df03802241446486777b421737ea15cf16f5bc59db8b31244fe) MacOS arm64 ( checksum / f9159afca8952e25e7fd4f9b74b07cb402b11a6c38c5366f930cfd2ef27f5462) Linux amd64 ( checksum / 6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656) Linux arm ( checksum / 747d3a201387f067c263c4a1f4262215fb4484434c39fe83f148dfe318776c7b) Linux arm64 ( checksum / 4df87b2eb63600185b960efb3eb16524e4cc50a0165555943639fae4ca462637) Linux i386 ( checksum / b31d9e3ca7271e2ac299022e6b28cd364d5ec3c83a8346b3e9d66dda0a430f91) Linux loong64 ( checksum / b8dba892dff4cb7dd128aa222edbe02b739dcf675ff10aacf122658ebfddd344) Linux ppc64le ( checksum / 5aac63dde5f64ba186985b4410a04e582cafa2009a3fbf4c3647dc113d7a4982) Linux s390x ( checksum / 29c62fadb96944fe5f058f2cd51f672add647bb8d3244e6d8935be168b34eede) Linux riscv64 ( checksum / e5f4329fe9d14c03792786b6ed80ea37f064d10de0c9d3f4b402ba317da98f0b) Windows amd64 ( checksum / ba71dfd72058f833fdbda342c8679afe934e5685b453c8adb5eea32ed56b8d18) Windows arm64 ( checksum / 1ceedde39647d3ea2a06d1d2af3ef0e9133834400948339243c0032fb6b0a074) The Quickstart Guide will get you going from there. For upgrade instructions or detailed installation notes, check the install guide . You can also use a script to install on a",
+      "summary": "Helm v4.3.3 corrige des vulnérabilités de sécurité critiques, incitant à une mise à jour immédiate.",
+      "theme": "helm-traefik",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "b62a89bb4299",
+      "title": "Helm v3.22.2",
+      "url": "https://github.com/helm/helm/releases/tag/v3.22.2",
+      "source": "helm-releases",
+      "sourceName": "Helm (releases GitHub)",
+      "publishedAt": "2026-12-10T05:17:23.000Z",
+      "excerpt": "Helm v3.22.2 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack : for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwjh-ccg7 GHSA-qjw6-785x-f32h GHSA-h9jf-x595-f46h See the blog post for more details: https://helm.sh/blog/security-release-v4.3.3-v3.22.2 Installation and Upgrading Download Helm v3.22.2. The common platform binaries are here: MacOS amd64 ( checksum / 207f2af3587941c4556e78ed8ef00ec6cefd0c4bb9e467aed7e468c2038b7896) MacOS arm64 ( checksum / b27f240a5dd58a5a13173b90427fcd6a231f99dc8f3a5ae0246bac3766d0f189) Linux amd64 ( checksum / ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd) Linux arm ( checksum / 268c5dcf8dfe561a43d706bcdb8b93bd0ee8702682f2c8e6b371f222dd67dfdd) Linux arm64 ( checksum / 1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d) Linux i386 ( checksum / 002dd6526e704e8b68ee072aca9346cda8409c1fe3983a562f0531ae47341edb) Linux ppc64le ( checksum / 05ca6746929e80b7589ae91cdbf4973535b0e59f4f873c12ea963cdd78a801dd) Linux s390x ( checksum / 4e4ad2436aa02594613d2e51b840d66869d2cd4ec22cd4d9f044f53df2cb0c1c) Linux riscv64 ( checksum / 3c941a1becda174203557ecd9d347e0c089192d8f87b876430923176fb5d2379) Windows amd64 ( checksum / 2e61fef33f1cf2ba7ec08e6d17b7863d5b1ce1a008bef8a5077237fedce1e33d) Windows arm64 ( checksum / e27ce6fbff78c6fc010e7fa670cf1a07f699fbb2ce2fb70377b153dc023e42da) The Quickstart Guide will get you going from there. For upgrade instructions or detailed installation notes, check the install guide . You can also use a script to install on any system with bash . What's Next 3.22.3 will contain only bug fixes. 3.23.2 is the next fe",
+      "summary": "Helm v3.22.2 corrige des vulnérabilités de sécurité critiques, incitant à une mise à jour immédiate.",
+      "theme": "helm-traefik",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "d8f60e0fe270",
+      "title": "cmd/builder/v0.167.0-nightly.202612100214",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612100214",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-10T02:14:30.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-et-collecte"
+    },
+    {
+      "id": "316898c70279",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612100214",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612100214",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-10T02:14:28.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, publiée le 10/12/2026.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-et-collecte"
+    },
+    {
+      "id": "61335a5b4610",
+      "title": "v0.167.0-nightly.202612100214",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612100214",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-10T02:14:14.000Z",
+      "excerpt": "v0.167.0-nightly.202612100214: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-et-collecte"
+    },
+    {
+      "id": "923e491ee2dd",
+      "title": "v1.38.0-rc.1",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1",
+      "source": "k8s-releases",
+      "sourceName": "Kubernetes (releases GitHub)",
+      "publishedAt": "2026-12-10T00:16:07.000Z",
+      "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
+      "summary": "Kubernetes v1.38.0-rc.1 est disponible en version candidate avec des mises à jour binaires et des changements détaillés dans le CHANGELOG.",
+      "theme": "kubernetes",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "bfb9548c7692",
+      "title": "A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development",
+      "url": "https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "excerpt": "Patrick Chanezon joins the show to unpack Microsoft’s big AI bet: a full-stack platform for the age of agents, from Azure infrastructure and multi-model routing to Microsoft IQ, security, and sovereign cloud. He and Josh dig into GitHub Copilot Fusion, the rise of local models, why cyber defense is becoming an AI arms race, and how Microsoft is helping developers build, govern, and measure agentic systems at scale. If you want a sharp look at where AI development is headed next, this one’s packed.",
+      "summary": "Microsoft mise sur une plateforme IA full-stack pour agents, sécurité et cloud souverain, intégrant GitHub Copilot Fusion et des modèles locaux.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-et-developpement"
+    },
+    {
+      "id": "65dae2b6450c",
+      "title": "Managed Certificates with Spring Vault",
+      "url": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "excerpt": "This is the second part of our two-part series on managed secrets and managed certificates, a topic that looked rather innocent when we started writing. This part covers managed certificates and how they lower overall complexity, putting complex-sounding concepts to use with code that looks boring. Managed certificates So far, we have discussed managed secrets in the form of credentials. Encryption key and trust material are a specialized form of sensitive information that can be managed by Vault's PKI engine. On its own, Vault's PKI engine might not seem terribly interesting. With a 2010-style Public Key Infrastructure mindset, rotating certificates is a task that comes around every one or two years, depending on certificate validity. Back then, each time I had to remember how to transform PEM into DER or vice versa, how to import certificates into a trust store via keytool , and how to deploy them. Then, I forgot all of it until the next renewal. Let's Encrypt changed this mindset with regular certificate rotation. Given the idea of short-lived credentials, it is reasonable to expect the same for certificates. A ritual that was bearable every year or two becomes a different matter once it is due every few days. Vault with its PKI engine can act as a certificate authority, which makes it a good place for a trust anchor and for obtaining TLS certificates. Spring Vault has shipped primitives for many years that let Vault issue certificates for later KeyStore usage: VaultCertificateRequest request = VaultCertificateRequest.create(\"www.acme.com\"); VaultCertificateResponse certificateResponse = pkiOperations.issueCertificate(\"coyote\", request); CertificateBundle bundle = certificateResponse.getRequiredData(); KeyStore keyStore = bundle.createKeyStore(\"my-alias\"); KeyStore trustStore = bundle.createTrustStore(); You get a KeyStore once. What remains is the part that keeps coming back: Requesting a new certificate before the current one expires Updating the effective KeyS",
+      "summary": "Spring Vault simplifie la gestion des certificats TLS via Vault PKI, automatisant leur rotation fréquente et réduisant la complexité.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "securite-et-automatisation"
+    },
+    {
+      "id": "e350eb87e6c2",
+      "title": "Big Runtimes Make Efficient Programs",
+      "url": "https://inside.java/2026/12/10/devoxxbelgium-big-runtimes-efficient-program/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "excerpt": "How big, sophisticated runtimes improve program efficiency and why the tradeoffs between convenience and performance are more complex than they first appear.",
+      "summary": "Les runtimes sophistiqués améliorent l'efficacité des programmes malgré des compromis complexes entre performance et commodité.",
+      "theme": "java-jvm",
+      "score": 65,
+      "dynamicTheme": "performance-et-runtimes"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Grafana Labs lance des modèles open-weight pour l'observabilité (O11y-1 Flash) et un modèle d'évaluation pour détecter les erreurs silencieuses des agents IA (Gavel-1). OpenTelemetry Collector publie des versions nightly avec des mises à jour non stabilisées.",
+      "topArticles": [
+        "72a108dccaae",
+        "b0455f94df78",
+        "da5afe95fa8a",
+        "d8f60e0fe270",
+        "316898c70279"
+      ]
+    },
+    {
+      "id": "helm-traefik",
+      "label": "Helm / Traefik",
+      "trend": "Traefik publie des correctifs de sécurité critiques pour ses versions v3.8.2, v3.7.22 et v2.11.66. Helm corrige des vulnérabilités de sécurité critiques dans les versions v4.3.3 et v3.22.2.",
+      "topArticles": [
+        "67dcd30140c7",
+        "0d6ac4e5b580",
+        "ffb8a8726f5e",
+        "b62a89bb4299",
+        "fdb0f087b9f3"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "GitLab diffuse une faille d'injection de prompts sur toutes ses instances, exposant les données sensibles. Une faille critique dans une plateforme de location de voitures expose des données sensibles de millions d'utilisateurs. Cloudflare lance CWS pour bloquer en temps réel les mauvaises configurations cloud via les APIs avant déploiement.",
+      "topArticles": [
+        "1fa63978211a",
+        "99d45dc42a27",
+        "de151d7d8f6f",
+        "0f691af3a4e7"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38.0-rc.1 est disponible en version candidate avec des mises à jour binaires et des changements détaillés dans le CHANGELOG. Route 53 Resolver endpoints sont désormais disponibles sur les racks multi-racks de 2e génération Outposts, permettant une résolution DNS locale et résiliente entre Outpost et réseau on-premises.",
+      "topArticles": [
+        "923e491ee2dd",
+        "4a855f060870",
+        "ec222138ad34"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "AWS propose un wrapper Rust pour RDS/Aurora réduisant les temps de bascule et failover, avec IAM et Secrets Manager. Spring Vault simplifie la gestion des certificats TLS via Vault PKI, automatisant leur rotation fréquente.",
+      "topArticles": [
+        "5dadbffe1a12",
+        "65dae2b6450c",
+        "e350eb87e6c2"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "Gradle 8.14.9 ajoute le support de Java 24 et améliore les rapports de tests. Gradle 9.9.4 améliore la compilation Kotlin DSL et permet de filtrer les tests JUnit non-méthodes. Gradle 9.10.0-M1 rend les tests de rapports de dépendances compatibles avec les projets isolés.",
+      "topArticles": [
+        "24aa4f3dbcde",
+        "6bdcbdcb799c",
+        "a345f10dc5f5"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures et correctifs critiques",
+      "trend": "Plusieurs correctifs de sécurité et mises à jour majeures sont publiés aujourd'hui, notamment pour des outils centraux comme Traefik, Helm et Kubernetes. Ces releases ciblent des vulnérabilités critiques ou des améliorations de stabilité, soulignant l'importance des mises à jour immédiates pour les environnements de production.",
+      "topArticles": [
+        "67dcd30140c7",
+        "0d6ac4e5b580",
+        "ffb8a8726f5e",
+        "b62a89bb4299",
+        "fdb0f087b9f3"
+      ]
+    },
+    {
+      "id": "cloud-et-services-managed",
+      "label": "Cloud et services managés : extensions et nouveautés",
+      "trend": "AWS Quick étend ses fonctionnalités (chat, recherche, agents) à trois nouvelles régions (São Paulo, Mumbai, Paris), tandis qu'Amazon SES et CloudFront introduisent des capacités IA et des améliorations de sécurité. NeptuneMemory et Route 53 Resolver sur Outposts renforcent l'intégration cloud-on-premises.",
+      "topArticles": [
+        "565867ee471d",
+        "0f8147405317",
+        "0336c48a7394",
+        "ef656e26b9e4"
+      ]
+    },
+    {
+      "id": "observabilite-et-ia",
+      "label": "Observabilité et IA : modèles open source et automatisation",
+      "trend": "Grafana lance deux modèles open source dédiés à l'observabilité (O11y-1 Flash pour l'exploration de données et Gavel-1 pour la détection d'erreurs IA), tandis que des outils comme OpenTelemetry Collector évoluent vers des versions nightly avec des binaires pour la branche principale.",
+      "topArticles": [
+        "72a108dccaae",
+        "b0455f94df78",
+        "da5afe95fa8a"
+      ]
+    },
+    {
+      "id": "securite-et-vulnerabilites",
+      "label": "Sécurité et vulnérabilités : risques et correctifs",
+      "trend": "Plusieurs articles soulignent des failles critiques ou des risques systémiques : faille d'injection de prompts dans GitLab, vulnérabilités dans Traefik, et une analyse pointant 40 ans de dette technique comme source des vulnérabilités actuelles. Cloudflare et AWS renforcent aussi leurs politiques de sécurité.",
+      "topArticles": [
+        "1fa63978211a",
+        "de151d7d8f6f",
+        "0f691af3a4e7"
+      ]
+    },
+    {
+      "id": "ia-et-modeles-fondamentaux",
+      "label": "IA et modèles fondamentaux : avancées et performances",
+      "trend": "Des modèles comme Zaya1.5-8B-Diffusion et Qwen-SVG montrent des gains significatifs en précision et vitesse, tandis que Google lance Gemini Transcribe 1 pour la transcription audio en temps réel. L'article 'Attention Is All You Need' rappelle l'impact durable de l'architecture Transformer.",
+      "topArticles": [
+        "073a55148079",
+        "715e59a852b5",
+        "5c32d3a91dda"
+      ]
+    },
+    {
+      "id": "cloud-et-reseaux",
+      "label": "Cloud et réseaux : évolutions techniques",
+      "trend": "Cloudflare passe à 40M de dépôts Git en 3 mois via une approche dynamique, tandis qu'AWS Route 53 Resolver et CloudFront améliorent l'intégration VPC et la sécurité des origines. Ces évolutions visent à optimiser la résilience et la performance des architectures distribuées.",
+      "topArticles": [
+        "4a855f060870",
+        "ec222138ad34"
+      ]
+    },
+    {
+      "id": "methodologies-dev-et-maintenabilite",
+      "label": "Méthodologies de développement et maintenabilité",
+      "trend": "La visualisation du code est présentée comme un levier clé pour améliorer la compréhension et la maintenance des systèmes complexes. Des outils comme MyTcl (IDE pour Tcl/Tk) et des interfaces inspirées d'Evangelion UI émergent pour moderniser les workflows de développement.",
+      "topArticles": [
+        "0fb51feae6db"
+      ]
+    },
+    {
+      "id": "cybersec-et-souverainete",
+      "label": "Cybersécurité et souveraineté numérique",
+      "trend": "Une faille majeure touche le commandement cyber américain, exposant des capacités offensives sensibles. Par ailleurs, Cloudflare retire son service DNS 1.1.1.1 de Belgique après un litige réglementaire, illustrant les tensions autour de la souveraineté des données.",
+      "topArticles": [
+        "2f395df33c6d"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 53,
+    "promptTokens": 22529,
+    "completionTokens": 7449,
+    "estimatedCostEur": 0.008257184
+  }
+}
