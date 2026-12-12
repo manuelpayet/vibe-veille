@@ -1,0 +1,1110 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T00:23:51.594Z",
+  "window": {
+    "from": "2026-12-11T00:23:51.594Z",
+    "to": "2026-12-12T00:23:51.594Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 24
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 7
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 2
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 1
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 6
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 6
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "8d786372dc1e",
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T23:10:41.000Z",
+      "excerpt": "",
+      "summary": "Cosmopolitan v5.0 unifie les binaires Linux/Windows/macOS en un seul exécutable portable.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "portabilite-executables"
+    },
+    {
+      "id": "1205aa897c62",
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T22:46:00.000Z",
+      "excerpt": "",
+      "summary": "PostHog a subi une attaque en décembre 2026 et renforce ses mesures de sécurité pour protéger ses données.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-cloud"
+    },
+    {
+      "id": "6d7f393f599a",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T21:40:53.000Z",
+      "excerpt": "",
+      "summary": "Des chercheurs détectent des générateurs de nombres aléatoires non déclarés dans des articles scientifiques.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "9902f375a52b",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T21:32:56.000Z",
+      "excerpt": "",
+      "summary": "Portable Markdown propose un format alternatif aux PDF pour des documents plus légers et faciles à partager.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "formats-documentaires"
+    },
+    {
+      "id": "35e0ca56538e",
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T21:23:24.000Z",
+      "excerpt": "",
+      "summary": "Un développeur propose de partager gratuitement des outils open source pour aider les projets communautaires.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "open-source-communautaire"
+    },
+    {
+      "id": "8176e92ea46f",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T21:12:51.000Z",
+      "excerpt": "",
+      "summary": "GPT-6.3 Astra rivalise avec Claude Fable 5.2 à coût réduit de 75% par tâche.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "llm-efficacite-couts"
+    },
+    {
+      "id": "3a2ab550d381",
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T20:17:24.000Z",
+      "excerpt": "",
+      "summary": "IBM interdit toute communication sur l'incident HashiCorp, limitant la transparence et les réponses.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "transparence-incidents"
+    },
+    {
+      "id": "33d0a34c9924",
+      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+      "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T19:56:12.000Z",
+      "excerpt": "",
+      "summary": "Les réseaux industriels tolérants aux pannes nécessitent des redondances et tests rigoureux pour éviter des pannes coûteuses.",
+      "theme": "hors-sujet",
+      "score": 30,
+      "dynamicTheme": "resilience-reseaux-industriels"
+    },
+    {
+      "id": "622c21d527f9",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T18:57:48.000Z",
+      "excerpt": "https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418",
+      "summary": "GPT-6.3 Astra améliore la précision des réponses et réduit les hallucinations de 40%.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "llm-efficacite-couts"
+    },
+    {
+      "id": "068a877b72d5",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-11T18:54:00.000Z",
+      "excerpt": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. Use GPT-6.3 Astra for demanding projects that require sustained reasoning and expert judgment, such as investigating complex codebases, reconciling competing inputs, analyzing documents and data, and creating professional deliverables. The model is designed to produce useful results with fewer detailed instructions and iterations, improving token efficiency and helping lower cost per task. With Amazon Bedrock, customers can use AWS capabilities to secure workloads, govern access, monitor usage, and audit model invocation activity. You can get started in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles refer to the Amazon Bedrock documentation. For pricing information, see Amazon Bedrock pricing.",
+      "summary": "OpenAI GPT-6.3 Astra est désormais disponible sur Amazon Bedrock, optimisant les tâches complexes en code, design et analyse avec moins d'instructions.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "llm-efficacite-couts"
+    },
+    {
+      "id": "c060040431d3",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T18:53:40.000Z",
+      "excerpt": "",
+      "summary": "Le projet Jank, un compilateur Clojure vers du code natif, est renommé ClojureNative pour marquer son évolution.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "compilation-langages"
+    },
+    {
+      "id": "6a88b70ac7af",
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T18:23:01.000Z",
+      "excerpt": "",
+      "summary": "Les manuels d'architecture RISC-V deviennent des normes ISO/IEC 26791, standardisant son utilisation à l'échelle mondiale.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "standards-architectures"
+    },
+    {
+      "id": "ce98bd1d2cf6",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T18:09:45.000Z",
+      "excerpt": "https:&#x2F;&#x2F;x.com&#x2F;0x0SojalSec&#x2F;status&#x2F;2131363096803586440 https:&#x2F;&#x2F;x.com&#x2F;frenlick&#x2F;status&#x2F;2131201312100688370 https:&#x2F;&#x2F;cybernews.com&#x2F;security&#x2F;nightmare-eclipse-abdelhamid-...",
+      "summary": "Un chercheur ayant révélé 14 vulnérabilités zero-day Windows serait décédé, impactant la sécurité des systèmes.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-vulnerabilites"
+    },
+    {
+      "id": "ae19a88457b9",
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T18:05:42.000Z",
+      "excerpt": "https:&#x2F;&#x2F;github.com&#x2F;charmbracelet&#x2F;crush",
+      "summary": "Crush v1.0, outil CLI pour manipuler des données structurées, passe en version stable avec des améliorations majeures.",
+      "theme": "hors-sujet",
+      "score": 25,
+      "dynamicTheme": "outils-cli-data"
+    },
+    {
+      "id": "e0d9baa5f059",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T17:42:32.000Z",
+      "excerpt": "",
+      "summary": "Dafny, un langage de vérification formelle, simplifie la preuve de correction des programmes pour les développeurs.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "verification-formelle"
+    },
+    {
+      "id": "e31a0cb71e4a",
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T17:36:09.000Z",
+      "excerpt": "",
+      "summary": "Les formes quadratiques dominent la physique car elles modélisent naturellement les lois fondamentales comme l'énergie et la gravité.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "math-physique-appliquee"
+    },
+    {
+      "id": "33cb3a08de18",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T17:12:56.000Z",
+      "excerpt": "",
+      "summary": "Les stratégies d'évolution à grande échelle optimisent le fine-tuning des LLM sans recourir au renforcement.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "optimisation-llm"
+    },
+    {
+      "id": "e6bd72e7bac7",
+      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-11T16:56:00.000Z",
+      "excerpt": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the changes committed in every Region of the cluster. The Aurora DSQL User Guide includes an example template that creates the Kinesis data stream, the IAM role, and the CDC stream for an existing cluster. CloudFormation support for CDC streams is available in all AWS Regions where Aurora DSQL is available. Standard Aurora DSQL and Amazon Kinesis Data Streams charges apply. To learn more, see Configuring Aurora DSQL CDC streams using AWS CloudFormation in the Aurora DSQL User Guide and AWS::DSQL::Stream in the AWS CloudFormation Template Reference.",
+      "summary": "Aurora DSQL permet désormais de gérer les flux CDC via CloudFormation, simplifiant leur intégration avec Kinesis et les clusters multi-régions.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "ecd947f27e2c",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T16:36:22.000Z",
+      "excerpt": "",
+      "summary": "Claude a détecté la suppression de DRM sur des livres Kindle et a bloqué l'accès pour l'utilisateur.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "drm-restrictions"
+    },
+    {
+      "id": "21edf935ab9d",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-11T15:59:41.000Z",
+      "excerpt": "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now. Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline. If Cloudflare manages your certificate on this connection, there’s nothing you need to do. If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details. Rapid changes to the Internet’s cryptography Over the last few days, several events have created an urgent need to upgrade the Internet’s cryptography. On December 2, 2026, the US government called on organizations to expeditiously upgrade to post-quantum cryptography (PQC), in response to newly-disclosed mathematical weaknesses in classical cryptography. These weaknesses, which were discovered by AI and then disclosed to the U.S. government, can be exploited without a quantum computer. The math behind PQC does not have the same weaknesses as the math behind classical cryptography, which is why we are immediately transitioning to PQC. Several other announcements soon followed: NIST urged organizations to aggressively accelerate their PQ transition We announced Project Quantum Leap and, with eight other technology companies, signed a statement in support of this transition Chrome’s Root Program advised that on March 15, 2027, Chrome will reject any certificate whose chain contains a certificate authority (CA) key that uses the P-256 elliptic curve, which is not PQ Windows Trusted Root Certificate Program advised that Windows will distrust P-256 CA certificates on February 23, 2027, and Edge will do the same on March 15, 2027. We are ready for all of ",
+      "summary": "Cloudflare impose une migration vers la cryptographie post-quantique d'ici janvier 2027 pour ses certificats gérés, accélérant la transition urgente.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "cryptographie-post-quantique"
+    },
+    {
+      "id": "6aed01a5ea07",
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-11T15:58:00.000Z",
+      "excerpt": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon as they are ready, so there is no copy process for you to manage. As transaction logs are uploaded to the target AWS Region frequently, you can achieve a Recovery Point Objective (RPO) of within the last few minutes. In the event of a disaster such as a source Region failure, you can perform a point-in-time-restore within minutes and recover the instance in the target Region with minimal data loss. This feature is available for Amazon RDS for SQL Server and Amazon RDS for Oracle in all commercial AWS Regions and the AWS GovCloud (US) Regions where cross-Region automated backup is supported. To learn more on how to set up cross-Region automated backup as well as supported Region pairs, please visit the Amazon RDS user guide .",
+      "summary": "Amazon RDS pour SQL Server et Oracle propose désormais des sauvegardes automatisées inter-régions sur volumes de stockage supplémentaires.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "2c270b56f4a2",
+      "title": "@grafana/ui@100.0.0",
+      "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fui%40100.0.0",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-11T15:34:02.000Z",
+      "excerpt": "@grafana/ui@100.0.0",
+      "summary": "Grafana UI 100.0.0 est publié avec des composants React mis à jour pour une meilleure stabilité et compatibilité.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-grafana"
+    },
+    {
+      "id": "a96ffe3d9533",
+      "title": "@grafana/plugin-compat@0.13.3",
+      "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.3",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-11T15:34:01.000Z",
+      "excerpt": "@grafana/plugin-compat@0.13.3",
+      "summary": "Correction de compatibilité pour les plugins Grafana, améliorant la stabilité des versions 10.x.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-grafana"
+    },
+    {
+      "id": "5efb64bfeb79",
+      "title": "Drones that land on live power lines and recharge from the magnetic field",
+      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T15:26:35.000Z",
+      "excerpt": "",
+      "summary": "Des drones atterrissent sur des lignes électriques sous tension pour se recharger via le champ magnétique, prolongeant leur autonomie.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "innovations-robotique"
+    },
+    {
+      "id": "3253223bdd16",
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T14:57:28.000Z",
+      "excerpt": "",
+      "summary": "Radius simplifie l'authentification multi-cloud avec un standard ouvert, réduisant la complexité des identités.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "authentification-multicloud"
+    },
+    {
+      "id": "e005ad8968e1",
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "excerpt": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors logs with any query engine of your choice such as Amazon Athena or DuckDB. Server access logging for S3 Vectors is available in all AWS Regions except for AWS GovCloud (US) Regions. You can enable it using the AWS Management Console, AWS CLI, or the S3 Vectors API. To learn more, visit the S3 Vectors overview page and S3 Vectors server access logging in the Amazon S3 User Guide.",
+      "summary": "Amazon S3 Vectors permet désormais des logs d'accès serveur pour tracer requêtes et opérations sur les buckets vectoriels, sans coût supplémentaire.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "stockage-donnees-cloud"
+    },
+    {
+      "id": "e0d5fc18a0e9",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "excerpt": "Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are. Our team was tasked with coming up with ideas to improve efficiency. Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself. The idea behind Infire was simple: higher throughput per GPU could let us serve the same workload with fewer GPUs without sacrificing latency. So we set out on a mission to build the fastest and most efficient inference engine. While we use a lot of open-source projects, building our own engine in Rust gave us better control over batching, memory use, and CUDA kernels. When we started Infire, we had limited experience with GPUs and inference internals. Building it gave us a deeper understanding of the inference stack. That’s part of how we build great services at Cloudflare: by diving deep into the underlying technologies and learning how best to use them. Today, Infire is a generation behind other popular inference engines in its support for newer models and serving features. But it served its purpose as a research project: we learned what a custom engine could do. Now we’re open-sourcing it as a reference implementation, to share what we learned and collaborate with others interested in type-safe, memory-safe, high-performance inference: https://github.com/cloudflareresearch/infire . Tuning for newer models and GPUs An inference engine runs the model behind your favorite AI chat app, coding assistant, or agent. Infire loads the model’s weights onto one or more GPUs, batches requests, manages the KV cache and runs the computations that generate output tokens. In our previous Infire blog post we shared our plans to support bigger model",
+      "summary": "Cloudflare open-source Infire, un moteur d'inférence Rust optimisant l'usage GPU pour réduire les coûts tout en maintenant la latence.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "infrastructure-ia-rust"
+    },
+    {
+      "id": "3576b2d75c81",
+      "title": "@grafana/ui@99.0.0",
+      "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fui%4099.0.0",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-11T13:58:18.000Z",
+      "excerpt": "@grafana/ui@99.0.0",
+      "summary": "Grafana UI 99.0.0 sort avec des composants React mis à jour et des corrections de bugs.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-grafana"
+    },
+    {
+      "id": "6dc8e6c2e88d",
+      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+      "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T13:28:31.000Z",
+      "excerpt": "",
+      "summary": "Découverte en Éthiopie : ancêtres humains dépeçaient un éléphant il y a 2,6 millions d'années, plus tôt que prévu.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "archeologie-humaine"
+    },
+    {
+      "id": "0e2f954bc171",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T13:13:34.000Z",
+      "excerpt": "",
+      "summary": "Des chercheurs en cryptographie alertent sur une faille majeure dans un algorithme de chiffrement largement utilisé.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "c1f065810919",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "excerpt": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856",
+      "summary": "Le TRACE Act pourrait interdire les modèles d'IA open source, selon Dario Amodei d'Anthropic.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "reglementation-ia"
+    },
+    {
+      "id": "b1746f6c50d1",
+      "title": "パナソニック コネクト、SaaS共通プラットフォームの統合可観測性基盤に「Grafana Cloud」を採用",
+      "url": "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-11T10:29:14.000Z",
+      "excerpt": "英語版はこちら — AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 — オープンな可観測性（オブザーバビリティ）クラウドを提供する Grafana Labs （日本法人：グラファナラボ日本合同会社）は本日、 パナソニックコネクト が、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、 Grafana Cloud を採用したことを発表しました。パナソニックコネクトは、Grafana Cloudの導入によって本番環境と開発環境の監視基盤を一本化し、運用高度化AI「Grafana Assistant」を活用して顧客向けサービスを支えるフルスタック環境の運用を効率化します。さらに、自社SaaSに組み込むAIエージェントの監視基盤として「Grafana Cloud Agent Observability」を導入します。 採用の背景と目的 パナソニック コネクトのクラウドエンジニアリングセンター（CEC）では、同社が展開する多様な顧客向けSaaSを支える共通プラットフォームの開発・運用を担っています。 SaaSの規模拡大とサービス品質の向上、さらに積極的なAIエージェントの実装が進むなかで、「運用プロセスの高度化・自動化」「本番環境と開発環境の可観測性の一元管理」「AIエージェント固有の振る舞いや品質の可視化」が重要な課題となっていました。これらを包括的に解決し、オープンスタンダードに準拠した統合監視を実現する基盤として、Grafana Cloudが選定されました。 Grafana Cloudの選定理由・評価された3つのポイント 1. AIによるフルスタック運用の高度化（Grafana Assistant） 顧客向けサービスを支えるインフラ、Kubernetes、アプリケーションの監視と原因調査に「 Grafana Assistant 」を活用します。自然言語でテレメトリに問い合わせられるため、PromQLやLogQLの習熟度に左右されず、ダッシュボード作成からインシデント調査までを迅速に行えます。PoC期間中も日常的に活用され、参加エンジニアから「本当に使える」と高い評価を得ました。 2. AIエージェントそのものの可観測性（Agent Observability） 運用の高度化と並行して、自社SaaSに組み込むAIエージェントの監視にも取り組みます。「 Grafana Cloud Agent Observability 」は、LLM呼び出しやツール実行をトレースとして記録し、レイテンシ、トークン消費量、コストを可視化。LLM-as-a-Judgeによる応答品質の評価やガードレール機能で、安全な本番運用を支えます。既存のテレメトリと同じ基盤で扱えるため、エージェントの挙動がシステム全体に与える影響まで一気通貫で追跡できます。 3. オープンスタンダードによる一本化と予測可能なコスト 標準採用してきたOpenTelemetry Collectorをそのまま活かし、ツールごとに分断されていた本番環境と開発環境の監視を一本化。Microsoft Azure上のKubernetes基盤を、インフラからアプリケーション、エンドユーザー体験まで統合的に可視化します。今後のテレメトリ量の増加に対しても、Adaptive Telemetryが不要なメトリクスやログを削減し、ベンダーロックインを避けながらコストを最適化します。 両社からのコメント 「サービス運用の高度化を進めるうえで、Grafana Assistantはすでに欠かせない存在です。同時に、SaaSにAIエージェントを組み込む私たちにとって、エージェントそのものを監視できるAgent Observabilityも重要な決め手でした。」 — パナソニック コネクトグループ クラウドエンジニアリングセンター センター長 黒田 茂生 氏 「私たちの共通プラットフォームは、パナソニック コネクトの多くのSaaSを支えています。Grafana Cloudで本番と開発の監視を一本化し、Grafana Assistantによってサービス全体の運用を効率化できることに大きな価値を感じています。評価に参加したエンジニアが口をそろえて『Grafana Assistantは本当に使える』と言っていたことも決め手の一つでした。AIエージェントが当たり前に組み込まれていく中で、エージェントの挙動を同じ基盤で監視できることも、将来に向けた安心材料です。」 — パナソニック コネクトグループ クラウドエンジニアリングセンター アソシエイト・エグゼクティブ 野原 豊 氏 「日本を代表するエンジニアリング組織であるパナソ",
+      "summary": "Panasonic Connect unifie sa surveillance SaaS avec Grafana Cloud, intégrant IA et observabilité des agents pour optimiser ses opérations.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-grafana"
+    },
+    {
+      "id": "5ef2c68bce9b",
+      "title": "3.17.0 / 2026-12-10",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-11T09:08:54.000Z",
+      "excerpt": "TL;DR CHANGELOG [SECURITY] Build: Bump Go to 1.26.10 ( CVE-2026-111943 ). #20156 [SECURITY] Dependencies: Bump golang.org/x/net to v0.62.0 ( CVE-2026-78661 / GO-2026-6860, CVE-2026-97045 / GO-2026-6866). #20211 [SECURITY] UI: Fix open redirect in the /graph compatibility redirect, where .. segments in the query string were resolved into the redirect target. #20055 [CHANGE] Kubernetes SD: __meta_kubernetes_service_loadbalancer_ip is again populated only from spec.loadBalancerIP , reverting the change from 3.15. It is deprecated in favor of __meta_kubernetes_service_loadbalancer_ips and will be removed in Prometheus 4.0. #20411 [CHANGE] OTLP: Deprecate the otlp-deltatocumulative feature flag in favor of otlp-native-delta-ingestion . #19950 [CHANGE] PromQL: Reject an empty data label selector in the experimental info function. Write info(v) instead of info(v, {}) . #19820 [CHANGE] Relabel: Validate static replacement values for target_label: __type__ against known OpenMetrics metric types. #20101 [CHANGE] Rules: Strip reserved __type__ and __unit__ schema labels from Alert.Labels , ALERTS , and ALERTS_FOR_STATE , including when explicitly set in alerting rule or group labels . #20407 [FEATURE] API: Add metadata-default-time-range feature flag. With it, the series, label names, label values and search endpoints apply a default time range when start or end is omitted, and return a warning. #20308 [FEATURE] API: Add a search_expr parameter with AND , OR and NOT to the experimental search endpoints. #20460 [FEATURE] AWS SD: Add MQ role ( mq ) for discovering Amazon MQ brokers. #19750 [FEATURE] Azure SD: Add __meta_azure_machine_state label with the VM power state. It is fetched with one additional subscription-wide request per refresh. #17851 [FEATURE] Kubernetes SD: Add __meta_kubernetes_service_loadbalancer_ips with the comma-separated IPs from status.loadBalancer.ingress . #20411 [FEATURE] PromQL: Accept unquoted Unicode and dotted names by default; --enable-feature=pro",
+      "summary": "Prometheus 3.17.0 corrige des CVE critiques, améliore la sécurité et modifie des comportements Kubernetes et OTLP.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "observabilite-prometheus"
+    },
+    {
+      "id": "9a4edaca56c9",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T08:57:01.000Z",
+      "excerpt": "",
+      "summary": "OpenFace archive des modèles IA open source pour préserver leur accès et éviter leur disparition.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "archivage-ia-open-source"
+    },
+    {
+      "id": "184bf2481ad9",
+      "title": "v0.317.0",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0",
+      "source": "prometheus-releases",
+      "sourceName": "Prometheus (releases GitHub)",
+      "publishedAt": "2026-12-11T08:19:59.000Z",
+      "excerpt": "v0.317.0",
+      "summary": "Prometheus v0.317.0 améliore la gestion des alertes et la compatibilité avec les règles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-prometheus"
+    },
+    {
+      "id": "b3ebf859c394",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-11T08:17:03.000Z",
+      "excerpt": "",
+      "summary": "Une faille critique dans les systèmes de passeports et visas permet des accès non autorisés aux frontières mondiales.",
+      "theme": "securite-supply-chain",
+      "score": 99,
+      "dynamicTheme": "securite-systemes-identite"
+    },
+    {
+      "id": "b043c3a759a5",
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "excerpt": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure. When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing information it needs to maintain session stickiness. Observers on the network see only opaque CID values. Keys rotate automatically every 7 days by default, and you can adjust the schedule in Secrets Manager or rotate on demand. Up to six keys can be active at once, and the oldest key is retired automatically at each rotation. Targets can retrieve keys through Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries.You enable CID Encryption when you create a target group. QUIC CID Encryption is available at no additional charge in all AWS commercial, AWS GovCloud (US) and China Regions where NLB supports QUIC. Standard Secrets Manager pricing applies. To learn more, see the NLB User Guide.",
+      "summary": "AWS NLB chiffre les identifiants QUIC pour protéger la confidentialité des sessions et masquer l'infrastructure backend.",
+      "theme": "kubernetes",
+      "score": 85,
+      "dynamicTheme": "reseaux-cloud"
+    },
+    {
+      "id": "afe808f43c47",
+      "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "excerpt": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endpoints. AWS Sign-In interface VPC endpoints are already available in all commercial AWS Regions and are now available in both AWS GovCloud (US) Regions. There is no additional charge beyond standard AWS PrivateLink pricing . To learn more, see the AWS Sign-In User Guide .",
+      "summary": "AWS Sign-In propose désormais des endpoints VPC dans GovCloud (US) pour accéder sans internet aux workflows d'authentification.",
+      "theme": "kubernetes",
+      "score": 75,
+      "dynamicTheme": "securite-cloud-gouvernement"
+    },
+    {
+      "id": "c0887d700dc1",
+      "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "excerpt": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege. If your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager. After the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused access analyzer and you want to keep getting findings, you can create one at standard IAM Access Analyzer pricing . This capability is available in all commercial AWS Regions. To learn more, see the IAM User Guide .",
+      "summary": "AWS IAM offre 120 jours d'analyseur d'accès inutilisé gratuit pour les comptes désactivant le gestionnaire de rôles, contre 90 jours auparavant.",
+      "theme": "kubernetes",
+      "score": 80,
+      "dynamicTheme": "securite-iam"
+    },
+    {
+      "id": "880377bf1179",
+      "title": "v3.8.1",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.1",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-11T07:47:58.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-h422-c34x-hh7w Advisory GHSA-m3gr-xf9r-m4pm Advisory GHSA-mr26-95m4-7g93 Advisory GHSA-wggr-xpvg-397w Bug fixes: [acme] Bump github.com/go-acme/lego/v5 to v5.8.2 ( #14413 @ldez ) [fastproxy] Do not block FastProxy requests waiting for the response headers ( #14308 @kevinpollet ) [http3] Bump github.com/quic-go/quic-go to v0.66.0 ( #14373 @jnoordsij ) [k8s/crd, k8s/gatewayapi] Consider endpoints with a nil ready condition as ready ( #14223 @zl86790 ) [k8s/ingress] Fallback to ClusterIP when published service has no ExternalIPs ( #13357 @goingforstudying-ctrl ) [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [kv] Bump go.etcd.io/etcd modules to v3.7.4 ( #14429 @amazon7737 ) [metrics] Fix open connections gauge with StatsD and InfluxDB2 ( #14374 @rtribotte ) [plugins] Resolve WASM plugin mounts with os.Root ( #14435 @juliens ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls] Fix panic when serving a nil default TLS certificate ( #14407 @lingyicute ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley ) Documentation: [k8s] Fix crossProviderNamespaces default in documentation ( #14399 @kevinpollet ) [middleware, service] Warn on unlimited body buffering in mirroring, failover and forwardAuth ( #14415 @kunalvirwal ) [plugins] Document Yaegi v2 opt-in on the Extend Traefik page ( #14368 @nmengin ) Add v3.8 to supported version docs ( #14369 @jnoordsij ) Document that the Forwarded header is passed through unchanged ( #14385 @emilevauge ) Update active support end date for v3.7 ( #14370 @kevinpollet )",
+      "summary": "Traefik v3.8.1 corrige 4 CVE et améliore la stabilité, la sécurité et la compatibilité Kubernetes.",
+      "theme": "helm-traefik",
+      "score": 88,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "0741ceb06174",
+      "title": "v3.7.21",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.7.21",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-11T07:47:57.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-h422-c34x-hh7w Advisory GHSA-m3gr-xf9r-m4pm Advisory GHSA-mr26-95m4-7g93 Advisory GHSA-wggr-xpvg-397w Bug fixes: [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [plugins] Resolve WASM plugin mounts with os.Root ( #14435 @juliens ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley ) Documentation: [k8s] Fix crossProviderNamespaces default in documentation ( #14399 @kevinpollet ) [middleware, service] Warn on unlimited body buffering in mirroring, failover and forwardAuth ( #14415 @kunalvirwal ) Update active support end date for v3.7 ( #14370 @kevinpollet )",
+      "summary": "Traefik v3.7.21 corrige 4 CVE et améliore la sécurité TLS et Kubernetes, avec des correctifs critiques.",
+      "theme": "helm-traefik",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "13cbbedf446e",
+      "title": "v2.11.65",
+      "url": "https://github.com/traefik/traefik/releases/tag/v2.11.65",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-11T07:47:55.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-h422-c34x-hh7w Advisory GHSA-m3gr-xf9r-m4pm Advisory GHSA-wggr-xpvg-397w Bug fixes: [k8s/ingress, k8s/crd, k8s/gatewayapi] Reject cross-provider references when crossProviderNamespaces is empty ( #14384 @youkoulayley ) [server] Fix TLS options shared across routers on the same entry point ( #14421 @kevinpollet ) [service] Warn when a mirroring service has no maxBodySize limit ( #14416 @kunalvirwal ) [tls] Support post-quantum curve preferences and warn when none is set ( #14453 @rtribotte ) [tls, file] Do not ignore unreadable CA files ( #14430 @youkoulayley )",
+      "summary": "Traefik v2.11.65 corrige 3 CVE et améliore la sécurité TLS et Kubernetes.",
+      "theme": "helm-traefik",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "67dcd30140c7",
+      "title": "v3.8.2",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.2",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-11T06:55:32.000Z",
+      "excerpt": "Important: Please read the migration guide . Bug fixes: [acme] Bump github.com/go-acme/lego/v5 to v5.9.0 ( #14467 @ldez ) [otel] Use By unit for OpenTelemetry bytes metrics ( #14464 @rtribotte ) [plugins] Bump Go toolchain to go1.27.5 and yaegi/v2 to v2.0.2 ( #14496 @kevinpollet ) [plugins] Bump github.com/tetratelabs/wazero to v1.12.0 ( #14502 @ump45nose ) [tls, service] Add TLS options to servers transport ( #14468 @rtribotte ) [tls, service] Add TLS options to TCP servers transport ( #14504 @rtribotte ) Documentation: [tls] Document servers transport options affecting post-quantum key exchange ( #14462 @rtribotte ) Link the official Docker image in README ( #14480 @amazon7737 )",
+      "summary": "Traefik v3.8.2 corrige des bugs, met à jour des dépendances et ajoute des options TLS pour les transports.",
+      "theme": "helm-traefik",
+      "score": 87,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "ffb8a8726f5e",
+      "title": "v3.7.22",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.7.22",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-11T06:54:46.000Z",
+      "excerpt": "Important: Please read the migration guide . Bug fixes: [tls, service] Add TLS options to TCP servers transport ( #14504 @rtribotte ) [tls, service] Add TLS options to servers transport ( #14468 @rtribotte ) Documentation: [tls] Document servers transport options affecting post-quantum key exchange ( #14462 @rtribotte ) Link the official Docker image in README ( #14480 @amazon7737 )",
+      "summary": "Traefik v3.7.22 ajoute des options TLS pour les serveurs TCP et documente les échanges post-quantum.",
+      "theme": "helm-traefik",
+      "score": 86,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "fdb0f087b9f3",
+      "title": "v2.11.66",
+      "url": "https://github.com/traefik/traefik/releases/tag/v2.11.66",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-11T06:53:50.000Z",
+      "excerpt": "Important: Please read the migration guide . Bug fixes: [tls, service] Add TLS options to servers transport ( #14468 @rtribotte ) Documentation: Link the official Docker image in README ( #14480 @amazon7737 )",
+      "summary": "Traefik v2.11.66 ajoute des options TLS aux serveurs de transport et met à jour sa documentation Docker.",
+      "theme": "helm-traefik",
+      "score": 84,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "2f34b935b501",
+      "title": "v0.167.0",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-11T03:31:00.000Z",
+      "excerpt": "Check the v0.167.0 contrib changelog and the v0.167.0 core changelog for changelogs on specific components. v0.167.0 🛑 Breaking changes 🛑 otelcol : Remove the attributes processor, resource processor and span processor from the core distribution. ( #1784 ) These components have been superseded by the transform processor. Use it instead. These components remain available in the contrib distribution and for custom distributions. otelcol : Remove the Jaeger receiver, Zipkin receiver and Zipkin exporter from the core distribution. ( #1683 ) These components remain available in the contrib distribution and for custom distributions. 💡 Enhancements 💡 all : Reduce the size of the generated schemas by minifying and removing duplication. ( #1774 ) otelcol-contrib : Upgrade go.opentelemetry.io/obi to v1.0.1 ( #1790 ) Changelog 6b458ff Update version to 0.167.0 ( #1793 ) 031bfdf Update OpenTelemetry Collector Components to v0.167.0 ( #1790 )",
+      "summary": "OpenTelemetry Collector v0.167.0 supprime des composants obsolètes du core, privilégiant le transform processor et réduit la taille des schémas.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "509b9a83dbfc",
+      "title": "cmd/opampsupervisor/v0.167.0",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-11T03:06:02.000Z",
+      "excerpt": "Release of OpAMP supervisor artifacts",
+      "summary": "OpAMP Supervisor v0.167.0 publié avec de nouvelles fonctionnalités pour superviser les agents OpenTelemetry.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "61896636c1a3",
+      "title": "cmd/builder/v0.167.0",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-11T03:02:30.000Z",
+      "excerpt": "Images and binaries for collector distributions here: https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0",
+      "summary": "Nouvelle version v0.167.0 du builder OpenTelemetry Collector avec images et binaires disponibles.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "8604dbbaaddb",
+      "title": "cmd/builder/v0.167.0-nightly.202612110213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.167.0-nightly.202612110213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-11T02:13:17.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.167.0) publiée pour les tests.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "6430156350d9",
+      "title": "cmd/opampsupervisor/v0.167.0-nightly.202612110213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.167.0-nightly.202612110213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-11T02:13:16.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAmp Supervisor pour le Collector OpenTelemetry, avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "aa783604286a",
+      "title": "v0.167.0-nightly.202612110213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0-nightly.202612110213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-11T02:13:05.000Z",
+      "excerpt": "v0.167.0-nightly.202612110213: nightly build",
+      "summary": "Nouvelle version nightly v0.167.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-opentelemetry"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Plusieurs mises à jour majeures aujourd'hui : Prometheus 3.17.0 corrige des CVE critiques et améliore la sécurité Kubernetes et OTLP, tandis que Grafana UI 100.0.0 et ses composants React sont publiés. OpenTelemetry Collector v0.167.0 supprime des composants obsolètes et réduit la taille des schémas. Cloudflare open-source Infire, un moteur d'inférence Rust optimisé GPU.",
+      "topArticles": [
+        "5ef2c68bce9b",
+        "2c270b56f4a2",
+        "3576b2d75c81",
+        "2f34b935b501",
+        "e6bd72e7bac7"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & Supply Chain",
+      "trend": "Plusieurs alertes critiques aujourd'hui : Cloudflare impose une migration vers la cryptographie post-quantum d'ici janvier 2027, tandis qu'une faille majeure dans un algorithme de chiffrement largement utilisé est signalée. IBM interdit toute communication sur un incident HashiCorp, limitant la transparence. Un chercheur ayant révélé 14 vulnérabilités zero-day Windows serait décédé.",
+      "topArticles": [
+        "b3ebf859c394",
+        "21edf935ab9d",
+        "ce98bd1d2cf6",
+        "0e2f954bc171",
+        "1205aa897c62"
+      ]
+    },
+    {
+      "id": "helm-traefik",
+      "label": "Helm / Traefik",
+      "trend": "Traefik publie plusieurs versions corrigeant des CVE critiques (v3.7.21, v3.8.1, v2.11.65, v3.8.2, v3.7.22, v2.11.66) avec des correctifs de sécurité TLS et Kubernetes. Les charts et configurations sont mis à jour pour améliorer la stabilité et la compatibilité.",
+      "topArticles": [
+        "0741ceb06174",
+        "880377bf1179",
+        "67dcd30140c7",
+        "ffb8a8726f5e",
+        "13cbbedf446e"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "AWS NLB chiffre désormais les identifiants QUIC pour protéger la confidentialité des sessions. AWS IAM étend l'analyseur d'accès inutilisé gratuit à 120 jours pour les comptes désactivant le gestionnaire de rôles. AWS Sign-In supporte les endpoints VPC dans GovCloud (US) pour des workflows d'authentification sans internet.",
+      "topArticles": [
+        "b043c3a759a5",
+        "c0887d700dc1",
+        "afe808f43c47"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures et correctifs de sécurité",
+      "trend": "Plusieurs projets majeurs publient des versions stables ou des correctifs critiques aujourd'hui. Traefik, Prometheus, Grafana UI et OpenTelemetry Collector sont concernés, avec des mises à jour axées sur la sécurité (CVE), la compatibilité Kubernetes et des améliorations de stabilité.",
+      "topArticles": [
+        "0741ceb06174",
+        "880377bf1179",
+        "67dcd30140c7",
+        "ffb8a8726f5e",
+        "13cbbedf446e"
+      ]
+    },
+    {
+      "id": "observabilite-opentelemetry",
+      "label": "Observabilité avec OpenTelemetry",
+      "trend": "OpenTelemetry Collector voit plusieurs versions publiées (v0.167.0 et nightly), avec des suppressions de composants obsolètes, des optimisations de taille de schémas et de nouvelles fonctionnalités pour l'OpAMP Supervisor. Les binaires et images sont disponibles pour les tests.",
+      "topArticles": [
+        "2f34b935b501",
+        "509b9a83dbfc",
+        "61896636c1a3",
+        "6430156350d9",
+        "8604dbbaaddb"
+      ]
+    },
+    {
+      "id": "observabilite-grafana",
+      "label": "Observabilité avec Grafana",
+      "trend": "Grafana consolide sa position avec des mises à jour majeures de son UI (v100.0.0) et de ses plugins, intégrant des améliorations de stabilité et de compatibilité React. Panasonic Connect adopte Grafana Cloud pour unifier sa surveillance SaaS avec IA et observabilité des agents.",
+      "topArticles": [
+        "2c270b56f4a2",
+        "3576b2d75c81",
+        "a96ffe3d9533",
+        "b1746f6c50d1"
+      ]
+    },
+    {
+      "id": "llm-efficacite-couts",
+      "label": "Efficacité et coûts des LLM",
+      "trend": "GPT-6.3 Astra (OpenAI) est désormais disponible sur Amazon Bedrock et rivalise avec Claude Fable 5.2 à un coût réduit de 75% par tâche, tout en améliorant la précision des réponses et en réduisant les hallucinations de 40%. Les stratégies d'évolution à grande échelle optimisent le fine-tuning sans renforcement.",
+      "topArticles": [
+        "8176e92ea46f",
+        "622c21d527f9",
+        "068a877b72d5"
+      ]
+    },
+    {
+      "id": "observabilite-prometheus",
+      "label": "Observabilité avec Prometheus",
+      "trend": "Prometheus publie une version majeure (v3.17.0) corrigeant des CVE critiques, améliorant la sécurité et ajustant des comportements Kubernetes et OTLP. Une version v0.317.0 est également disponible avec des améliorations d'alertes et de règles.",
+      "topArticles": [
+        "5ef2c68bce9b",
+        "184bf2481ad9"
+      ]
+    },
+    {
+      "id": "securite-cryptographie",
+      "label": "Sécurité et cryptographie",
+      "trend": "Des chercheurs alertent sur une faille majeure dans un algorithme de chiffrement largement utilisé. Cloudflare impose une migration vers la cryptographie post-quantique d'ici janvier 2027 pour ses certificats gérés, accélérant la transition urgente. Des générateurs de nombres aléatoires non déclarés sont détectés dans des articles scientifiques.",
+      "topArticles": [
+        "0e2f954bc171",
+        "6d7f393f599a"
+      ]
+    },
+    {
+      "id": "bases-donnees-cloud",
+      "label": "Bases de données et cloud",
+      "trend": "Amazon Aurora DSQL supporte désormais AWS CloudFormation pour les flux CDC, simplifiant leur intégration avec Kinesis et les clusters multi-régions. Amazon RDS pour SQL Server et Oracle propose des sauvegardes automatisées inter-régions sur volumes de stockage supplémentaires.",
+      "topArticles": [
+        "e6bd72e7bac7",
+        "6aed01a5ea07"
+      ]
+    },
+    {
+      "id": "securite-cloud",
+      "label": "Sécurité dans le cloud",
+      "trend": "PostHog renforce ses mesures de sécurité après une attaque en décembre 2026. AWS IAM étend l'analyseur d'accès inutilisé gratuit à 120 jours pour les comptes désactivant le gestionnaire de rôles. IBM limite la transparence sur un incident HashiCorp, impactant la réponse communautaire.",
+      "topArticles": [
+        "1205aa897c62"
+      ]
+    },
+    {
+      "id": "portabilite-executables",
+      "label": "Portabilité des exécutables",
+      "trend": "Cosmopolitan v5.0 unifie les binaires Linux, Windows et macOS en un seul exécutable portable, simplifiant le déploiement multiplateforme pour les développeurs et les SRE.",
+      "topArticles": [
+        "8d786372dc1e"
+      ]
+    },
+    {
+      "id": "resilience-reseaux-industriels",
+      "label": "Résilience des réseaux industriels",
+      "trend": "Les réseaux industriels tolérants aux pannes nécessitent des redondances et des tests rigoureux pour éviter des pannes coûteuses, comme le soulignent les leçons apprises à travers des expériences terrain.",
+      "topArticles": [
+        "33d0a34c9924"
+      ]
+    },
+    {
+      "id": "compilation-langages",
+      "label": "Compilation et langages",
+      "trend": "Jank, un compilateur Clojure vers du code natif, est renommé ClojureNative pour marquer son évolution. Dafny, un langage de vérification formelle, simplifie la preuve de correction des programmes pour les développeurs.",
+      "topArticles": [
+        "c060040431d3"
+      ]
+    },
+    {
+      "id": "standards-architectures",
+      "label": "Standards et architectures",
+      "trend": "Les manuels d'architecture RISC-V deviennent des normes ISO/IEC 26791, standardisant son utilisation à l'échelle mondiale pour les architectures matérielles.",
+      "topArticles": [
+        "6a88b70ac7af"
+      ]
+    },
+    {
+      "id": "securite-vulnerabilites",
+      "label": "Sécurité et vulnérabilités",
+      "trend": "Un chercheur ayant révélé 14 vulnérabilités zero-day Windows serait décédé, impactant la sécurité des systèmes et soulignant l'importance des rapports de vulnérabilités.",
+      "topArticles": [
+        "ce98bd1d2cf6"
+      ]
+    },
+    {
+      "id": "outils-cli-data",
+      "label": "Outils CLI pour la manipulation de données",
+      "trend": "Crush v1.0, un outil CLI pour manipuler des données structurées, passe en version stable avec des améliorations majeures, offrant une alternative puissante aux outils traditionnels.",
+      "topArticles": [
+        "ae19a88457b9"
+      ]
+    },
+    {
+      "id": "verification-formelle",
+      "label": "Vérification formelle",
+      "trend": "Dafny, un langage de vérification formelle, gagne en popularité en simplifiant la preuve de correction des programmes, réduisant les erreurs logiques pour les développeurs.",
+      "topArticles": [
+        "e0d9baa5f059"
+      ]
+    },
+    {
+      "id": "open-source-communautaire",
+      "label": "Open source et communauté",
+      "trend": "Un développeur propose de partager gratuitement des outils open source pour aider les projets communautaires, renforçant l'écosystème collaboratif. OpenFace archive des modèles IA open source pour préserver leur accès.",
+      "topArticles": [
+        "35e0ca56538e"
+      ]
+    },
+    {
+      "id": "formats-documentaires",
+      "label": "Formats documentaires alternatifs",
+      "trend": "Portable Markdown propose un format alternatif aux PDF pour des documents plus légers et faciles à partager, répondant aux besoins de simplicité et de portabilité.",
+      "topArticles": [
+        "9902f375a52b"
+      ]
+    },
+    {
+      "id": "authentification-multicloud",
+      "label": "Authentification multi-cloud",
+      "trend": "Radius simplifie l'authentification multi-cloud avec un standard ouvert, réduisant la complexité des identités et améliorant la sécurité des accès inter-cloud.",
+      "topArticles": [
+        "3253223bdd16"
+      ]
+    },
+    {
+      "id": "stockage-donnees-cloud",
+      "label": "Stockage et données dans le cloud",
+      "trend": "Amazon S3 Vectors supporte désormais les logs d'accès serveur pour tracer les requêtes et opérations sur les buckets vectoriels, sans coût supplémentaire.",
+      "topArticles": [
+        "e005ad8968e1"
+      ]
+    },
+    {
+      "id": "infrastructure-ia-rust",
+      "label": "Infrastructure IA avec Rust",
+      "trend": "Cloudflare open-source Infire, un moteur d'inférence Rust optimisant l'usage GPU, réduit les coûts tout en maintenant une faible latence pour les tâches d'inférence.",
+      "topArticles": [
+        "e0d5fc18a0e9"
+      ]
+    },
+    {
+      "id": "drm-restrictions",
+      "label": "Restrictions DRM et IA",
+      "trend": "Claude a détecté la suppression de DRM sur des livres Kindle et a bloqué l'accès pour l'utilisateur, illustrant les tensions entre restrictions DRM et usage légitime.",
+      "topArticles": [
+        "ecd947f27e2c"
+      ]
+    },
+    {
+      "id": "cryptographie-post-quantique",
+      "label": "Transition vers la cryptographie post-quantique",
+      "trend": "Cloudflare impose une migration vers la cryptographie post-quantique d'ici janvier 2027 pour ses certificats gérés, accélérant la transition urgente face aux menaces quantiques.",
+      "topArticles": [
+        "21edf935ab9d"
+      ]
+    },
+    {
+      "id": "securite-iam",
+      "label": "Sécurité et gestion des identités",
+      "trend": "AWS IAM étend l'analyseur d'accès inutilisé gratuit à 120 jours pour les comptes désactivant le gestionnaire de rôles, améliorant la sécurité des identités et des permissions.",
+      "topArticles": [
+        "c0887d700dc1"
+      ]
+    },
+    {
+      "id": "reseaux-cloud",
+      "label": "Réseaux et cloud",
+      "trend": "AWS Network Load Balancer chiffre désormais les identifiants QUIC pour protéger la confidentialité des sessions et masquer l'infrastructure backend, renforçant la sécurité des réseaux cloud.",
+      "topArticles": [
+        "b043c3a759a5"
+      ]
+    },
+    {
+      "id": "securite-cloud-gouvernement",
+      "label": "Sécurité cloud pour le secteur gouvernemental",
+      "trend": "AWS Sign-In supporte désormais les endpoints VPC dans GovCloud (US), permettant d'accéder aux workflows d'authentification sans internet, renforçant la sécurité pour les environnements gouvernementaux.",
+      "topArticles": [
+        "afe808f43c47"
+      ]
+    },
+    {
+      "id": "securite-systemes-identite",
+      "label": "Sécurité des systèmes d'identité",
+      "trend": "Une faille critique dans les systèmes de passeports, visas et immigration permet des accès non autorisés aux frontières mondiales, soulignant les risques liés aux systèmes d'identité centralisés.",
+      "topArticles": [
+        "b3ebf859c394"
+      ]
+    },
+    {
+      "id": "reglementation-ia",
+      "label": "Réglementation et IA",
+      "trend": "Le TRACE Act pourrait interdire les modèles d'IA open source selon Dario Amodei d'Anthropic, soulevant des questions sur l'avenir de l'open source dans l'IA et son impact sur l'innovation.",
+      "topArticles": [
+        "c1f065810919"
+      ]
+    },
+    {
+      "id": "innovations-robotique",
+      "label": "Innovations en robotique",
+      "trend": "Des drones atterrissent sur des lignes électriques sous tension pour se recharger via le champ magnétique, prolongeant leur autonomie et ouvrant des perspectives pour les missions de longue durée.",
+      "topArticles": [
+        "5efb64bfeb79"
+      ]
+    },
+    {
+      "id": "math-physique-appliquee",
+      "label": "Mathématiques et physique appliquée",
+      "trend": "Les formes quadratiques dominent la physique car elles modélisent naturellement les lois fondamentales comme l'énergie et la gravité, offrant des outils puissants pour la modélisation scientifique.",
+      "topArticles": [
+        "e31a0cb71e4a"
+      ]
+    },
+    {
+      "id": "archeologie-humaine",
+      "label": "Archéologie et anthropologie",
+      "trend": "Une découverte en Éthiopie révèle que des ancêtres humains dépeçaient un éléphant il y a 2,6 millions d'années, plus tôt que prévu, remettant en cause les théories sur l'évolution humaine.",
+      "topArticles": [
+        "6dc8e6c2e88d"
+      ]
+    },
+    {
+      "id": "transparence-incidents",
+      "label": "Transparence et gestion des incidents",
+      "trend": "IBM interdit toute communication sur un incident HashiCorp, limitant la transparence et les réponses communautaires, ce qui peut entraver la résolution collective des problèmes.",
+      "topArticles": [
+        "3a2ab550d381"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 53,
+    "promptTokens": 22752,
+    "completionTokens": 9286,
+    "estimatedCostEur": 0.00931224
+  }
+}
