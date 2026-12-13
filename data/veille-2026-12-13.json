@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T00:15:48.817Z",
+  "window": {
+    "from": "2026-12-12T00:15:48.817Z",
+    "to": "2026-12-13T00:15:48.817Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 23
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "6a77f46806fe",
+      "title": "Why JRR Tolkien never goes out of date",
+      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T23:24:58.000Z",
+      "excerpt": "",
+      "summary": "L'œuvre de Tolkien reste intemporelle grâce à ses thèmes universels et son monde richement détaillé.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "culture-geek"
+    },
+    {
+      "id": "05e71a1c0e21",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "excerpt": "",
+      "summary": "OpenAI valide une preuve de l'Hypothèse de Riemann étendue via Lean, un outil de vérification formelle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "verification-formelle"
+    },
+    {
+      "id": "02c2a0890221",
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T22:26:36.000Z",
+      "excerpt": "",
+      "summary": "Preuve de l'indépendance algébrique des valeurs des zêta impaires, révolutionnant les mathématiques pures.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "maths-revolution"
+    },
+    {
+      "id": "301bc62a4456",
+      "title": "BMDS – Bare Metal Do Stuff",
+      "url": "https://github.com/jthwho/bmds",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T22:17:45.000Z",
+      "excerpt": "",
+      "summary": "BMDS permet d'exécuter des tâches directement sur du matériel nu sans OS, optimisant performances et contrôle.",
+      "theme": "bare-metal",
+      "score": 90,
+      "dynamicTheme": "bare-metal-optimisation"
+    },
+    {
+      "id": "2ad653dffea3",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T21:44:48.000Z",
+      "excerpt": "",
+      "summary": "Des images réutilisées ont été détectées dans des articles sur Alzheimer, remettant en cause leur fiabilité scientifique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "integrite-scientifique"
+    },
+    {
+      "id": "258eb225db68",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T21:13:04.000Z",
+      "excerpt": "",
+      "summary": "Zinc exécute du bytecode OCaml directement sur FPGA, accélérant les applications fonctionnelles sans compilation native.",
+      "theme": "hardware-acceleration",
+      "score": 85,
+      "dynamicTheme": "fpga-acceleration"
+    },
+    {
+      "id": "838f173754f3",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T21:00:02.000Z",
+      "excerpt": "",
+      "summary": "OpenAI enregistre un ralentissement majeur de ses revenus malgré ses nouveaux modèles d'IA.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "economie-ia"
+    },
+    {
+      "id": "37041a5e40ac",
+      "title": "The Making of a Market Maker (2025)",
+      "url": "https://colossus.com/article/thomas-peterffy-market-maker/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T20:57:52.000Z",
+      "excerpt": "",
+      "summary": "Thomas Peterffy révolutionne le trading algorithmique en 2025 avec des outils de market making ultra-rapides et précis.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "trading-algorithmique"
+    },
+    {
+      "id": "468cea1b1f56",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T20:33:39.000Z",
+      "excerpt": "",
+      "summary": "Debian Linux fonctionne sur un iPad Pro 2020 grâce au SoC A12Z, permettant une alternative aux systèmes Apple.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "alternatives-ios"
+    },
+    {
+      "id": "dd8257127485",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T20:19:27.000Z",
+      "excerpt": "",
+      "summary": "Un simulateur de caresses de chat en ligne gratuit et open source, accessible via navigateur.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "divertissement-tech"
+    },
+    {
+      "id": "c916c64f99f3",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T18:35:46.000Z",
+      "excerpt": "",
+      "summary": "Un développeur contourne le verrouillage logiciel d’un capteur IKEA en écrivant directement sur son bus I²C via ESPHome.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "hacking-hardware"
+    },
+    {
+      "id": "672f85fba041",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T18:11:14.000Z",
+      "excerpt": "",
+      "summary": "La conjecture abc, prouvée en 2026, révolutionne la théorie des nombres en liant équations diophantiennes et propriétés des nombres premiers.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "conjectures-mathematiques"
+    },
+    {
+      "id": "c6debaae69c3",
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T17:52:08.000Z",
+      "excerpt": "",
+      "summary": "QEMU ralentit les performances des machines virtuelles, privilégiez des alternatives comme KVM ou Firecracker.",
+      "theme": "kubernetes",
+      "score": 95,
+      "dynamicTheme": "virtualisation-performances"
+    },
+    {
+      "id": "3b0b58cb76cb",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T17:42:47.000Z",
+      "excerpt": "",
+      "summary": "Une faille critique dans les pilotes MediaTek permet des attaques WPA2/WPA3, DoS et récupération de clés avant authentification.",
+      "theme": "securite-supply-chain",
+      "score": 100,
+      "dynamicTheme": "securite-wifi"
+    },
+    {
+      "id": "04d485a3739b",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T17:04:55.000Z",
+      "excerpt": "https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F; https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-v...",
+      "summary": "Home Assistant 2026.12.2 corrige une faille critique de sécurité nécessitant une mise à jour immédiate.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "securite-iot"
+    },
+    {
+      "id": "b802c9540d92",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T17:02:50.000Z",
+      "excerpt": "",
+      "summary": "TableTop-Beamer projette des jeux de société sur table via mapping atmosphérique pour une immersion visuelle améliorée.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "immersion-jeux"
+    },
+    {
+      "id": "2eec2fd94974",
+      "title": "Where we live, and where we don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T15:10:30.000Z",
+      "excerpt": "",
+      "summary": "Une carte interactive révèle les zones géographiques où les humains vivent ou non à l'échelle mondiale.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "geographie-humaine"
+    },
+    {
+      "id": "d86cc47dac69",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T14:46:13.000Z",
+      "excerpt": "",
+      "summary": "Ptolemy émule Mac OS 9 et X sur Apple Silicon avec accélération 3D, permettant d'exécuter d'anciens logiciels.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "emulation-retro"
+    },
+    {
+      "id": "21cc8ca3bcda",
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T12:34:40.000Z",
+      "excerpt": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I&#x27;m anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before&#x2F;after we&#x27;ve built to showcase the capabilities. I&#x27;d appreciate a comment or feedback what you think of this. Cheers! Leo.",
+      "summary": "No Slop UI automatise la création d'interfaces propres et minimalistes pour remplacer les designs désordonnés générés par IA ou humains.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "design-interfaces"
+    },
+    {
+      "id": "0496d1737e98",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T10:35:10.000Z",
+      "excerpt": "",
+      "summary": "Un projet expérimental crée un internet peer-to-peer décentralisé, sans infrastructure centralisée.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "internet-decentralise"
+    },
+    {
+      "id": "b704cf348cec",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T06:23:05.000Z",
+      "excerpt": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24&#x2F;7 on 1 GB RAM without reloading tabs). It&#x27;s designed as a PWA so works full screen by \"Adding to home screen\" from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24&#x2F;7. A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and Apple Calendar without self-hosting or public Google Photos links, I also built a native iPadOS 15+ app (*Solari: Always-On Display*, linked at the top of the post).",
+      "summary": "Un iPad ancien devient un tableau de bord mural toujours allumé via une PWA légère ou une app native, prolongeant sa durée de vie.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "recyclage-hardware"
+    },
+    {
+      "id": "3916e9804d91",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612120212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612120212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-12T02:12:58.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "releases-opentelemetry"
+    },
+    {
+      "id": "36dee2056de6",
+      "title": "cmd/builder/v0.168.0-nightly.202612120212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612120212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-12T02:12:55.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) disponible pour tests.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-opentelemetry"
+    },
+    {
+      "id": "121574468098",
+      "title": "v0.168.0-nightly.202612120212",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612120212",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-12T02:12:42.000Z",
+      "excerpt": "v0.168.0-nightly.202612120212: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "releases-opentelemetry"
+    },
+    {
+      "id": "ffcfcddb1297",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T01:44:48.000Z",
+      "excerpt": "",
+      "summary": "Chris Curry, cofondateur d'Acorn Computers, décède à 80 ans, figure clé de l'informatique britannique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "histoire-informatique"
+    },
+    {
+      "id": "c92fdd8effab",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-12T01:09:04.000Z",
+      "excerpt": "",
+      "summary": "Les diplomates analysent les conflits internationaux avec une approche systémique, intégrant géopolitique et réseaux d'influence.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "geopolitique"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry continue son évolution avec des versions nightly du Collector (v0.168.0) et de ses composants (OpAMP Supervisor, Builder), intégrant des améliorations non stabilisées pour les pipelines d'observabilité. Home Assistant corrige également une faille critique dans sa version 2026.12.2.",
+      "topArticles": [
+        "04d485a3739b",
+        "3916e9804d91",
+        "36dee2056de6",
+        "121574468098"
+      ]
+    },
+    {
+      "id": "bare-metal",
+      "label": "Bare Metal",
+      "trend": "L'exécution directe sur matériel nu (bare metal) gagne en popularité pour optimiser les performances et le contrôle des systèmes, notamment avec des outils comme BMDS qui contournent les overheads des OS traditionnels.",
+      "topArticles": [
+        "301bc62a4456"
+      ]
+    },
+    {
+      "id": "hardware-acceleration",
+      "label": "Accélération Matérielle",
+      "trend": "Les solutions d'accélération matérielle (FPGA, SoC) se multiplient pour exécuter des workloads critiques (bytecode OCaml sur FPGA avec Zinc) ou émuler des environnements anciens (Ptolemy sur Apple Silicon), réduisant les latences et améliorant l'efficacité énergétique.",
+      "topArticles": [
+        "258eb225db68"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "QEMU est pointé du doigt pour ses performances sous-optimales dans les environnements Kubernetes, poussant les équipes à migrer vers des solutions plus légères comme KVM ou Firecracker pour réduire les coûts et améliorer la stabilité des clusters.",
+      "topArticles": [
+        "c6debaae69c3"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & Supply Chain",
+      "trend": "Une faille critique dans les pilotes MediaTek affectant les protocoles WPA2/WPA3 (auth bypass, DoS, récupération de clés) souligne l'importance des audits de sécurité dans la supply chain des composants matériels et logiciels, avec un impact direct sur les infrastructures critiques.",
+      "topArticles": [
+        "3b0b58cb76cb"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "L'exécution de Debian Linux sur des SoC mobiles (iPad Pro A12Z) ouvre des perspectives pour les environnements Java/JVM dans des contextes embarqués ou à ressources limitées, bien que les performances et la compatibilité restent à valider.",
+      "topArticles": [
+        "468cea1b1f56"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-opentelemetry",
+      "label": "Releases majeures (OpenTelemetry)",
+      "trend": "Le projet OpenTelemetry accélère ses cycles de release avec des versions nightly (v0.168.0) pour le Collector et ses composants. Ces mises à jour, bien que non stabilisées, intègrent des améliorations pour la collecte et l'export de télémétrie, essentielles pour les SRE.",
+      "topArticles": [
+        "3916e9804d91",
+        "36dee2056de6",
+        "121574468098"
+      ]
+    },
+    {
+      "id": "bare-metal-optimisation",
+      "label": "Optimisation bare metal",
+      "trend": "Les solutions d'exécution directe sur matériel nu (sans OS) gagnent en visibilité avec BMDS, offrant un contrôle accru et des performances optimisées pour les workloads critiques. L'approche séduit les environnements nécessitant une latence minimale ou une intégration matérielle fine.",
+      "topArticles": [
+        "301bc62a4456"
+      ]
+    },
+    {
+      "id": "verification-formelle",
+      "label": "Vérification formelle et mathématiques",
+      "trend": "Les outils de vérification formelle comme Lean voient leur adoption s'accélérer, avec des preuves majeures validées (Hypothèse de Riemann étendue). Les avancées en algèbre et théorie des nombres (indépendance algébrique, conjecture abc) redéfinissent les frontières des mathématiques pures.",
+      "topArticles": [
+        "05e71a1c0e21"
+      ]
+    },
+    {
+      "id": "fpga-acceleration",
+      "label": "Accélération matérielle (FPGA)",
+      "trend": "L'exécution de bytecode OCaml sur FPGA (Zinc) et l'émulation accélérée (Ptolemy pour Mac OS sur Apple Silicon) illustrent l'engouement pour les architectures matérielles reconfigurables. Ces solutions ciblent les performances des applications fonctionnelles et rétrocompatibilité.",
+      "topArticles": [
+        "258eb225db68"
+      ]
+    },
+    {
+      "id": "alternatives-ios",
+      "label": "Alternatives aux écosystèmes fermés",
+      "trend": "L'installation de systèmes open source (Debian Linux) sur des appareils Apple (iPad Pro) et la réutilisation de matériel ancien (iPad en tableau de bord) montrent une tendance croissante à contourner les restrictions propriétaires. Ces pratiques visent l'autonomie et la durabilité.",
+      "topArticles": [
+        "468cea1b1f56"
+      ]
+    },
+    {
+      "id": "hacking-hardware",
+      "label": "Hacking et ingénierie inverse",
+      "trend": "Les projets de contournement de verrous logiciels (capteurs IKEA via I²C) et les explorations matérielles (MediaTek) reflètent une communauté active en ingénierie inverse. Ces initiatives ciblent l'interopérabilité et la personnalisation des appareils grand public.",
+      "topArticles": [
+        "c916c64f99f3"
+      ]
+    },
+    {
+      "id": "culture-geek",
+      "label": "Culture geek et divertissement tech",
+      "trend": "Les projets ludiques (simulateur de caresses de chat, projection pour jeux de société) et les hommages (décès de Chris Curry) montrent une culture tech qui oscille entre innovation sérieuse et créativité décalée. Ces sujets, bien que non techniques, influencent les tendances communautaires.",
+      "topArticles": [
+        "6a77f46806fe"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 28,
+    "promptTokens": 9466,
+    "completionTokens": 4320,
+    "estimatedCostEur": 0.0041263839999999994
+  }
+}
