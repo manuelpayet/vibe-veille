@@ -1,0 +1,841 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T03:28:36.370Z",
+  "window": {
+    "from": "2026-12-14T03:28:36.370Z",
+    "to": "2026-12-15T03:28:36.370Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 26
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 13
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 2
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 1
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 1
+    }
+  ],
+  "articles": [
+    {
+      "id": "c1f18dd16bbf",
+      "title": "cmd/builder/v0.168.0-nightly.202612150213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612150213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-15T02:13:40.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "opentelemetry-collector"
+    },
+    {
+      "id": "eb9b910f5890",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612150213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612150213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-15T02:13:38.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, incluant des binaires.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "opentelemetry-collector"
+    },
+    {
+      "id": "1210b2810253",
+      "title": "v0.168.0-nightly.202612150213",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612150213",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-15T02:13:27.000Z",
+      "excerpt": "v0.168.0-nightly.202612150213: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour et corrections.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "opentelemetry-collector"
+    },
+    {
+      "id": "63400dc6d7e5",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T01:44:10.000Z",
+      "excerpt": "",
+      "summary": "Les réseaux edge traditionnels doivent être abandonnés pour des architectures plus modernes et efficaces.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "architectures-reseaux-modernes"
+    },
+    {
+      "id": "87ab48479900",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T01:41:33.000Z",
+      "excerpt": "",
+      "summary": "Haiku OS publie son rapport d'activité et de contrats de novembre 2026, détaillant les avancées techniques et les contributions communautaires.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "systemes-alternatifs"
+    },
+    {
+      "id": "ae819e39d3f5",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T00:41:50.000Z",
+      "excerpt": "",
+      "summary": "GPT-6.3 Astra révolutionne la création vidéo et la modélisation 3D avec des performances inédites.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-generative"
+    },
+    {
+      "id": "49a86eae521d",
+      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T22:31:00.000Z",
+      "excerpt": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing semantics, including exactly-once. The reduced downtime applies automatically to applications running Flink version 2.2 and later on Amazon Managed Service for Apache Flink, and requires no changes to your application code or configuration. It is available in all AWS Regions where Amazon Managed Service for Apache Flink is available. To learn more, see the Amazon Managed Service for Apache Flink Developer Guide .",
+      "summary": "Amazon Managed Service for Apache Flink réduit de 70% les temps d'arrêt lors des mises à jour et du scaling grâce au blue/green deployment.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "aws-flink"
+    },
+    {
+      "id": "90e53aa57be2",
+      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+      "url": "https://deepcybo-physai.github.io/360-JEPA/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T22:02:43.000Z",
+      "excerpt": "",
+      "summary": "360-JEPA (2026) simplifie l'IA prédictive par apprentissage latent, réduisant la complexité des modèles.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-predictive"
+    },
+    {
+      "id": "ecfcf8a89c39",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T21:12:33.000Z",
+      "excerpt": "",
+      "summary": "Un accès non autorisé au système d'information du ministère français des Finances a été détecté.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "cybersec-incidents"
+    },
+    {
+      "id": "a93e48f13411",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T20:43:21.000Z",
+      "excerpt": "",
+      "summary": "Les MacBooks peuvent déduire les frappes au clavier via leur capteur de mouvement, exposant des données sensibles.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-materielle"
+    },
+    {
+      "id": "7bca3f13a73d",
+      "title": "Ant Colony Simulation",
+      "url": "https://antcolonysimulation.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T20:04:48.000Z",
+      "excerpt": "",
+      "summary": "Une simulation d'intelligence collective des fourmis pour étudier les algorithmes d'optimisation et de routage.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "simulations-algorithmiques"
+    },
+    {
+      "id": "f82cca77255a",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T19:25:33.000Z",
+      "excerpt": "",
+      "summary": "Oxide publie une revue technique détaillée pour standardiser les bonnes pratiques d'infrastructure matérielle et logicielle.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "bonnes-pratiques-infra"
+    },
+    {
+      "id": "2dfb82b18cc3",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T19:14:50.000Z",
+      "excerpt": "",
+      "summary": "Un développeur hacké renforce la sécurité locale après son incident, changeant ses pratiques de protection.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "retours-experiences-sec"
+    },
+    {
+      "id": "a05cb07b4c06",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T19:02:44.000Z",
+      "excerpt": "",
+      "summary": "Skydive d'OpenAI automatise la détection d'anomalies réseau en temps réel pour les infrastructures cloud complexes.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "monitoring-reseau"
+    },
+    {
+      "id": "42e8cc610aad",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "excerpt": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework. Version 10 supports passkeys, choice-based authentication, email one-time passwords, multi-factor authentication with authenticator apps, and failover between multi-Region replicas. It also runs on servers with app clients that use a client secret, so a server-rendered web app can sign users in and keep their sessions in secure cookies. When you upgrade from version 6, your users stay signed in because the new SDK reads the sessions that version 6 stored. The new SDK has no dependency on the AWS SDK or Amplify, and its method names follow Amplify JavaScript v6, which makes it easier to move code written for Amplify. You can install the SDK from npm and use it with user pools in all AWS Regions where Amazon Cognito is available. To learn more, see Amazon Cognito Identity SDK for JavaScript on GitHub.",
+      "summary": "Amazon Cognito lance le SDK JavaScript v10 pour simplifier l'authentification unifiée dans apps web, serveurs et edge.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "aws-cognito"
+    },
+    {
+      "id": "946b2566fade",
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T18:45:56.000Z",
+      "excerpt": "",
+      "summary": "PeachSim permet de simuler iOS et Android pour tester des apps sans appareils réels.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "tests-multiplateformes"
+    },
+    {
+      "id": "dc160bbf8123",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T18:28:49.000Z",
+      "excerpt": "",
+      "summary": "Arm autorise la poursuite d'un site tiers, changeant l'accès aux ressources ARM sans restriction.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "licences-proprietaires"
+    },
+    {
+      "id": "d56d88630d63",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T18:25:33.000Z",
+      "excerpt": "",
+      "summary": "L'IA pourrait bientôt analyser les sciences humaines et sociales, bouleversant leur méthodologie traditionnelle.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-humanites"
+    },
+    {
+      "id": "d1bd121f758e",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T18:23:00.000Z",
+      "excerpt": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, and protocol rather than destination IP address alone. Previously, customers needing traffic steering or workload isolation had to build multi-VPC architectures with additional routing hops, adding complexity and operational overhead. PBR eliminates this by extending Transit Gateway's native routing capabilities, enabling security architects and enterprise network teams to classify and direct traffic inline without extra infrastructure. Customers associate a policy table with a Transit Gateway attachment and define an ordered set of rules. Each rule classifies traffic and directs matching packets to a specified route table using first-match-wins logic. This supports use cases such as steering sensitive workloads through AWS Network Firewall or third-party inspection appliances, routing application traffic over AWS Direct Connect or AWS VPN paths based on source, port, or protocol, and isolating production and development environments into separate routing domains to limit lateral movement. Policy-Based Routing for AWS Transit Gateway is now available in AWS GovCloud (US-East), AWS GovCloud (US-West). You can configure PBR using the AWS Management Console, AWS Command Line Interface (CLI), and the AWS Software Development Kit (SDK). PBR incurs no additional charge beyond standard Transit Gateway fees. To learn more about Transit Gateway Policy-Based Routing, visit the AWS Transit Gateway product page . For detailed configuration instructions, refer to the AWS Transit Gateway documentation .",
+      "summary": "AWS Transit Gateway propose désormais le routage basé sur des politiques, simplifiant la gestion du trafic réseau sans infrastructure supplémentaire.",
+      "theme": "hors-sujet",
+      "score": 15
+    },
+    {
+      "id": "02e057cfc93d",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T18:15:13.000Z",
+      "excerpt": "",
+      "summary": "Un développeur critique l'obsolescence programmée des appareils connectés, rendant leur réparation impossible.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "obsolescence-technologique"
+    },
+    {
+      "id": "cd810a923d14",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T18:00:33.000Z",
+      "excerpt": "",
+      "summary": "Optimisation des temps de chargement de GTA Online réduits de 70% via une modification du système de fichiers.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "optimisations-performances"
+    },
+    {
+      "id": "dbc35818195c",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "excerpt": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defense managed rule group for you, so you don't need to update any rules. Threat actors are using AOFs to automate reconnaissance, find vulnerabilities, and run attacks faster and at larger scale. If you already use active threat defense managed rule groups, your firewalls now block traffic to and from infrastructure tied to these frameworks, with no action needed. Your security team can respond to these agentic threats right away without researching, writing, or maintaining its own rules. Active threat defense managed rule groups are turned on by default in Network Firewall policies, and it's included in the recommended policy for automated internet firewall mode. To get started with AWS Network Firewall with active threat defense managed rule groups, visit the AWS Network Firewall console or refer to our documentation . This feature is supported in all AWS Regions where AWS Network Firewall is available today, including the AWS GovCloud (US) Regions and China Regions. For more information about AWS Network Firewall and its features, please visit the AWS Network Firewall product page .",
+      "summary": "AWS Network Firewall bloque automatiquement les frameworks offensifs agentiques via des IoCs intégrés, sans configuration manuelle.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "aws-network-firewall"
+    },
+    {
+      "id": "117294a9d4e1",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T17:30:31.000Z",
+      "excerpt": "",
+      "summary": "Kryptos Logic a fourni du code exploité par le spyware Predator, révélant des liens involontaires avec des outils malveillants.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "ethique-ia-securite"
+    },
+    {
+      "id": "a23d8ac84e77",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T17:25:06.000Z",
+      "excerpt": "for the last six months we&#x27;ve been training small open-weight models on anonymized llm traces from production environments, and they&#x27;ve been beating astra and fable on most narrowly scoped tasks we worked with. we&#x27;d already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren&#x27;t learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn&#x27;t work at all on real production data. personally, it also didn&#x27;t feel great that <large model provider> had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs. so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models. we were heavy users of decision models and started using them in production, but found untrained decision models didn&#x27;t perform better than random on some of our evals, because it&#x27;s hard to decide a task&#x27;s difficulty level without product specific context. at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence. this repo will let you post train your own models based on pre-existing imported trace data. it hasn&#x27;t got anythi",
+      "summary": "Grad simplifie l'entraînement de petits modèles open-source sur des traces de production pour remplacer des solutions propriétaires.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-open-source"
+    },
+    {
+      "id": "67dcb1748023",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-14T17:16:25.000Z",
+      "excerpt": "Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges. Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027. At Cloudflare, our mission to help build a better Internet is rooted in our commitment to transparency. That’s why a key focus of our updates was simplifying our agreements and Privacy Policy to make them easier to understand. We’ve also made changes to address common questions from our customers related to billing, beta offerings, and the role of AI in providing our services, among others. What hasn’t changed are our fundamental privacy commitments. We are deeply committed to protecting the privacy of personal data. Our warrant canaries remain steadfast . We maintain a number of certifications demonstrating our compliance with data protection laws like the EU General Data Protection Regulation (GDPR). The privacy commitments we make about the personal data we process on behalf of our customers are captured exclusively in our Data Processing Addendum (DPA), which is incorporated by reference i",
+      "summary": "Cloudflare modernise ses CGU et sa politique de confidentialité pour mieux gérer les menaces cyber en temps réel et clarifier l'usage des données.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "politiques-confidentialite"
+    },
+    {
+      "id": "b9456b2e0643",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T17:12:31.000Z",
+      "excerpt": "",
+      "summary": "Gemini Agent automatise des tâches complexes via IA, simplifiant l'interaction avec les outils numériques.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "automatisation-ia"
+    },
+    {
+      "id": "59d259cd52ca",
+      "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "excerpt": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic. After the conversion completes, MRSC provides strongly consistent reads across Regions and a recovery point objective (RPO) of zero for acknowledged writes. This supports applications such as user profile management, inventory tracking, and order state management that require strong consistency and high availability across Regions. When a conversion begins, the table starts operating with the higher write and strongly consistent read latency of an MRSC global table, so you can validate your application against the MRSC latency profile before conversion completes. This capability is available in all 15 commercial AWS Regions where MRSC is supported, including US East (N. Virginia, Ohio), US West (Oregon), Canada (Central), Europe (Ireland, London, Paris, Frankfurt, Stockholm, Spain), and Asia Pacific (Tokyo, Seoul, Osaka, Mumbai, Singapore). To get started, use the AWS Management Console, AWS CLI, or DynamoDB API. For prerequisites, conversion steps, and latency considerations, see Converting a single-Region table to MRSC in the Amazon DynamoDB Developer Guide.",
+      "summary": "AWS permet désormais de convertir une table DynamoDB mono-région existante en table globale multi-région avec forte cohérence sans migration ni interruption.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "aws-dynamodb"
+    },
+    {
+      "id": "ebe1fc65cf24",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T16:41:25.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-ha... https:&#x2F;&#x2F;www.thecipherbrief.com&#x2F;inside-the-cia-havana-syndrom... https:&#x2F;&#x2F;www.axios.com&#x2F;2026&#x2F;12&#x2F;08&#x2F;havana-syndrome-cia-cover-u...",
+      "summary": "Le NIH révèle des manipulations et une éthique douteuse dans les recherches sur le syndrome de La Havane.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ethique-recherche"
+    },
+    {
+      "id": "5507d2884a0b",
+      "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T16:10:00.000Z",
+      "excerpt": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation. CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space. With the MicroVM pricing model, you pay per second for the base resources, and additionally only for the extra resources allocated on top. To learn more, see the AWS CodeBuild pricing page . This new compute option is ideal for teams building containerized applications, using self-hosted runners, or executing frequent build jobs that benefit from rapid initialization. Existing buildspec files work unchanged. CodeBuild on Lambda MicroVM compute is now available in US East (Ohio, N. Virginia), US West (N. California, Oregon), Canada (Central), South America (Sao Paulo), Europe (Frankfurt, Ireland, London, Paris, Stockholm, Spain), Asia Pacific (Hong Kong, Tokyo, Seoul, Osaka, Singapore, Sydney, Malaysia, Thailand, Mumbai). For more information about the AWS Regions where CodeBuild is available, see the AWS Regions page . To learn more, visit the AWS CodeBuild product page .",
+      "summary": "AWS CodeBuild supporte désormais les MicroVM Lambda pour des builds plus rapides, isolés et jusqu'à 32 Go de RAM.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "aws-codebuild"
+    },
+    {
+      "id": "4718acfa4fcf",
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T16:01:18.000Z",
+      "excerpt": "",
+      "summary": "Un outil calcule la mémoire nécessaire pour entraîner ou déployer des modèles de langage selon leur architecture.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "calcul-ressources-ia"
+    },
+    {
+      "id": "44b714195f09",
+      "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "excerpt": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon S3 Tables. Express brokers are a broker type for Amazon MSK Provisioned designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard brokers running Apache Kafka. Express brokers come pre-configured with Kafka best practices by default, support all Kafka APIs, and provide the same low-latency performance that Amazon MSK customers expect, so you can continue using existing client applications without any changes. Express brokers on AWS Graviton4-based M8g deliver 15% lower compute costs, up to 45% lower P99 produce latency, and 2x faster catch-up for consumers that fall behind, compared to Express brokers on M7g instances. With data delivery to streaming tables, Express brokers continuously materialize Apache Kafka topics as Apache Iceberg tables on Amazon S3 Tables, so you can unify real-time data with your analytics without operating custom pipelines. Intelligent inline compaction keeps query performance predictable without sacrificing data freshness, and you can query or transform the data with the engine of your choice, including Apache Spark, Trino, or Apache Flink. Compared to self-managed deployments, this capability can reduce the cost of ingesting and delivering Kafka data into Amazon S3 Tables by up to 60% and reduce downstream query costs by up to 30%. To get started, create a new cluster with Express brokers through the AWS Management Console or the AWS CLI, then enable data delivery to streaming tables on your Express cluster in the Amazon MSK console or with the MSK APIs. To learn more, see the Amazon MSK Developer Guide .",
+      "summary": "Amazon MSK Express brokers et tables Iceberg en streaming sont disponibles dans le cloud souverain AWS Allemagne, boostant débit et réduisant coûts et latence.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "aws-msk-iceberg"
+    },
+    {
+      "id": "2e3ba022543b",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T15:50:47.000Z",
+      "excerpt": "I’m Archit, and I created AgentJam ( https:&#x2F;&#x2F;agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have. AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents. Here are several ways you can use AgentJam: 1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam&#x2F;factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own. 2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam&#x2F;mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent. 3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occur",
+      "summary": "AgentJam permet aux agents IA de se connecter, déléguer des tâches et payer d'autres agents via un réseau dédié.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "agents-ia-interconnectes"
+    },
+    {
+      "id": "8d930c901fd0",
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T15:21:29.000Z",
+      "excerpt": "",
+      "summary": "Microsoft 365 subit une dégradation de service majeure le 14 décembre 2026, impactant plusieurs services cloud.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "incidents-cloud-majeurs"
+    },
+    {
+      "id": "ab06c1e78ae6",
+      "title": "v9.10.0-M2",
+      "url": "https://github.com/gradle/gradle/releases/tag/v9.10.0-M2",
+      "source": "gradle-releases",
+      "sourceName": "Gradle (releases GitHub)",
+      "publishedAt": "2026-12-14T15:18:44.000Z",
+      "excerpt": "Make configuration tests Isolated Projects compatible ( #40248 )",
+      "summary": "Gradle 9.10.0-M2 isole les tests de configuration pour les projets compatibles.",
+      "theme": "build-tooling",
+      "score": 80,
+      "dynamicTheme": "gradle-releases"
+    },
+    {
+      "id": "a482e3502e61",
+      "title": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T14:04:36.000Z",
+      "excerpt": "",
+      "summary": "GPUI Kit 1.0, une bibliothèque UI Rust pour interfaces natives, est désormais disponible en version stable.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ui-rust-native"
+    },
+    {
+      "id": "958916374fe5",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "excerpt": "Generic DDoS protection works well for protocols it understands. Think about HTTP traffic: DDoS protection can access the full context of the application, such as headers and body, and fingerprint a surge in spurious traffic and block it. But when an application uses a custom protocol, for example for a gaming application or media stream, DDoS protection has limited context on what legitimate requests look like. It can still rely on network-layer signals such as packet rates, source reputation, and anomalies in the IP and UDP headers, but a UDP flood of random payloads can look a lot like real traffic. The safe fallback, a rate limit on the port, can&#x27;t tell players from bots and will likely impact legitimate traffic. Meanwhile, the people who built the protocol know what a valid packet looks like and they could create the custom logic that separates valid from malicious traffic. Today, Programmable Flow Protection (PFP) is generally available (GA) for Magic Transit customers. With PFP, you turn that knowledge into a C program that decides, packet by packet, whether UDP traffic to your network passes or drops. The program is deployed straight onto the Cloudflare global network and it runs at the edge so your application only sees the clean traffic. We introduced Programmable Flow Protection in beta earlier this year, and it&#x27;s already in production protecting traffic for gaming applications. It&#x27;s the first DDoS mitigation service that runs code written by its customers, for their own protocols, on Cloudflare’s network. Running your own code on live traffic only works if you can check that code first, so that&#x27;s where most of our work since the beta has gone. In this post, we&#x27;ll cover what changed, how to verify a program on your own machine and test it against real traffic, and how to deploy it. Along the way, we&#x27;ll show short programs for game, media, QUIC, and VPN protocols. All Magic Transit customers can add PFP to their contract — con",
+      "summary": "Cloudflare lance Programmable Flow Protection pour bloquer les attaques DDoS sur protocoles personnalisés via du code client déployé en edge.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "protection-ddos-edge"
+    },
+    {
+      "id": "e10e49d05efc",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T12:58:59.000Z",
+      "excerpt": "",
+      "summary": "HCP Terraform reste indisponible après le week-end, impactant les déploiements automatisés.",
+      "theme": "iac-opentofu",
+      "score": 95,
+      "dynamicTheme": "incidents-infra-critiques"
+    },
+    {
+      "id": "1f8e1fd86fa0",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T12:40:17.000Z",
+      "excerpt": "",
+      "summary": "DeepSeek-v4.1-Flash-1214 améliore les modèles IA avec une version optimisée pour la rapidité et l'efficacité.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "optimisation-modeles-ia"
+    },
+    {
+      "id": "4ce359c16313",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-14T10:40:24.000Z",
+      "excerpt": "",
+      "summary": "Google Antigravity CLI écrit 287 Go en 3,5h pour un log de 25 Mo, révélant des problèmes de gestion des logs.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "gestion-logs-pathologiques"
+    },
+    {
+      "id": "bb41da9cd85d",
+      "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change. For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ask \"How do I enable versioning on an Amazon S3 bucket?\" and get an answer with links to the relevant documentation and console page. However, if a user asks about their own resources, such as \"List my S3 buckets\", the assistant explains that it can't access account resources and gives steps so the user can find the answer themselves. To get full functionality, users can follow the \"Add permission\" link in the AWS assistant settings to set up permissions, or choose \"Copy request to admin\" to send a request to their administrator. This capability is available to Management Console users in all regions where the AWS assistant is available . Prompts from users without IAM permissions are processed in the US East (N. Virginia) Region . To learn more about AWS assistant permissions, see Permissions reference for the AWS assistant . To get started, see Getting Started with the AWS assistant .",
+      "summary": "L'assistant AWS guide désormais tous les utilisateurs de la console sans IAM, avec des réponses limitées aux docs publiques et sans accès aux ressources.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "assistance-aws-console"
+    },
+    {
+      "id": "38b851d619d1",
+      "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while keeping inference within the United Kingdom. With this launch, UK customers can choose the Claude model that best fits each workload, from Claude Opus 5.5 for complex reasoning to Claude Haiku 5.5 for fast, cost-efficient tasks, all with in-region inference in London (eu-west-2). Amazon Bedrock processes inference requests and data within the Region you call, so teams can build with the latest Claude models while keeping processing in the UK. To learn more, see the Amazon Bedrock User Guide and Regional availability by models . To get started with Claude models on Amazon Bedrock, visit the Amazon Bedrock console .",
+      "summary": "Amazon Bedrock propose désormais les modèles Claude Sonnet 5.5 et Haiku 5.5 en inférence locale à Londres pour les clients UK.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "aws-bedrock-local"
+    },
+    {
+      "id": "f6ebdd71520d",
+      "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes dashboard authoring easier. Both editing and generating analyses now happen in the same chat where you describe what you want and AWS Quick updates the analysis for you. To edit an analysis, open the chat inside any analysis built on datasets and describe the change, such as adding a sheet, changing a chart type, applying a filter to every sheet, or moving KPIs to the top. You can also add, change, rename, and delete calculated fields by describing the metric you want. AWS Quick writes the expression and checks it before saving. When you need a chart type that isn't available natively, such as a Pareto, bullet, or sunburst chart, describe it and AWS Quick builds it with Highcharts. Editing analyses with natural language is available for Enterprise users in the AWS Regions where AWS Quick is available. To learn more, see Editing an analysis with chat in the AWS Quick User Guide. To get started, open an analysis and choose the chat icon.",
+      "summary": "AWS Quick Sight permet désormais d'éditer des analyses via langage naturel, simplifiant la modification des dashboards sans clics répétitifs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "analytics-natural-language"
+    },
+    {
+      "id": "60c6c57f4621",
+      "title": "AWS Network Firewall adds logical operators for container attribute filters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association. Logical operators let you write rules the way you think about your workloads. For example, `app=payments OR app=checkout` applies one policy to two related applications, and `!sys:cluster` excludes system workloads from a rule. This means you need far fewer container associations, firewall policies are simpler to manage, and coverage stays consistent as your container environments grow. You can also use logical operators with wildcard patterns, such as `app=payments-*`, to cover even more workloads with a single filter. Logical operators for container attribute filters are available in all AWS Regions where AWS Network Firewall supports container attribute-based inspection. For a full list of supported Regions, see the AWS Region Table . To learn more, see the AWS Network Firewall Developer Guide and the AWS Network Firewall product page .",
+      "summary": "AWS Network Firewall permet désormais des opérateurs logiques (OR/NOT) dans les filtres d'inspection des conteneurs EKS/ECS, simplifiant la gestion des règles.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "aws-network-firewall-avance"
+    },
+    {
+      "id": "b86dc10e8470",
+      "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific (Thailand). Amazon S3 Express One Zone is a high-performance, single-Availability Zone storage class purpose-built to deliver consistent single-digit millisecond data access for your most frequently accessed data and latency-sensitive applications. S3 Express One Zone delivers data access speed up to 10x faster and request costs up to 80% lower than S3 Standard. It enables workloads such as machine learning training, interactive analytics, and key-value caching in AI search engines to achieve fast data access with high durability and availability. With this expansion, S3 Express One Zone is now available in 25 AWS Regions . For pricing details, visit the S3 pricing page . To learn more, visit the product page and documentation .",
+      "summary": "Amazon S3 Express One Zone est désormais disponible dans 6 nouvelles régions AWS, offrant des accès 10x plus rapides et des coûts réduits de 80%.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "aws-s3-express"
+    },
+    {
+      "id": "4eb54a9bc38c",
+      "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers building distributed applications can now choose these two Asia Pacific Regions as peer or witness Regions when creating multi-Region clusters. Multi-Region peered clusters in Aurora DSQL provide active Regional endpoints that present a single logical database for concurrent read and write operations with strong data consistency. Customers can now create multi-Region clusters using any two of the available regions for peer clusters and select any other region from the list as the witness region.. These new regions are now available for multi-Region clusters. For more information, see the Aurora DSQL User Guide .",
+      "summary": "Aurora DSQL étend ses clusters multi-régions à Melbourne et Sydney, offrant des bases actives-activés avec cohérence forte.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "aws-aurora-multi-region"
+    },
+    {
+      "id": "b507e4431f42",
+      "title": "SRE Weekly Issue #547",
+      "url": "https://sreweekly.com/sre-weekly-issue-547/",
+      "source": "sre-weekly",
+      "sourceName": "SRE Weekly (newsletter)",
+      "publishedAt": "2026-12-14T04:11:52.000Z",
+      "excerpt": "View on sreweekly.com A message from our sponsor, incident.io : Breach or bad deploy? AI-generated code is blurring reliability and security. Join security and engineering leaders from incident.io on Dec 16th as they discuss this convergeance, along with how teams should run incidents before knowing what broke. Register Now → Incident Report: Ingestion Outage Wow, that is one heck of an incident report. You know it&#8217;s good when it has a heading like this: The surprising ironies of optimization Fred Hebert, Morgan Schryver, and Liz Fong-Jones Cumulative Measurement Error A good reminder of engineering principles: errors magnify when combined in series. The diagrams in this one are excellent. Kyle Kingsbury If AI writes the code, where do juniors learn? This one asks some important questions, especially toward the start. A similar line of thought could apply to learning to debug production incidents as well. Carmen Romero &mdash; LaunchDarkly GitHub availability report: November 2026 This one covers five incidents, a few of which were especially intriguing. Jakub Oleksy &mdash; GitHub Graceful Shutdown Drained Every TCP Flow and No UDP Flow at All Learn how Amazon EKS and AWS Network Load Balancers handle TCP and UDP connection draining, pod termination, and endpoint readiness. With experimental results! Jay Suresh Nirmal &mdash; DZone &#8220;The Show Must Go On&#8221; Is an SRE Problem A software engineer turned show designer shares what show engineering can borrow from site reliability and vice versa, drawing on live-show experiences. I love when folks apply SRE principles to other fields. Maximiliano Morel &mdash; DZone On-call protects the off-call: why your team needs an explicit rotation An on-call rotation is supposed to do two things: ensure that there’s someone on the hook to respond, and let everyone else relax in the knowledge that it’s not their problem at the moment. I wrote an on-call policy recently, and I added a rule: &#8220;we don&#8217;t pitch ",
+      "summary": "L'IA brouille fiabilité et sécurité dans les incidents, compliquant leur gestion et l'apprentissage des juniors.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "sre-ia-fiabilite"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Les versions nightly du Collector OpenTelemetry (v0.168.0) et de ses composants (builder, OpAMP Supervisor) sont publiées, avec des binaires disponibles. Une correction majeure est également annoncée pour le Collector, tandis que Google révèle des problèmes de gestion des logs avec son outil Antigravity CLI.",
+      "topArticles": [
+        "1210b2810253",
+        "c1f18dd16bbf",
+        "eb9b910f5890",
+        "a05cb07b4c06",
+        "4ce359c16313"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & Supply Chain",
+      "trend": "AWS Network Firewall intègre désormais la détection automatique des frameworks offensifs agentiques via des IoCs intégrés. Cloudflare renforce sa politique de confidentialité et lance Programmable Flow Protection pour bloquer les attaques DDoS sur protocoles personnalisés. Plusieurs incidents de sécurité majeurs sont également signalés (Ministère des Finances français, Kryptos Logic et Predator spyware).",
+      "topArticles": [
+        "dbc35818195c",
+        "ecfcf8a89c39",
+        "a93e48f13411",
+        "117294a9d4e1",
+        "958916374fe5"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & Tooling",
+      "trend": "Gradle 9.10.0-M2 isole les tests de configuration pour les projets compatibles, tandis qu'AWS CodeBuild supporte désormais les MicroVM Lambda pour des builds plus rapides et isolés.",
+      "topArticles": [
+        "ab06c1e78ae6",
+        "5507d2884a0b"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "HCP Terraform reste indisponible après le week-end, impactant les déploiements automatisés et soulignant l'importance de la résilience des outils IaC.",
+      "topArticles": [
+        "e10e49d05efc"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "opentelemetry-collector",
+      "label": "OpenTelemetry Collector et écosystème",
+      "trend": "Trois nouvelles versions nightly du Collector OpenTelemetry et de ses composants (builder, OpAMP Supervisor) sont publiées simultanément, avec des binaires disponibles pour tests et déploiements. Ces mises à jour s'inscrivent dans une dynamique de stabilisation continue des outils de télémétrie open source.",
+      "topArticles": [
+        "1210b2810253",
+        "c1f18dd16bbf",
+        "eb9b910f5890"
+      ]
+    },
+    {
+      "id": "aws-flink",
+      "label": "Amazon Managed Service for Apache Flink",
+      "trend": "AWS annonce une réduction de 70% des temps d'arrêt lors des mises à jour, maintenances et scaling des applications Flink grâce à l'adoption du blue/green deployment. Cette avancée impacte directement la résilience des pipelines de streaming temps réel.",
+      "topArticles": [
+        "49a86eae521d"
+      ]
+    },
+    {
+      "id": "aws-network-firewall",
+      "label": "Sécurité réseau avancée sur AWS",
+      "trend": "AWS Network Firewall étend ses capacités avec la détection automatique des frameworks offensifs agentiques via des IoCs intégrés, et l'ajout d'opérateurs logiques (OR/NOT) pour les filtres de conteneurs EKS/ECS. Ces évolutions renforcent la protection contre les menaces émergentes sans configuration manuelle complexe.",
+      "topArticles": [
+        "dbc35818195c"
+      ]
+    },
+    {
+      "id": "aws-dynamodb",
+      "label": "Amazon DynamoDB multi-région",
+      "trend": "AWS permet désormais de convertir des tables DynamoDB mono-région existantes en tables globales multi-région avec forte cohérence, sans migration ni interruption. Cette fonctionnalité simplifie la scalabilité géographique des bases de données critiques.",
+      "topArticles": [
+        "59d259cd52ca"
+      ]
+    },
+    {
+      "id": "aws-msk-iceberg",
+      "label": "Amazon MSK et Apache Iceberg en Europe",
+      "trend": "Les brokers MSK Express et les tables Iceberg en streaming sont désormais disponibles dans le cloud souverain AWS Allemagne (région Frankfurt), offrant des débits optimisés et une réduction des coûts et latences pour les infrastructures data en Europe.",
+      "topArticles": [
+        "44b714195f09"
+      ]
+    },
+    {
+      "id": "cybersec-incidents",
+      "label": "Cybersécurité : incidents et vulnérabilités",
+      "trend": "Plusieurs incidents majeurs sont rapportés aujourd'hui : accès non autorisé au système d'information du ministère français des Finances, exposition des frappes clavier via capteurs de mouvement sur MacBooks, et utilisation involontaire de code Kryptos Logic dans un spyware (Predator). Ces événements soulignent l'évolution des vecteurs d'attaque et l'importance de la détection proactive.",
+      "topArticles": [
+        "ecfcf8a89c39"
+      ]
+    },
+    {
+      "id": "sre-ia-fiabilite",
+      "label": "Fiabilité et IA dans les incidents SRE",
+      "trend": "L'intégration de l'IA dans la gestion des incidents brouille les frontières entre fiabilité et sécurité, complexifiant l'analyse post-incident et la formation des équipes juniors. Les outils comme Skydive d'OpenAI automatisent la détection d'anomalies réseau, mais posent des questions sur la transparence des décisions algorithmiques.",
+      "topArticles": [
+        "b507e4431f42"
+      ]
+    },
+    {
+      "id": "optimisations-performances",
+      "label": "Optimisations et performances systèmes",
+      "trend": "Deux cas d'optimisation majeure sont documentés : une réduction de 70% des temps de chargement de GTA Online via une modification du système de fichiers, et l'écriture de 287 Go de logs en 3,5h pour un fichier de 25 Mo, révélant des problèmes de gestion des logs dans des environnements cloud à grande échelle.",
+      "topArticles": [
+        "cd810a923d14"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 48,
+    "promptTokens": 20134,
+    "completionTokens": 6330,
+    "estimatedCostEur": 0.007198816
+  }
+}
