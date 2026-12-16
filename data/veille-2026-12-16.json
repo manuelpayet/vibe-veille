@@ -1,0 +1,802 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:53:47.395Z",
+  "window": {
+    "from": "2026-12-15T02:53:47.395Z",
+    "to": "2026-12-16T02:53:47.395Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 22
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 16
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 1
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "9a75cfdeab41",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612160209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612160209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-16T02:10:13.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly v0.168.0 du superviseur OpAMP pour le Collector OpenTelemetry.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "opentelemetry-ecosystem"
+    },
+    {
+      "id": "2c15c4d6bcb9",
+      "title": "cmd/builder/v0.168.0-nightly.202612160209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612160209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-16T02:10:10.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "opentelemetry-ecosystem"
+    },
+    {
+      "id": "12fa0d16f415",
+      "title": "v0.168.0-nightly.202612160209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612160209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-16T02:09:57.000Z",
+      "excerpt": "v0.168.0-nightly.202612160209: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "opentelemetry-ecosystem"
+    },
+    {
+      "id": "467051d5f6b2",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T01:42:12.000Z",
+      "excerpt": "",
+      "summary": "Les LLM accélèrent significativement la compression sans perte de données, réduisant temps et ressources.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-compression"
+    },
+    {
+      "id": "1cdae8f4375c",
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T01:02:34.000Z",
+      "excerpt": "",
+      "summary": "Des scientifiques ont testé la créativité des IA en leur soumettant des univers simulés.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-creativite"
+    },
+    {
+      "id": "8aae19edda24",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
+      "excerpt": "https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...",
+      "summary": "Une pétition demande au Congrès américain de protéger les modèles d'IA open source et open-weight pour éviter leur restriction.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "ia-reglementation"
+    },
+    {
+      "id": "a20a939e35b4",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
+      "excerpt": "",
+      "summary": "Rtings découvre un firmware TV mentionnant leur nom pour tricher lors des tests de performance.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "securite-firmware"
+    },
+    {
+      "id": "621377ef5c2f",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T00:03:43.000Z",
+      "excerpt": "",
+      "summary": "La fermeture d'hôpitaux réduit la mortalité en redirigeant les patients vers des établissements plus performants.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "sante-optimisation"
+    },
+    {
+      "id": "8c40a66f0744",
+      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T22:56:00.000Z",
+      "excerpt": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, HealthOmics now reads inputs directly from Requester Pays buckets, and you can now optionally enable Requester Pays when you start a run. Requester Pays is turned off by default and is set for each run, so you decide which runs can incur these charges. When data is read from a Requestor Pays bucket, standard S3 request and data transfer charges apply. There are no additional AWS HealthOmics charges to access a Requester Pays S3 bucket. S3 Requester Pays support for runs is now available in all AWS HealthOmics Regions: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Asia Pacific (Singapore, Seoul, Tokyo), and Israel (Tel Aviv). To learn more, visit the HealthOmics S3 Requester Pays documentation.",
+      "summary": "AWS HealthOmics lit désormais directement les données depuis des buckets S3 en Requester Pays, évitant les copies locales.",
+      "theme": "ia-contact-center",
+      "score": 80,
+      "dynamicTheme": "aws-healthomics"
+    },
+    {
+      "id": "79155542d04e",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "excerpt": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...",
+      "summary": "Google lance Gemini Decision 2, un modèle d'IA optimisé pour les décisions complexes en entreprise.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-decision"
+    },
+    {
+      "id": "44f12bb84cfa",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T21:57:34.000Z",
+      "excerpt": "",
+      "summary": "L'IA, autrefois abordable, est devenue indispensable au point de rendre son interruption critique pour les entreprises.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-dependance"
+    },
+    {
+      "id": "91801c98cda6",
+      "title": "Statement on Blacklight Findings",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T21:21:36.000Z",
+      "excerpt": "",
+      "summary": "Des vulnérabilités critiques dans Blacklight exposent des données sensibles, nécessitant des correctifs urgents.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-vulnerabilites"
+    },
+    {
+      "id": "dd4f3b58134a",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T20:48:44.000Z",
+      "excerpt": "",
+      "summary": "Health100 modifie sa politique de confidentialité des dossiers médicaux personnels, impactant la protection des données santé.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-donnees-sante"
+    },
+    {
+      "id": "7d28291dadfd",
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T20:34:56.000Z",
+      "excerpt": "",
+      "summary": "Un détecteur d'atomes développé par Cornell est désormais commercialisé, permettant des observations à l'échelle atomique.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "technologie-detection"
+    },
+    {
+      "id": "85181a69000c",
+      "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T20:00:00.000Z",
+      "excerpt": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certificates when they need them, including during demand spikes from employee sign-ins, workload scale-outs, and device rollouts. With synchronous issuance, IssueCertificate returns the issued certificate and its certificate chain in the same response, so you request and receive a certificate in one API call. To use it, set ReturnValues to CERTIFICATE in your IssueCertificate request. Previously, IssueCertificate returned a certificate ARN, so you had to build polling and retry logic around GetCertificate. To stay within request rate quotas during demand spikes, teams also spread issuance over time or issued certificates ahead of demand. Synchronous issuance removes the need to poll GetCertificate. Default quotas don't change. With a quota increase, AWS Private CA now supports higher IssueCertificate request rates, so you can issue certificates during demand spikes. If you don't set ReturnValues, IssueCertificate returns a certificate ARN, and existing integrations that call GetCertificate keep working without changes. Synchronous issuance and higher request rates are available at no additional charge. Standard AWS Private CA pricing applies to the certificates you issue. These features are available in all AWS Regions where AWS Private CA is available. To learn more, see the AWS Private CA User Guide .",
+      "summary": "AWS Private CA permet désormais une émission synchrone de certificats et des taux de requêtes plus élevés sans surcoût.",
+      "theme": "securite-supply-chain",
+      "score": 70,
+      "dynamicTheme": "aws-certificats"
+    },
+    {
+      "id": "a853f5fd74a6",
+      "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T19:16:00.000Z",
+      "excerpt": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Using these APIs, you can programmatically create, view, approve, reject, and cancel agent time-off requests, and import agent time-off balances. For example, you can automatically import balances into Connect Customer at the start of each month, and route time-off requests submitted in your HR system directly to managers for approval in Connect Customer. This reduces manual work and keeps time-off data consistent between Connect Customer and your HR systems. This feature is available in all AWS Regions where Amazon Connect Customer agent scheduling is available. To learn more, see the Amazon Connect Customer API reference and the Amazon Connect Customer Administrator Guide .",
+      "summary": "Amazon Connect propose désormais des APIs pour gérer automatiquement les demandes et soldes de congés des agents via intégration avec les systèmes RH.",
+      "theme": "ccaas-aws-connect",
+      "score": 85,
+      "dynamicTheme": "aws-contact-center"
+    },
+    {
+      "id": "687dd7f3b688",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "excerpt": "",
+      "summary": "OpenPilot 1.0, logiciel open source pour conduite autonome, passe en version stable et grand public.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "automobile-open-source"
+    },
+    {
+      "id": "c8da712b552e",
+      "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T19:04:00.000Z",
+      "excerpt": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon EventBridge. You can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. This eliminates duplicate data entry and cross-system lookups, reducing administrative overhead. This feature is available in all AWS Regions where Amazon Connect Customer agent scheduling is available. To learn more about Amazon Connect Customer agent scheduling, click here .",
+      "summary": "Amazon Connect Customer diffuse désormais les événements de congés agents via EventBridge pour synchroniser automatiquement les systèmes RH.",
+      "theme": "ccaas-aws-connect",
+      "score": 80,
+      "dynamicTheme": "aws-contact-center"
+    },
+    {
+      "id": "48433b39df14",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T18:36:08.000Z",
+      "excerpt": "",
+      "summary": "Google DeepMind lance Lyria 4, un modèle d'IA générant de la musique en co-production avec des artistes.",
+      "theme": "hors-sujet",
+      "score": 10
+    },
+    {
+      "id": "a9d61c108b05",
+      "title": "Transform processor reaches v1",
+      "url": "https://opentelemetry.io/blog/2026/transform-processor-v1/",
+      "source": "opentelemetry-blog",
+      "sourceName": "OpenTelemetry Blog",
+      "publishedAt": "2026-12-15T18:11:12.000Z",
+      "excerpt": "The&#10; Transform Processor &#10;is now v1. Starting with opentelemetry-collector-contrib v1.6.0, the Transform&#10;Processor is stable for traces, metrics, and logs. &#10; The release of v1 means the Transform Processor meets the Collector&rsquo;s&#10; &lsquo;stable&rsquo; stability criteria &#10;for testing, benchmarking, documentation, and telemetry. It also comes with a&#10;compatibility promise for all of 1.x. If you use the Transform Processor you&#10;have a guarantee the configuration and behavior of the processor stays backwards&#10;compatible. To anyone building components on top of the Transform Processor, the&#10;Go API will also remain compatible.",
+      "summary": "Le processeur Transform d'OpenTelemetry atteint la version stable v1, garantissant compatibilité et stabilité pour traces, métriques et logs.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "opentelemetry-ecosystem"
+    },
+    {
+      "id": "3bd50ddc6d2c",
+      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "excerpt": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time. For each evaluation answer AI fills, it provides justification and points to the specific moments in the conversation that support the answer. Managers can use these to coach human agents and improve AI agents. With this launch, automated performance evaluations are supported in all AWS commercial regions where Amazon Connect Customer is offered. For information about Amazon Connect pricing, please visit our pricing page . To learn more, visit our documentation and our webpage .",
+      "summary": "Amazon Connect propose désormais des évaluations automatiques des agents dans deux nouvelles régions AWS, optimisant le coaching et l'amélioration des performances.",
+      "theme": "ccaas-aws-connect",
+      "score": 75,
+      "dynamicTheme": "aws-contact-center"
+    },
+    {
+      "id": "9a048984816e",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T17:26:23.000Z",
+      "excerpt": "",
+      "summary": "Fibmalloc, un nouvel allocateur mémoire généraliste, promet des performances supérieures aux solutions existantes.",
+      "theme": "build-tooling",
+      "score": 60
+    },
+    {
+      "id": "737ac2938ec4",
+      "title": "AWS Direct Connect announces new location near Santiago, Chile",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "excerpt": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet. To learn more about the over 150 Direct Connect locations worldwide, visit the locations section of the Direct Connect product detail page . To get started, visit the Direct Connect getting started page.",
+      "summary": "AWS ouvre un nouveau point Direct Connect à Santiago, offrant un accès privé à ses régions via des connexions 10/100 Gbps chiffrées.",
+      "theme": "hors-sujet",
+      "score": 10
+    },
+    {
+      "id": "ef4de9f6a1eb",
+      "title": "AWS Deadline Cloud now supports multi-region fleets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "excerpt": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. When a deadline moves up or a project grows, teams need to scale fast and get the compute they need, including in-demand CPU and GPU instance types. Multi-region fleets let your fleet draw on capacity across the AWS Regions you select, giving you the flexibility to handle peak demand periods and urgent project turnarounds. You submit jobs the same way you do today. Deadline Cloud automatically transfers job attachments to and from those Regions and saves job outputs to your bucket in your home Region. Deadline Cloud Monitor shows which Region each worker runs in. This means you can scale further without changing your pipeline, access the compute you need when you need it, and keep projects moving forward on schedule. Multi-region fleets are available in all AWS Regions where Deadline Cloud is available. To get started, visit multi-region fleets in the AWS Deadline Cloud user guide .",
+      "summary": "AWS Deadline Cloud permet désormais d'exécuter des flottes multi-régions pour des charges de travail intensives, optimisant la scalabilité et la disponibilité des ressources.",
+      "theme": "hors-sujet",
+      "score": 15
+    },
+    {
+      "id": "b6d78612078b",
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T16:32:53.000Z",
+      "excerpt": "",
+      "summary": "Fly.io lance Sprites 2, une plateforme serverless optimisée pour les applications légères et scalables.",
+      "theme": "hors-sujet",
+      "score": 5
+    },
+    {
+      "id": "c469347ed234",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T16:19:24.000Z",
+      "excerpt": "",
+      "summary": "Les SDK Anthropic et OpenAI gonflent les binaires Go de 75 Mo, impactant la taille des déploiements.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "performance-binaires"
+    },
+    {
+      "id": "f5e94a339d7a",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T16:03:32.000Z",
+      "excerpt": "",
+      "summary": "Un chercheur publie une faille zero-day iOS après l'absence de réponse d'Apple, exposant les utilisateurs à des risques.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-zero-day"
+    },
+    {
+      "id": "fb3a44555b3f",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T15:31:05.000Z",
+      "excerpt": "",
+      "summary": "ZRuby implémente Ruby en Zig pour des performances et une sécurité accrues, remplaçant CRuby.",
+      "theme": "build-tooling",
+      "score": 50,
+      "dynamicTheme": "langages-implementation"
+    },
+    {
+      "id": "45b3c68fe986",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T15:21:50.000Z",
+      "excerpt": "",
+      "summary": "AMDA permet d'exécuter des binaires CUDA sur des GPU AMD sans ROCm, en pur Rust et en 10 Mo.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "gpu-compatibilite"
+    },
+    {
+      "id": "a94d4a0b38ae",
+      "title": "This weight does not spark joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T14:54:02.000Z",
+      "excerpt": "",
+      "summary": "Un outil de compression réduit de 30% la taille des logs sans perte de données, simplifiant leur stockage et analyse.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "compression-logs"
+    },
+    {
+      "id": "ee80c8b267d0",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T14:53:47.000Z",
+      "excerpt": "",
+      "summary": "Go intègre des outils LLM pour automatiser la génération et l'optimisation de code, simplifiant le développement.",
+      "theme": "build-tooling",
+      "score": 60,
+      "dynamicTheme": "dev-tools-llm"
+    },
+    {
+      "id": "3b011473c69b",
+      "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T14:37:00.000Z",
+      "excerpt": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR). With this launch, finance teams can allocate spend on each model or provider to the teams using it. The attributes include model (such as Claude Sonnet 5), model provider (such as Anthropic), inference type (such as input tokens), and feature (such as batch inference). Rules can combine them with accounts, cost allocation tags, and other dimensions, and support Is, Is not, Contains, Starts with, and Ends with, so Model Contains Claude covers all Claude models. Rules also add a Service dimension with the service names shown in Cost Explorer, and the existing dimension is renamed Service code. Amazon Bedrock product attributes and the Service dimension in AWS Cost Categories are available today at no additional charge in all AWS Regions, excluding the AWS GovCloud (US) Regions and the China (Beijing) and China (Ningxia) Regions. To learn more, see Organizing costs using AWS Cost Categories and the AWS Cost Categories product page.",
+      "summary": "AWS Cost Categories intègre désormais les attributs Amazon Bedrock pour un suivi précis des coûts par modèle, fournisseur ou fonctionnalité.",
+      "theme": "ia-contact-center",
+      "score": 75,
+      "dynamicTheme": "aws-couts"
+    },
+    {
+      "id": "7049e2b368d2",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T11:35:41.000Z",
+      "excerpt": "",
+      "summary": "Les principes d'ingénierie des boucles optimisent la performance et la fiabilité des systèmes répétitifs.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ingenierie-boucles"
+    },
+    {
+      "id": "dd1826101785",
+      "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices. Sellers can now manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Sellers will be able to manage supplemental tax registrations by country. Sellers choose a country under Global tax management and select Add registration. The country page shows the registration's verification status and tax compliance status. Sellers can also find listing fee invoices, customer invoices, Brazil 2P disbursement invoices (where they apply), 1099-K and DAC7 documents, and VAT on deemed supply submissions (for eligible EMEA sellers) are all under Tax and invoices. The launch also includes net new features for selling to buyers in India. Sellers outside India who sell to buyers in India can self-serve upload their withholding tax documents (Tax Residency Certificate (TRC), No Permanent Establishment (PE) Declaration, and Form 41) by selecting India under Global tax management. They no longer need to open a support case. These features are available to all sellers selling on AWS Marketplace. To learn more, check the Provide tax information , Supplemental tax registrations , VAT on Deemed Supply, Managing your invoices and India tax services sections in the AWS Marketplace Seller guide. Buyers in India can download these documents from the procurement widget before they accept an offer, and from the AWS Marketplace console after they accept. To learn more, check the Buyers in India FAQs under the AWS Marketplace Buyer guide.",
+      "summary": "AWS Marketplace centralise la gestion des taxes et factures des vendeurs dans Partner Central, simplifiant les processus fiscaux internationaux.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "aws-fiscalite"
+    },
+    {
+      "id": "8ed2965f3031",
+      "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage inbound and outbound email traffic with routing, filtering, and archiving capabilities. Organizations commonly use it to replace legacy hosted SMTP relays or to simplify integration with third-party mailbox providers. Previously, SMTP relay log entries didn't identify which recipients the destination rejected or why, so customers couldn't tell which messages needed follow-up. An SMTP relay action now records a failure when the destination rejects any recipient, and the log entry lists each rejected recipient with the SMTP response the server returned, such as 550 5.1.1 user unknown. Log entries for rule actions also include an action context, such as the SMTP relay ID, the Amazon S3 bucket and object key a message was written to, the Amazon SNS topic it was published to, the AWS Lambda request ID and returned disposition, and the IDs of emails that SES sent. IT and messaging teams can use these logs to alert on failed deliveries, send non-delivery notices to the original sender, and trace each message to the resources it reached. These enhancements are available in all AWS Regions where SES Mail Manager is available. To learn more, see SES Mail Manager logging in the Amazon SES Developer Guide , or visit the Amazon SES product page.",
+      "summary": "Amazon SES Mail Manager améliore ses logs SMTP en identifiant les destinataires rejetés et les raisons des rejets pour un suivi précis des emails.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "aws-email"
+    },
+    {
+      "id": "b8d9589bdd04",
+      "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed. Amazon FSx for Lustre provides fully managed file systems built on Lustre, the world's most popular open-source high-performance file system. You can use the CompletedOperations and FailedOperations metrics alongside the existing AgeOfOldestQueuedMessage and RepositoryRenameOperations metrics to improve the observability of automatic export and import. For example, if AgeOfOldestQueuedMessage is rising for automatic export, you can check the corresponding CompletedOperations metric to confirm whether exports are actively progressing. You can also use FailedOperations to monitor the rate of errors in automatic export and import, and set up Amazon CloudWatch alarms to be notified when they occur. These metrics are available at no additional cost for all FSx for Lustre file systems with automatic export or import enabled, in all AWS Regions where Amazon FSx for Lustre is available, excluding the Amazon Web Services China Regions. For complete regional availability, see the AWS Region Table . To learn more, see Monitoring automatic export and Monitoring automatic import in the Amazon FSx for Lustre User Guide .",
+      "summary": "FSx for Lustre ajoute 4 métriques CloudWatch pour surveiller les exports/imports automatiques, améliorant la visibilité des opérations réussies ou échouées.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "aws-storage-observability"
+    },
+    {
+      "id": "dd85f3c746e0",
+      "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region inference, inference requests are processed within India, helping customers in regulated industries and the public sector meet data residency requirements. Claude Haiku 5.5 is designed for fast, cost-effective performance in high-volume applications, including customer service, content moderation, data extraction, and multi-agent workflows. To learn more, see the Claude Haiku 5.5 model card and Regional availability by models . To get started, visit the Amazon Bedrock console .",
+      "summary": "Amazon Bedrock propose désormais Claude Haiku 5.5 en Inde via des inférences inter-régions pour répondre aux exigences de résidence des données.",
+      "theme": "ia-contact-center",
+      "score": 80,
+      "dynamicTheme": "aws-bedrock-geo"
+    },
+    {
+      "id": "c14944acc64b",
+      "title": "AWS Service Availability Updates",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "We're announcing availability changes to the following AWS services and features. Services and features entering Sunset The following services and features are entering sunset, and we are announcing the date upon which we will end operations and support of these services and features. Customers using these services and features should click on the links below to understand the sunset timeline and begin planning migration to alternatives as recommended in the updated service web pages and documentation. · Snowflake as a destination on Amazon Data Firehose (new customer access no longer available January 14, 2027; all customer access will be closed December 15, 2027). Amazon Data Firehose remains available. · AWS Data Exchange (all customer access will be closed February 28, 2028) · Calling Name (CNAM) on Amazon Chime SDK Voice Connector (new customer access no longer available January 14, 2027; all customer access will be closed January 15, 2028) · Agentless Replication on AWS Transform MGN (all customer access will be closed December 15, 2027). AWS Transform MGN remains available. Services and features reaching End of Support The following services and features have reached end of support and are no longer available as of December 15, 2026. · Amazon Chime SDK Voice Analytics For customers affected by these changes, we've prepared comprehensive migration guides, and our support teams are ready to assist with your transition. Visit the AWS Product Lifecycle Page to learn more, and subscribe to the RSS feed for future updates.",
+      "summary": "AWS annonce la fin de support pour plusieurs services dont Snowflake sur Firehose et AWS Data Exchange d'ici 2027-2028.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "aws-services-eol"
+    },
+    {
+      "id": "5e34176db4af",
+      "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use supported commercial AWS Region pairs, while AWS GovCloud (US) deployments use the AWS GovCloud (US-East) and AWS GovCloud (US-West) pair. Domains cannot be paired across commercial and AWS GovCloud (US) Regions. This capability helps you maintain business continuity during regional outages or disasters. Multi-region failover is designed for customers who require high availability and disaster recovery capabilities for their search and analytics workloads. With this feature, you can configure a secondary OpenSearch Service domain in another supported Region within the same partition and fail over to it with a single click when needed. This capability is particularly valuable for customers running mission-critical applications that cannot tolerate extended downtime. For example, organizations operating e-commerce platforms can ensure their product search functionality remains available even during regional disruptions, while enterprises running log analytics can maintain continuous visibility into their operational data. Multi-region failover for Amazon OpenSearch Service now supports the AWS GovCloud (US-East) and AWS GovCloud (US-West) pair, in addition to supported commercial AWS Region pairs. To learn more about multi-region failover and how to configure it for your OpenSearch Service domains, visit the Amazon OpenSearch Service product page and consult the technical documentation . For information about AWS Region availability, see the AWS Regional Services List .",
+      "summary": "Le basculement multi-région d'Amazon OpenSearch Service est désormais disponible dans AWS GovCloud (US), améliorant la continuité des services critiques.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "aws-opensearch-ha"
+    },
+    {
+      "id": "fefac20a853d",
+      "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing , and context sharing with firewalls , VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster. Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connection through Transit Gateway and your firewall meant stitching together NAT rules, policy tables, and firewall logs, which could take hours and put business continuity at risk. With 1:1 NAT, you can now see the NAT addresses for each flow, next to the original addresses, so you can trace translated traffic back to its source. With policy-based routing, you can see how many packets were dropped because no policy rule matched, so you can find traffic your policies don't cover. With context sharing, you can see the encoded source context, such as subnet and security groups, so your firewall vendor or AWS Support can verify what the firewall received. This makes it faster to troubleshoot overlapping networks, routing policies, and firewall decisions. To get started, create a flow log for your transit gateway or attachment and add the new fields to the log format. Logs go to the same destinations as before: Amazon CloudWatch Logs, Amazon S3, or Amazon Data Firehose. The new fields are available at no additional charge in all AWS Commercial, AWS GovCloud (US), and China Regions. Standard VPC Flow Logs charges for delivery and storage still apply. For more information, visit Amazon VPC Flow Logs .",
+      "summary": "VPC Flow Logs ajoute 4 champs pour tracer NAT, routage et contexte firewall dans Transit Gateway, simplifiant le dépannage des réseaux.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "aws-reseau"
+    },
+    {
+      "id": "77fc2062d722",
+      "title": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Amazon Relational Database Service (Amazon RDS) is now available in AWS Local Zones in Istanbul and Hanoi. Amazon RDS in AWS Local Zones helps you run managed databases close to your end users and meet data residency requirements, using the same AWS APIs and tools as AWS Regions. Instances, automated backups, and snapshots remain within the Local Zone. Amazon RDS in AWS Local Zones supports Single-AZ deployments of Amazon RDS for PostgreSQL, MySQL, Oracle (Bring Your Own License), and SQL Server (Bring Your Own License and License Included). Supported capabilities include gp3 and io1 storage with storage autoscaling, read replicas within the same Local Zone, automated backups, and encryption at rest with AWS Key Management Service (AWS KMS). Available instance classes vary by Local Zone. To get started, enable AWS Local Zones from the Local Zones tab in the AWS Global View console, or by using the ModifyAvailabilityZoneGroup API. Then create a DB instance in a Local Zone subnet from the Amazon RDS console . For pricing information, visit the Amazon RDS pricing page , and to learn more, visit the Amazon RDS User Guide .",
+      "summary": "Amazon RDS est désormais disponible dans les zones locales d'Istanbul et Hanoï, permettant des bases de données gérées plus proches des utilisateurs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "aws-local-zones"
+    },
+    {
+      "id": "0c572722c665",
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-15T06:54:54.000Z",
+      "excerpt": "",
+      "summary": "Les scientifiques ne parviennent pas à reproduire le son unique des violons Stradivarius, malgré des siècles d'études.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "acoustique-recherche"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry annonce plusieurs versions nightly (v0.168.0) pour le Collector, le superviseur OpAMP et le builder, avec des mises à jour non stabilisées. Le processeur Transform atteint la version stable v1, garantissant compatibilité et stabilité pour les traces, métriques et logs. AWS améliore l'observabilité de FSx for Lustre avec de nouvelles métriques CloudWatch pour les exports/imports automatiques.",
+      "topArticles": [
+        "a9d61c108b05",
+        "fefac20a853d",
+        "5e34176db4af",
+        "12fa0d16f415",
+        "b8d9589bdd04"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs vulnérabilités critiques sont signalées : une faille zero-day iOS publiée après l'absence de réponse d'Apple, et des vulnérabilités dans Blacklight exposant des données sensibles. AWS Private CA améliore la sécurité avec une émission synchrone de certificats et des taux de requêtes plus élevés.",
+      "topArticles": [
+        "f5e94a339d7a",
+        "91801c98cda6",
+        "dd4f3b58134a",
+        "85181a69000c"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "AWS HealthOmics permet désormais d'accéder directement à des buckets S3 en Requester Pays, évitant les copies locales. Amazon Connect introduit des APIs pour gérer les congés des agents et des évaluations automatiques dans de nouvelles régions. Amazon Bedrock étend son support à Claude Haiku 5.5 en Inde via des inférences inter-régions.",
+      "topArticles": [
+        "8c40a66f0744",
+        "dd85f3c746e0",
+        "3b011473c69b",
+        "8ed2965f3031"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "Les SDKs Anthropic et OpenAI gonflent les binaires Go de 75 Mo, impactant la taille des déploiements. Fibmalloc, un nouvel allocateur mémoire généraliste, promet des performances supérieures. ZRuby implémente Ruby en Zig pour des performances et une sécurité accrues.",
+      "topArticles": [
+        "c469347ed234",
+        "9a048984816e",
+        "ee80c8b267d0",
+        "fb3a44555b3f"
+      ]
+    },
+    {
+      "id": "ccaas-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "Amazon Connect propose désormais des APIs pour gérer les demandes de congés des agents et des évaluations automatiques dans de nouvelles régions. Amazon Connect Customer diffuse les événements de congés agents via EventBridge pour synchroniser les systèmes RH.",
+      "topArticles": [
+        "a853f5fd74a6",
+        "c8da712b552e",
+        "3bd50ddc6d2c"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "opentelemetry-ecosystem",
+      "label": "Écosystème OpenTelemetry",
+      "trend": "L'écosystème OpenTelemetry accélère avec plusieurs releases nightly majeures (v0.168.0) pour le Collector, son superviseur OpAMP et son builder. Le processeur Transform atteint la version stable v1, renforçant la stabilité pour les traces, métriques et logs. Ces évolutions visent à améliorer la collecte et le traitement des données observabilité dans des environnements non stabilisés.",
+      "topArticles": [
+        "a9d61c108b05",
+        "12fa0d16f415",
+        "9a75cfdeab41",
+        "2c15c4d6bcb9"
+      ]
+    },
+    {
+      "id": "aws-contact-center",
+      "label": "AWS Contact Center et gestion des agents",
+      "trend": "AWS Connect étend ses capacités avec des APIs pour gérer automatiquement les congés et évaluations des agents, ainsi qu'un flux d'événements pour synchroniser les systèmes RH. Ces fonctionnalités visent à optimiser l'expérience client et la gestion des ressources humaines dans les centres d'appels cloud.",
+      "topArticles": [
+        "a853f5fd74a6",
+        "c8da712b552e",
+        "3bd50ddc6d2c"
+      ]
+    },
+    {
+      "id": "ia-compression",
+      "label": "IA et compression de données",
+      "trend": "Les modèles de langage (LLM) révolutionnent la compression sans perte de données, réduisant significativement les temps de traitement et les ressources nécessaires. Cette avancée pourrait impacter les stratégies de stockage et de transmission des logs et métriques dans les infrastructures SRE.",
+      "topArticles": [
+        "467051d5f6b2"
+      ]
+    },
+    {
+      "id": "aws-storage-observability",
+      "label": "Observabilité du stockage AWS",
+      "trend": "AWS FSx for Lustre améliore son observabilité avec de nouvelles métriques CloudWatch pour surveiller les exports/imports automatiques, tandis que VPC Flow Logs ajoute des champs pour tracer le NAT, le routage et le contexte firewall dans Transit Gateway. Ces mises à jour renforcent la visibilité sur les opérations de stockage et réseau.",
+      "topArticles": [
+        "b8d9589bdd04"
+      ]
+    },
+    {
+      "id": "aws-services-eol",
+      "label": "Fin de support des services AWS",
+      "trend": "AWS annonce la fin de support pour plusieurs services, dont Snowflake sur Firehose et AWS Data Exchange, entre 2027 et 2028. Les équipes SRE doivent anticiper ces migrations pour éviter des interruptions de service et adapter leurs architectures.",
+      "topArticles": [
+        "c14944acc64b"
+      ]
+    },
+    {
+      "id": "securite-vulnerabilites",
+      "label": "Sécurité et vulnérabilités critiques",
+      "trend": "Plusieurs vulnérabilités critiques émergent aujourd'hui : Blacklight expose des données sensibles, un zero-day iOS est publié après l'absence de réponse d'Apple, et Health100 modifie sa politique de confidentialité des dossiers médicaux. Ces failles nécessitent une attention immédiate pour les équipes en charge de la sécurité des infrastructures.",
+      "topArticles": [
+        "91801c98cda6"
+      ]
+    },
+    {
+      "id": "performance-binaires",
+      "label": "Performance des binaires et optimisation",
+      "trend": "Les SDKs Anthropic et OpenAI gonflent les binaires Go de 75 Mo, impactant la taille des déploiements. Par ailleurs, Fibmalloc, un nouvel allocateur mémoire généraliste, promet des performances supérieures aux solutions existantes. Ces évolutions influencent directement l'efficacité des infrastructures SRE.",
+      "topArticles": [
+        "c469347ed234"
+      ]
+    },
+    {
+      "id": "gpu-compatibilite",
+      "label": "Compatibilité GPU et calcul haute performance",
+      "trend": "AMDA permet d'exécuter des binaires CUDA sur des GPU AMD sans ROCm, en pur Rust et en 10 Mo. ZRuby implémente Ruby en Zig pour des performances accrues, tandis que des outils comme Sprites 2 (Fly.io) optimisent les applications serverless légères. Ces innovations élargissent les options matérielles et logicielles pour le HPC et le calcul distribué.",
+      "topArticles": [
+        "45b3c68fe986"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 44,
+    "promptTokens": 17934,
+    "completionTokens": 6071,
+    "estimatedCostEur": 0.006651048000000001
+  }
+}
