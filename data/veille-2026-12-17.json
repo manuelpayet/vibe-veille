@@ -1,0 +1,866 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T14:11:02.131Z",
+  "window": {
+    "from": "2026-12-16T14:11:02.131Z",
+    "to": "2026-12-17T14:11:02.131Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 21
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 1
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 10
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 1
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 3
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "86c522757f4d",
+      "title": "Christianity as an Alignment Technology",
+      "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T13:50:11.000Z",
+      "excerpt": "",
+      "summary": "L'article explore comment le christianisme a structuré des sociétés par des normes communes, influençant les systèmes d'alignement.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "alignement-systemes"
+    },
+    {
+      "id": "8684aa9bf63b",
+      "title": "Thailand to charge $13 entry fee",
+      "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T13:44:38.000Z",
+      "excerpt": "",
+      "summary": "La Thaïlande impose une taxe d'entrée de 110 $ pour les touristes étrangers à partir de 2025.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "politiques-tech-geopolitique"
+    },
+    {
+      "id": "217791cf496e",
+      "title": "v1.13.12",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.12",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-17T13:18:10.000Z",
+      "excerpt": "1.13.12",
+      "summary": "OpenTofu v1.13.12 corrige des bugs critiques, améliorant stabilité et compatibilité.",
+      "theme": "iac-opentofu",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "447b40a6764b",
+      "title": "v1.12.14",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.14",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-17T13:17:56.000Z",
+      "excerpt": "1.12.14",
+      "summary": "OpenTofu v1.12.14 corrige des bugs critiques de sécurité et améliore la stabilité des déploiements.",
+      "theme": "iac-opentofu",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "1a351fceffac",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T11:25:20.000Z",
+      "excerpt": "",
+      "summary": "TikTok écope d'une amende record de 2 milliards d'euros en Europe pour son design addictif.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "regulations-tech-legal"
+    },
+    {
+      "id": "f8626c9fae46",
+      "title": "v3.8.3",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.3",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-17T10:08:06.000Z",
+      "excerpt": "Prepare release v3.8.3",
+      "summary": "Traefik v3.8.3 corrige des bugs critiques, améliorant stabilité et sécurité des reverse proxys.",
+      "theme": "helm-traefik",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "bec7aa4f8b3a",
+      "title": "v3.7.23",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.7.23",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-17T09:28:06.000Z",
+      "excerpt": "Prepare release v3.7.23",
+      "summary": "Traefik v3.7.23 corrige des bugs critiques et améliore la stabilité du reverse proxy.",
+      "theme": "helm-traefik",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "c9813065f521",
+      "title": "v2.11.67",
+      "url": "https://github.com/traefik/traefik/releases/tag/v2.11.67",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-17T08:54:06.000Z",
+      "excerpt": "Prepare release v2.11.67",
+      "summary": "Traefik v2.11.67 corrige des bugs critiques et améliore la stabilité du reverse proxy.",
+      "theme": "helm-traefik",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "db04aa5987f6",
+      "title": "The case of the bug that caused network cards to catch fire",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T08:25:49.000Z",
+      "excerpt": "",
+      "summary": "Un bug a provoqué l'incendie de cartes réseau, impactant des infrastructures critiques.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "securite-infrastructures-critiques"
+    },
+    {
+      "id": "4bcd90ac4a32",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612170210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612170210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-17T02:10:43.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly v0.168.0 de l'OpAMP Supervisor pour le Collector OpenTelemetry.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-telemetrie"
+    },
+    {
+      "id": "2a35dcb79d51",
+      "title": "cmd/builder/v0.168.0-nightly.202612170210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612170210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-17T02:10:43.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour main.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "observabilite-telemetrie"
+    },
+    {
+      "id": "00d57561cded",
+      "title": "v0.168.0-nightly.202612170210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612170210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-17T02:10:31.000Z",
+      "excerpt": "v0.168.0-nightly.202612170210: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-telemetrie"
+    },
+    {
+      "id": "296a8e4acdad",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T01:49:38.000Z",
+      "excerpt": "",
+      "summary": "Une femme enterrée en France il y a 23 000 ans portait de l'ADN sibérien, révélant des contacts lointains à l'âge glaciaire.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "archaeologie-donnees-tech"
+    },
+    {
+      "id": "dcbe77c527a1",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T01:12:08.000Z",
+      "excerpt": "",
+      "summary": "PgBouncer 1.26.2 corrige 10 vulnérabilités, dont une permettant une connexion avec le mot de passe 'MD5'.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "securite-bases-donnees"
+    },
+    {
+      "id": "b5bd8a025f35",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T00:04:32.000Z",
+      "excerpt": "https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap",
+      "summary": "Une faille d'escalade de privilèges affecte tous les noyaux Linux depuis la version 4.20.",
+      "theme": "securite-supply-chain",
+      "score": 99,
+      "dynamicTheme": "securite-systemes-linux"
+    },
+    {
+      "id": "b13d8df25deb",
+      "title": "A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu",
+      "url": "https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Hi, Spring and PaaS fans! Why the future of software coordination matters now: join AWS' James Ward and myself as we talk to Tanzu Distinguished Engineer Ben Hale and hear how Tanzu is evolving around agent runtimes, MCP server bindings, and OAuth-protected access so agents can work at scale. Learn why domain-specific agents, not a single “god agent,” may be the practical path forward, and how tools like Buzz are turning agents into real coworkers inside collaborative workflows. With fresh insights from AgentCon in San Jose and a major 11.0 Tanzu Platform release just out, this is a conversation about what’s actually becoming possible. Watch, read, or listen now. This episode was recorded at the amazing AGNTcon 2026 in San Jose, California! #cloudfoundry #tanzu #paas #spring #agentic #ai",
+      "summary": "Tanzu évolue avec des agents spécialisés et OAuth pour une coordination logicielle à grande échelle, via sa version 11.0.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "orchestration-cloud-native"
+    },
+    {
+      "id": "a21515954501",
+      "title": "The X-Forwarded-* vs Forwarded Header Conundrum",
+      "url": "https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Proxies use \"forwarded\"-type headers to indicate where the request came from. There are two alternatives they could use. X-Forwarded-* headers is the original choice and a de facto convention. In 2014, RFC 7239 added the standard Forwarded header. Spring MVC, WebFlux, and servers like Jetty and Reactor Netty support both types of headers. Applications can choose to use forwarded headers through the server or through the web framework. A key security concern with forwarded headers is they must be set only by trusted proxies, never accepted from the outside. Earlier this year we received a report from Lauri Koskela. He did a broad investigation of how proxies, servers, and frameworks handle forwarded headers, and found that despite the long existence of a standard, most reverse proxies, CDNs, and middleware servers ignore it, and manage only X-Forwarded-* headers. Our documentation has always stated that a proxy at the edge of trust must remove all forwarded headers that come from the outside. If not done, a client could send its own Forwarded header and manipulate scheme, host, and port information. While it is trivial to create a proxy rule to remove a header, it puts the burden on admins to do that. As a result of the report we have adjusted the way we process forwarded headers in Spring Framework and in Spring Boot with safer defaults in mind. We would like to thank Lauri for his investigation and for bringing this to our attention. He has published his findings across the wider ecosystem in Forwarded Without Question . In this blog post I'll focus specifically on the changes in the Spring Framework and in Spring Boot. Spring Framework ForwardedHeaderFilter (Spring MVC) and ForwardedHeaderTransformer (WebFlux) now support choosing which forwarded header alternative to use through a new constructor with a boolean argument. ForwardedHeaderFilter filter = new ForwardedHeaderFilter(true); // RFC-7239 \"Forwarded\" header The new constructor ensures that only the chosen ",
+      "summary": "Spring adopte des règles plus strictes pour les en-têtes Forwarded/X-Forwarded-* afin d'éviter les manipulations malveillantes des requêtes.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "securite-reseaux-applications"
+    },
+    {
+      "id": "d5dbfaab5b7a",
+      "title": "Spring Tools for coding agents: Ten things to ask your agent",
+      "url": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "excerpt": "The recently released Spring Tools 5.5 includes a significantly improved plugin for coding agents like Claude Code, Codex, GitHub Copilot CLI, and Open Code 2. Most of this work got contributed by Patrick Baumgartner (42talents), who is a Java Champion and contributes to the Spring Tools agent plugin. In this blog post, he gives us some insights into how this works and how this can be useful in your daily work using Spring with the coding agent of your choice. A coding agent can read every Java file in a project and still miss how Spring wires the application. Where can Spring inject this bean? Which method handles the request? Will that property bind? Spring Tools 5.5 brings those answers to Claude Code, GitHub Copilot CLI, Codex, and OpenCode 2 through the vastly improved and enhanced Spring Tools agent plugin. The agent sees files, Spring Tools sees an application Spring Tools began exposing application information from a Spring perspective to coding agents in December 2025 through an MCP server embedded in the IDE . The experimental Claude Code plugin arrived in Spring Tools 5.2 . With Spring Tools 5.4 , an agent could also show the project’s logical structure in the conversation. With Spring Tools 5.5, GitHub Copilot CLI and Codex join Claude Code as plugin hosts. OpenCode 2 uses the same local language server, skills and fix playbooks after manual setup. The implementation is in the cross-host support change . The original integration required an open IDE project. The agent used HTTP to connect to the MCP server inside the Spring Tools language server. The standalone plugin works from a terminal with the IDE closed. The agent starts a Spring Boot language server process and talks to it over standard input and output using the Model Context Protocol (MCP). The server resolves the Maven or Gradle classpath and indexes class and annotation metadata with Jandex. That lets it show the agent beans and mappings from source and the build classpath before startup. A di",
+      "summary": "Spring Tools 5.5 améliore son plugin agent pour aider les IA à comprendre la structure et le wiring Spring des projets Java.",
+      "theme": "java-jvm",
+      "score": 65,
+      "dynamicTheme": "outils-devops-ia"
+    },
+    {
+      "id": "f07d6205f409",
+      "title": "Episode 78 “AI Transformation Strategies” [I/O]",
+      "url": "https://inside.java/podcast/78/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "excerpt": "A discussion of Java's expanding support for AI workloads, from current strengths to future capabilities",
+      "summary": "Java renforce son support pour les charges de travail IA, avec des évolutions futures à venir.",
+      "theme": "java-jvm",
+      "score": 60,
+      "dynamicTheme": "evolutions-langages-plateformes"
+    },
+    {
+      "id": "7ae2946bb0aa",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T23:02:25.000Z",
+      "excerpt": "Hi HN. I&#x27;m 80. Over a long life I&#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#x27;s lineage. I&#x27;m not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you. The replies are imagined by AI from each person&#x27;s real teachings and way of speaking. They&#x27;re not quotes, and the site says so. I think of it as an invitation to go and read the real words. Under the hood it&#x27;s one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It&#x27;s free; I cover the AI costs as a gift. The few people I&#x27;ve shown it to have found it fun, and sometimes moving. I&#x27;d love to hear what you&#x27;d ask it, who&#x27;s missing from the table, and where it falls short.",
+      "summary": "Un octogénaire crée un outil IA simulant des dialogues philosophiques entre 79 figures historiques pour explorer des questions existentielles.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovations-ia-humain"
+    },
+    {
+      "id": "d2c7303c64f6",
+      "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "excerpt": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long. CODA enables the day-to-day work after setup, like monitoring, security, patching and incident response, across every account a provider manages. A service provider requests access to an account, an organizational unit, or a whole organization, and the customer reviews every permission and the end date on one page. CODA then deploys the IAM roles. Each engineer and agent receives short-lived credentials tied to its own identity, through the CODA console or API. The service provider and the customer can each see who accessed what and when, and the customer's AWS CloudTrail records the provider, the delegation, and the person or agent for each session. Customers can revoke access from their own console at any time. CODA is an opt-in service and is available at no additional charge with Business Support+, Enterprise Support, Unified Operations, or Partner-Led Support. To use CODA, contact AWS Support. CODA is available in all commercial AWS Regions except opt-in Regions. Learn more about Cross Organization Delegation Access in the user guide . Get started here .",
+      "summary": "AWS IAM propose CODA pour déléguer et gérer l'accès multi-comptes clients via une approbation centralisée et des rôles temporaires.",
+      "theme": "ccaas-aws-connect",
+      "score": 85,
+      "dynamicTheme": "securite-identite-cloud"
+    },
+    {
+      "id": "c9db9385ff1f",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T22:05:48.000Z",
+      "excerpt": "",
+      "summary": "Windscribe quitte le Canada pour éviter les lois locales sur la surveillance et la confidentialité des données.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "vie-privee-regulations"
+    },
+    {
+      "id": "b03152022e88",
+      "title": "Amazon Aurora DSQL now supports savepoints",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T21:55:00.000Z",
+      "excerpt": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once. Savepoints are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see SAVEPOINT , RELEASE SAVEPOINT , and ROLLBACK TO SAVEPOINT in the Aurora DSQL User Guide.",
+      "summary": "Aurora DSQL supporte désormais les savepoints PostgreSQL pour annuler partiellement une transaction sans tout recommencer.",
+      "theme": "java-jvm",
+      "score": 60,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "a71bd5054116",
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T20:31:53.000Z",
+      "excerpt": "",
+      "summary": "Muse Ember 1.1 améliore les modèles d'IA avec une meilleure efficacité et précision pour les développeurs.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-generative-dev"
+    },
+    {
+      "id": "05865f2fd7b5",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T20:07:25.000Z",
+      "excerpt": "",
+      "summary": "Google lance Gemini Live 1 et Duplex 1 pour des conversations vocales en temps réel et des interactions automatisées.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovations-ia-conversationnelle"
+    },
+    {
+      "id": "5f3d43427512",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T19:58:25.000Z",
+      "excerpt": "",
+      "summary": "OwnYourPhone propose des outils pour reprendre le contrôle de son smartphone et éviter la dépendance aux écosystèmes propriétaires.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "alternatives-ecosystemes-proprietaires"
+    },
+    {
+      "id": "f92ec4696ce4",
+      "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T19:58:00.000Z",
+      "excerpt": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs. Amazon FSx for OpenZFS provides fully managed, cost-effective, shared file storage powered by the popular OpenZFS file system. Volumes let you isolate data on a file system with their own storage quotas, compression, and NFS export settings. User and group quotas limit how much storage each user or group can consume on a volume. Previously, each file system supported up to 100 volumes and each volume supported up to 100 user and group quotas. Starting today, you can create up to 1,600 volumes per file system, depending on its throughput capacity, and you can create up to 2,000 user and group quotas in a volume. The higher limits are available on new and existing FSx for OpenZFS file systems that use the SSD storage class, in all AWS Regions where FSx for OpenZFS is available. To learn more, see Service quotas in the Amazon FSx for OpenZFS User Guide .",
+      "summary": "Amazon FSx pour OpenZFS supporte désormais 16x plus de volumes et 20x plus de quotas utilisateurs par volume, optimisant stockage et coûts.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "stockage-cloud-performance"
+    },
+    {
+      "id": "a495c873ee90",
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T19:56:01.000Z",
+      "excerpt": "",
+      "summary": "PHP annonce une mise à jour de sécurité critique en 2026, impactant la stabilité des applications web.",
+      "theme": "java-jvm",
+      "score": 80,
+      "dynamicTheme": "securite-langages-web"
+    },
+    {
+      "id": "b3f891b7a46d",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T19:19:40.000Z",
+      "excerpt": "",
+      "summary": "Une faille dans iOS permet à une appli de contourner l'autorisation caméra via Tapping Don't Allow.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "securite-mobilite"
+    },
+    {
+      "id": "59225a32105f",
+      "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "excerpt": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted. When WorkSpaces network optimization is enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way. This will help in reducing lag and stuttering for users connecting across long distances. Along the way, traffic may be routed through other AWS Regions closer to users, including commercial and opt-in Regions that the customer hasn't affirmatively selected. In those Regions, it is processed in memory and no session content is stored. The feature is off by default. Administrators can turn it on for each stack in the streaming experience settings. WorkSpaces network optimization is available in all commercial AWS Regions where WorkSpaces Applications is supported. To get started, open the WorkSpaces Applications console and enable WorkSpaces network optimization in your stack's streaming experience settings. To learn more, visit the Amazon WorkSpaces Applications documentation .",
+      "summary": "Amazon WorkSpaces Applications optimise le réseau pour réduire la latence et les saccades des utilisateurs éloignés via le réseau AWS global.",
+      "theme": "java-jvm",
+      "score": 65,
+      "dynamicTheme": "optimisation-reseaux-cloud"
+    },
+    {
+      "id": "9d4497b24d3e",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T18:58:40.000Z",
+      "excerpt": "",
+      "summary": "Anna's Archive, miroir de Z-Library, ferme après une pression légale, privant l'accès à des millions de livres.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "acces-contenu-legal"
+    },
+    {
+      "id": "0dca4f8a1bee",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T18:45:47.000Z",
+      "excerpt": "",
+      "summary": "Redis confirme une fuite de 8,4 Mo de sauvegardes de 26 clients, impactant la sécurité de leurs données.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-donnees-redis"
+    },
+    {
+      "id": "737d1b7893e7",
+      "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T17:58:00.000Z",
+      "excerpt": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements. M8a instances are built using the latest sixth generation AWS Nitro Cards and ideal for applications that benefit from high performance and high throughput such as financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, application development environments, and caching fleets. To get started, sign in to the AWS Management Console. Customers can purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information visit the Amazon EC2 M8a instance page .",
+      "summary": "AWS propose les instances EC2 M8a (AMD EPYC 5e génération) à Stockholm, offrant jusqu'à 30% de performance en plus et 19% de rapport qualité-prix amélioré par rapport aux M7a.",
+      "theme": "java-jvm",
+      "score": 60,
+      "dynamicTheme": "infrastructure-cloud-performance"
+    },
+    {
+      "id": "66b7f1125558",
+      "title": "Grafana Assistant&#39;s new built-in skills: reduce the context switching to better fit how you work",
+      "url": "https://grafana.com/blog/grafana-assistant-s-new-built-in-skills-reduce-the-context-switching-to-better-fit-how-you-work/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-16T17:27:43.000Z",
+      "excerpt": "Organizations use Grafana for a wide range of use cases today, which means the way you work in the platform depends on the questions you need to answer, the data sources you use, and the way your team works. As a result, what you find often shapes what you want to do next. You need an experience that adapts with you, which is why we&#039;re changing Grafana Assistant to help you make those decisions as you go, without having to choose a mode up front or explain the same context again. Earlier this year we wrote about how we&#039;re bringing our AI assistant to more of the places you work and improving how it supports your workflows . Now, as we continue to expand its capabilities, we&#039;re focused on making it easier to change tasks once you&#039;re there. To get there, we rebuilt the harness, which acts as the layer around the AI model that manages its tools, skills, and context. Assistant now brings in the capabilities as needed for specific tasks, and it keeps your earlier questions and results when you change focus. You can ask it to dig further, point it somewhere new, or come back to the work later without starting over. Change tasks without changing modes Assistant&#039;s dedicated Investigation, Dashboarding, Learn, k6 Script Authoring, and Knowledge Graph modes are being replaced with four distinct built-in skills . In addition, Investigations will work natively in Assistant without being a built-in skill. As separate modes, capabilities were isolated, and you had to pick the mode that best fit your task. Now Assistant loads the skills a task needs on its own, and it can use several of them together in the same conversation. As Grafana Labs Distinguished Engineer Cyril Tovena described in his post on progressive tool discovery , we&#039;ve improved how Assistant finds the tools it needs as it works. The new built-in skills apply the same idea to guidance, which follows the Agent Skills standard. You describe what you want in your own words, and Assistant ",
+      "summary": "Grafana Assistant intègre désormais des compétences dynamiques pour réduire les changements de contexte et fluidifier le travail sans mode prédéfini.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-telemetrie"
+    },
+    {
+      "id": "71982d53c67a",
+      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T17:13:00.000Z",
+      "excerpt": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration. This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Asia Pacific (Tokyo), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Europe (Frankfurt), and Europe (London). To learn more, refer to Data requests and OAuth implementation in the Connect Customer documentation. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website .",
+      "summary": "Amazon Connect Customer simplifie l'authentification OAuth 2.0 pour les requêtes de données dans l'agent CX, améliorant la sécurité des connexions aux systèmes métiers.",
+      "theme": "ccaas-aws-connect",
+      "score": 80,
+      "dynamicTheme": "securite-cloud-contact-center"
+    },
+    {
+      "id": "4ff3261f2311",
+      "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "excerpt": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposures (CVEs) in prior versions of MariaDB and to benefit from bug fixes, and performance improvements added by the MariaDB community. Learn more about the enhancements in RDS for MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4 in the Amazon RDS user guide and MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4 release notes. You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable automatic minor version upgrades and use the AWS Organizations Upgrade Rollout Policy to orchestrate upgrades across your instances in phases, validating on lower-priority environments before upgrading your most critical ones. You can perform minor version upgrades in-place or via snapshot restore. Learn more about performing version upgrades in the Amazon RDS User Guide . This release is supported in all AWS Regions where Amazon RDS for MariaDB is available. Amazon RDS for MariaDB makes it simple to set up, operate, and scale MariaDB deployments in the cloud. Create or update a fully managed Amazon RDS database in the Amazon RDS Management Console or by using the AWS Command Line Interface (AWS CLI).",
+      "summary": "Amazon RDS supporte désormais MariaDB 10.11.20, 11.4.14, 11.8.10 et 12.3.4 avec correctifs de sécurité et améliorations.",
+      "theme": "java-jvm",
+      "score": 65,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "e4a9a39d8f8e",
+      "title": "Amazon ElastiCache now supports Valkey 9.2",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "excerpt": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboards, ad-tech bidding, and real-time session stores. As these applications scale, teams often build logic around the cache to fill gaps in it, such as client code to match prefixes or merge search results, keyspace scans to track down an overloaded node, and scripts to keep simple updates safe. Valkey 9.2 moves more of that work into the engine, and does it with less memory. Valkey 9.2 introduces Path Hash, a new data type for exact path lookups, longest-prefix matching, and prefix traversal, with new Amazon CloudWatch metrics for its usage and latency. Server-side hot key detection with the HOTKEYS command finds the most accessed keys on each node without keyspace scans or an LFU eviction policy. Valkey Search 1.3 brings smarter ranking for RAG and agent memory with FT.HYBRID, which fuses text and vector rankings into one result, along with BM25 relevance scoring, full-text search in 12 languages, and cursors. New conditional commands, including DELEX and conditional EXEC, let you check a condition and act in one step instead of writing a Lua script. Valkey 9.2 also improves price-performance. It reduces memory overhead for large sorted sets and lowers search index memory with shared vector storage and FLOAT16 and BFLOAT16 vectors that reduce vector memory, so you can fit more data on the nodes you already run or move to smaller ones. These and more than 250 additional enhancements help you do more in the engine and more with the memory you already have. Valkey 9.2 is available for ElastiCache node-based clusters at no additional cost in commercial AWS Regions where ElastiCache is available. Valkey is the most permissive open source and vendor-neutral alternative to Redis and the recommended",
+      "summary": "Amazon ElastiCache intègre Valkey 9.2 avec nouvelles commandes, optimisations mémoire et recherche hybride pour applications temps réel.",
+      "theme": "java-jvm",
+      "score": 60,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "19bd5fb5ff6c",
+      "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T16:30:00.000Z",
+      "excerpt": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you. Previously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and restoring the copy. Now you pass KmsKeyId to RestoreDBInstanceFromDBSnapshot, RestoreDBInstanceToPointInTime, or CreateDBInstanceReadReplica to encrypt an unencrypted source or move an encrypted instance to a different KMS key. For minimal downtime, set TargetKmsKeyId in a blue/green deployment to build the green environment with the new key, then switch over. For cross-account DB snapshot restores, you previously had to copy the shared encrypted snapshot into the target account and then restore the copy. You can now restore it directly in the target account, which removes the copy step, its storage cost, and the leftover snapshot, and shortens total restore time. The snapshot must be a manual snapshot encrypted with a customer managed key, and the source account must grant you access to that key. These capabilities are available for all Amazon RDS database engines in all commercial AWS Regions and the AWS GovCloud (US) Regions. To get started, use the Amazon RDS console, AWS Command Line Interface (CLI), or AWS SDKs. To learn more, see Encrypting Amazon RDS resources and Restoring from a DB snapshot in the Amazon RDS User Guide.",
+      "summary": "Amazon RDS permet désormais de chiffrer des instances non chiffrées ou de changer de clé KMS lors de restaurations ou de réplicas, et de restaurer directement des snapshots chiffrés partagés entre comptes.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "9a9a7260b6df",
+      "title": "v1.38.0",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+      "source": "k8s-releases",
+      "sourceName": "Kubernetes (releases GitHub)",
+      "publishedAt": "2026-12-16T16:26:03.000Z",
+      "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
+      "summary": "Kubernetes v1.38.0 est publié avec des mises à jour et corrections dans le CHANGELOG.",
+      "theme": "kubernetes",
+      "score": 90,
+      "dynamicTheme": "orchestration-kubernetes"
+    },
+    {
+      "id": "a86a87e2bac1",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "excerpt": "",
+      "summary": "L'IA perturbe 50 ans de recherche sur la résolution efficace de problèmes en automatisant la détection des problèmes.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "impact-ia-recherche"
+    },
+    {
+      "id": "bc9e82c2ed0c",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "excerpt": "",
+      "summary": "Allstate subit des attaques automatisées quasi continues via des outils IA, impactant ses systèmes de sécurité.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "securite-automatisation-menaces"
+    },
+    {
+      "id": "1345cb6fc985",
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T16:00:10.000Z",
+      "excerpt": "",
+      "summary": "iOS 15+ cache des données système dans un dossier 'System Data' non accessible, gonflant l'espace utilisé sans explication claire.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "vie-privee-mobilite"
+    },
+    {
+      "id": "07fc61cf5d9f",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T15:19:06.000Z",
+      "excerpt": "",
+      "summary": "Opensky propose une alternative open-source à OpenAI Skydive pour l'analyse réseau en temps réel.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "alternatives-open-source"
+    },
+    {
+      "id": "c942c2da9749",
+      "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "excerpt": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, such as those that pull large container images or write heavily to bind mounts, the storage performance they need, and avoid paying for performance your workloads don't use. With configurable data volumes, you can tune storage for each capacity provider without changing the instance types you run. You choose an SSD volume type of gp2, gp3, io1, or io2. For gp3, io1, and io2, you can set provisioned IOPS, and for gp3, you can also set throughput. Amazon ECS then provisions every Managed Instance launched by that capacity provider with the data volume you defined. The data volume stores your container images, container writable layers, and bind mounts, and is separate from the root volume that Amazon ECS manages for platform components. Amazon ECS validates your configuration when you create or update the capacity provider, before any instance launches. Capacity providers that don't specify these configurations continue to use a gp3 volume as the default. To get started, use the AWS Management Console, AWS CLI, AWS SDKs, AWS CloudFormation, or AWS CDK to create or update an Amazon ECS Managed Instances capacity provider and set the volume type, IOPS, and throughput in its storage configuration. Standard Amazon EBS pricing applies to the volumes you configure. This capability is available in all AWS commercial and AWS GovCloud (US) Regions . To learn more, visit the Amazon ECS Managed Instances documentation .",
+      "summary": "Amazon ECS permet désormais de configurer type, IOPS et débit des volumes EBS pour ses instances managées, optimisant les performances et coûts de stockage.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "stockage-cloud-performance"
+    },
+    {
+      "id": "c89dfd47ced5",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-16T14:29:14.000Z",
+      "excerpt": "",
+      "summary": "Micron et Apple étendent leur partenariat pour produire des mémoires en Amérique, réduisant la dépendance aux chaînes d'approvisionnement asiatiques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "infrastructure-cloud-souverainete"
+    }
+  ],
+  "themes": [
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "Spring adopte des règles plus strictes pour les en-têtes Forwarded/X-Forwarded-* pour éviter les manipulations malveillantes. Amazon RDS supporte désormais MariaDB 10.11.20, 11.4.14, 11.8.10 et 12.3.4 avec correctifs de sécurité. PHP annonce une mise à jour de sécurité critique en 2026.",
+      "topArticles": [
+        "a495c873ee90",
+        "a21515954501",
+        "c942c2da9749",
+        "b13d8df25deb",
+        "f92ec4696ce4"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Les releases nightly du Collector OpenTelemetry (v0.168.0) et du builder sont publiées, mais restent non stabilisées. Grafana Assistant intègre des compétences dynamiques pour réduire les changements de contexte dans les workflows d'observabilité.",
+      "topArticles": [
+        "66b7f1125558",
+        "4bcd90ac4a32",
+        "2a35dcb79d51",
+        "00d57561cded"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Une faille critique d'escalade de privilèges affecte tous les noyaux Linux depuis la version 4.20. Redis confirme une fuite de 8,4 Mo de sauvegardes de 26 clients. PgBouncer 1.26.2 corrige 10 vulnérabilités, dont une permettant une connexion avec le mot de passe 'MD5'.",
+      "topArticles": [
+        "b5bd8a025f35",
+        "db04aa5987f6",
+        "0dca4f8a1bee",
+        "dcbe77c527a1"
+      ]
+    },
+    {
+      "id": "helm-traefik",
+      "label": "Helm / Traefik",
+      "trend": "Trois releases de Traefik sont publiées (v3.8.3, v3.7.23, v2.11.67) avec des corrections de bugs critiques et des améliorations de stabilité et sécurité pour les reverse proxys.",
+      "topArticles": [
+        "f8626c9fae46",
+        "bec7aa4f8b3a",
+        "c9813065f521"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "OpenTofu publie deux releases (v1.13.12 et v1.12.14) corrigeant des bugs critiques et améliorant la stabilité et la compatibilité. Aucune annonce de breaking changes majeurs n'est signalée.",
+      "topArticles": [
+        "447b40a6764b",
+        "217791cf496e"
+      ]
+    },
+    {
+      "id": "ccaas-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "AWS IAM propose CODA pour déléguer et gérer l'accès multi-comptes clients via une approbation centralisée et des rôles temporaires. Amazon Connect Customer simplifie l'authentification OAuth 2.0 pour les requêtes de données dans l'agent CX.",
+      "topArticles": [
+        "d2c7303c64f6",
+        "71982d53c67a"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38.0 est publié avec des mises à jour et corrections dans le CHANGELOG. Aucune annonce majeure de breaking changes ou de dépréciations critiques n'est signalée pour cette release.",
+      "topArticles": [
+        "9a9a7260b6df"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Mises à jour critiques et correctifs",
+      "trend": "Plusieurs projets majeurs publient des versions correctives aujourd'hui, avec des impacts significatifs sur la stabilité et la sécurité des infrastructures. Les correctifs concernent des bugs critiques, des vulnérabilités de sécurité et des améliorations de compatibilité, soulignant l'importance de maintenir les systèmes à jour.",
+      "topArticles": [
+        "447b40a6764b",
+        "217791cf496e",
+        "f8626c9fae46",
+        "bec7aa4f8b3a",
+        "c9813065f521"
+      ]
+    },
+    {
+      "id": "bases-donnees-cloud",
+      "label": "Bases de données et stockage cloud",
+      "trend": "Plusieurs annonces majeures concernent les bases de données et le stockage cloud. Amazon RDS et ElastiCache introduisent des mises à jour de sécurité et des optimisations, tandis qu'Amazon FSx pour OpenZFS améliore significativement les capacités de stockage. Ces évolutions visent à renforcer la performance, la sécurité et la scalabilité des solutions cloud.",
+      "topArticles": [
+        "19bd5fb5ff6c",
+        "4ff3261f2311",
+        "b03152022e88",
+        "e4a9a39d8f8e"
+      ]
+    },
+    {
+      "id": "observabilite-telemetrie",
+      "label": "Observabilité et télémétrie",
+      "trend": "Les projets liés à l'observabilité et à la télémétrie évoluent rapidement. OpenTelemetry Collector et ses outils associés (OpAMP Supervisor, builder) publient des versions nightly, tandis que Grafana Assistant intègre de nouvelles compétences pour réduire les changements de contexte. Ces mises à jour visent à améliorer la collecte et l'analyse des données en temps réel.",
+      "topArticles": [
+        "66b7f1125558",
+        "4bcd90ac4a32",
+        "2a35dcb79d51",
+        "00d57561cded"
+      ]
+    },
+    {
+      "id": "securite-infrastructures-critiques",
+      "label": "Sécurité des infrastructures critiques",
+      "trend": "Un incident majeur révèle qu'un bug a provoqué l'incendie de cartes réseau, impactant des infrastructures critiques. Parallèlement, Redis confirme une fuite de données affectant 26 clients, et une faille d'escalade de privilèges touche tous les noyaux Linux depuis la version 4.20. Ces événements soulignent la vulnérabilité des systèmes critiques face aux bugs et aux cyberattaques.",
+      "topArticles": [
+        "db04aa5987f6"
+      ]
+    },
+    {
+      "id": "securite-reseaux-applications",
+      "label": "Sécurité des réseaux et applications",
+      "trend": "Spring adopte des règles plus strictes pour les en-têtes Forwarded/X-Forwarded-* afin d'éviter les manipulations malveillantes des requêtes. Par ailleurs, PgBouncer corrige 10 vulnérabilités, dont une permettant une connexion avec le mot de passe 'MD5'. Ces évolutions visent à renforcer la sécurité des applications et des réseaux.",
+      "topArticles": [
+        "a21515954501"
+      ]
+    },
+    {
+      "id": "orchestration-cloud-native",
+      "label": "Orchestration et cloud-native",
+      "trend": "Kubernetes publie une nouvelle version (v1.38.0) avec des mises à jour et corrections. Tanzu évolue avec des agents spécialisés et OAuth pour une coordination logicielle à grande échelle. Ces annonces reflètent l'évolution continue des outils d'orchestration et de gestion des infrastructures cloud-native.",
+      "topArticles": [
+        "b13d8df25deb"
+      ]
+    },
+    {
+      "id": "securite-identite-cloud",
+      "label": "Sécurité de l'identité et du cloud",
+      "trend": "AWS IAM introduit CODA pour déléguer et gérer l'accès multi-comptes clients via une approbation centralisée et des rôles temporaires. Amazon Connect Customer simplifie l'authentification OAuth 2.0 pour les requêtes de données. Ces évolutions visent à renforcer la sécurité et la gestion des identités dans les environnements cloud.",
+      "topArticles": [
+        "d2c7303c64f6"
+      ]
+    },
+    {
+      "id": "alternatives-open-source",
+      "label": "Alternatives open source",
+      "trend": "Opensky propose une alternative open-source à OpenAI Skydive pour l'analyse réseau en temps réel. OwnYourPhone offre des outils pour reprendre le contrôle des smartphones et éviter les écosystèmes propriétaires. Ces initiatives reflètent une tendance croissante vers l'adoption de solutions open source pour réduire la dépendance aux acteurs dominants.",
+      "topArticles": [
+        "07fc61cf5d9f"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 47,
+    "promptTokens": 19478,
+    "completionTokens": 6900,
+    "estimatedCostEur": 0.007392752000000001
+  }
+}
