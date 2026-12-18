@@ -1,0 +1,881 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T13:45:03.600Z",
+  "window": {
+    "from": "2026-12-17T13:45:03.600Z",
+    "to": "2026-12-18T13:45:03.600Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 22
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 1
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 13
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 1
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 1
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "134d9f0a2eec",
+      "title": "Show HN: I built a calendar where to-do list is part of the event",
+      "url": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T13:14:51.000Z",
+      "excerpt": "",
+      "summary": "Une appli calendrier intègre une liste de tâches directement dans les événements pour une gestion unifiée du temps.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "productivite-outils"
+    },
+    {
+      "id": "ebecb25a5259",
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T12:27:33.000Z",
+      "excerpt": "",
+      "summary": "Anna’s Archive, miroir de bibliothèques pirates, a fermé après des pressions juridiques et financières.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "reglementation-legal"
+    },
+    {
+      "id": "973ef3aef236",
+      "title": "Show HN: Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T12:24:05.000Z",
+      "excerpt": "",
+      "summary": "Les plateformes numériques se dégradent rapidement, privilégiant profits et contrôle aux dépens des utilisateurs et de la qualité.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "qualite-infrastructure"
+    },
+    {
+      "id": "80f0109b675d",
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T11:30:32.000Z",
+      "excerpt": "",
+      "summary": "L'Allemagne valide la conservation des adresses IP par les FAI, renforçant la traçabilité des utilisateurs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "vie-privee-reglementation"
+    },
+    {
+      "id": "9d9a1cfcdf89",
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "url": "https://www.fredrin.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T08:48:20.000Z",
+      "excerpt": "",
+      "summary": "Fredrin.com propose une usine logicielle multi-utilisateurs pour concevoir et déployer des applications en temps réel.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "devops-automatisation"
+    },
+    {
+      "id": "f8626c9fae46",
+      "title": "v3.8.3",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.3",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-18T08:44:38.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-7vpc-68c2-vjw4 Advisory GHSA-h7j7-gm2j-mq6j Advisory GHSA-jh7r-pf92-7jp8 Bug fixes: [accesslogs] Add TLSCurve access log field ( #12714 @jacobsee ) [acme] Bump github.com/go-acme/lego/v5 to v5.10.0 ( #14510 @ldez ) [acme] Bump github.com/go-acme/lego/v5 to v5.10.1 ( #14519 @ldez ) [acme] Bump github.com/go-acme/lego/v5 to v5.10.3 ( #14537 @ldez ) [acme] Bump github.com/go-acme/lego/v5 to v5.10.3 ( #14549 @rtribotte ) [docker] Bump github.com/docker/cli to v29.10.2 ( #14514 @jnoordsij ) [k8s/gatewayapi] Support TLS options on Gateway listeners ( #14539 @rtribotte ) [logs, middleware, tcp] Change log level from ERROR to DEBUG for rejected IPs in TCP IPAllowList ( #13586 @craftydomops ) [metrics, otel] Use s unit for the OpenTelemetry last config reload success gauge ( #14545 @kpdagrt22 ) [middleware] Avoid per-token allocations when parsing Accept-Encoding ( #14414 @youkoulayley ) [middleware, k8s/ingress-nginx] Derive the ingress-nginx auth identity headers from the request ( #14367 @youkoulayley ) [tls, k8s/gatewayapi] Support TLS options on BackendTLSPolicy ( #14532 @rtribotte ) [tls, server, tcp] Apply the entryPoint readTimeout to the TLS handshake of TCP routers ( #14431 @rtribotte ) [webui] Bump webui dependencies ( #14518 @gndz07 ) Documentation: [tls] Test and document ML-DSA certificates with mutual TLS ( #14102 @Enucatl )",
+      "summary": "Traefik v3.8.3 corrige 3 CVE et ajoute des champs de logs TLS, des options TLS pour Gateway et BackendTLSPolicy.",
+      "theme": "helm-traefik",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "bec7aa4f8b3a",
+      "title": "v3.7.23",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.7.23",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-18T08:44:36.000Z",
+      "excerpt": "Important: Please read the migration guide . CVE fixed: Advisory GHSA-7vpc-68c2-vjw4 Advisory GHSA-h7j7-gm2j-mq6j Advisory GHSA-jh7r-pf92-7jp8 Bug fixes: [accesslogs] Add TLSCurve access log field ( #12714 @jacobsee ) [acme] Bump github.com/go-acme/lego/v5 to v5.10.3 ( #14537 @ldez ) [acme] Bump github.com/go-acme/lego/v5 to v5.10.3 ( #14549 @rtribotte ) [docker] Bump github.com/docker/cli to v29.10.2 ( #14514 @jnoordsij ) [middleware] Avoid per-token allocations when parsing Accept-Encoding ( #14414 @youkoulayley ) [middleware, k8s/ingress-nginx] Derive the ingress-nginx auth identity headers from the request ( #14367 @youkoulayley ) [tls, k8s/gatewayapi] Support TLS options on BackendTLSPolicy ( #14532 @rtribotte ) [tls, server, tcp] Apply the entryPoint readTimeout to the TLS handshake of TCP routers ( #14431 @rtribotte ) [webui] Bump webui dependencies ( #14518 @gndz07 ) Documentation: [tls] Test and document ML-DSA certificates with mutual TLS ( #14102 @Enucatl )",
+      "summary": "Traefik v3.7.23 corrige 3 CVE et ajoute des champs d'accès TLS, des options BackendTLSPolicy et des optimisations de middleware.",
+      "theme": "helm-traefik",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "c9813065f521",
+      "title": "v2.11.67",
+      "url": "https://github.com/traefik/traefik/releases/tag/v2.11.67",
+      "source": "traefik-releases",
+      "sourceName": "Traefik (releases GitHub)",
+      "publishedAt": "2026-12-18T08:44:35.000Z",
+      "excerpt": "CVE fixed: Advisory GHSA-7vpc-68c2-vjw4 Bug fixes: [acme] Bump github.com/go-acme/lego/v5 to v5.10.3 ( #14549 @rtribotte ) [docker] Bump github.com/docker/cli to v29.10.2 ( #14514 @jnoordsij ) [tls, server, tcp] Apply the entryPoint readTimeout to the TLS handshake of TCP routers ( #14431 @rtribotte )",
+      "summary": "Traefik v2.11.67 corrige une CVE et met à jour des dépendances comme lego et Docker CLI.",
+      "theme": "helm-traefik",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "d7ed07e784d4",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "excerpt": "",
+      "summary": "Les benchmarks IA sont souvent biaisés ou trompeurs, faussant l'évaluation réelle des modèles.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "benchmarking-ia"
+    },
+    {
+      "id": "df185622f887",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T05:40:48.000Z",
+      "excerpt": "",
+      "summary": "NoModem permet d'utiliser le LTE sur un ESP32-S3 à 5$ sans puce modem ni carte SIM.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "hardware-embarque"
+    },
+    {
+      "id": "75dcf071e3ca",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T05:30:04.000Z",
+      "excerpt": "",
+      "summary": "Divemakeup propose une alternative open-source en Go à OpenAI Skydive, légère (~30 Mo).",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "alternatives-open-source"
+    },
+    {
+      "id": "33c883f1b4af",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T04:55:30.000Z",
+      "excerpt": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125 - Sept 2024 (372 comments)",
+      "summary": "Meet.hn permet de rencontrer localement la communauté Hacker News pour des échanges techniques et networking.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "communaute-tech"
+    },
+    {
+      "id": "5d8c901f0c34",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T04:32:10.000Z",
+      "excerpt": "",
+      "summary": "Relic-Y2K est un modèle IA entraîné sur des données antérieures à 1999, limitant ses connaissances aux technologies de l'époque.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-historique"
+    },
+    {
+      "id": "0072a5bf7357",
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T03:26:32.000Z",
+      "excerpt": "",
+      "summary": "Un développeur crée son premier projet matériel à Shenzhen, accélérant l'innovation hardware grâce à l'écosystème local.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "innovation-hardware"
+    },
+    {
+      "id": "642e1f0eb1ec",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T02:53:49.000Z",
+      "excerpt": "",
+      "summary": "Signal valide formellement la sécurité de son code machine, réduisant les risques de vulnérabilités critiques.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-validation"
+    },
+    {
+      "id": "2f65b8932453",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T02:14:33.000Z",
+      "excerpt": "",
+      "summary": "Les compilateurs GCC, Clang et Rust trient les chaînes de caractères en O(n²), ralentissant les opérations de tri.",
+      "theme": "java-jvm",
+      "score": 85,
+      "dynamicTheme": "performance-compilation"
+    },
+    {
+      "id": "d785b9ac0c21",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612180209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612180209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-18T02:10:09.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly v0.168.0 du superviseur OpAMP pour le Collector OpenTelemetry.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "7b73439ff476",
+      "title": "cmd/builder/v0.168.0-nightly.202612180209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612180209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-18T02:10:09.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec des binaires disponibles pour la branche principale.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "762a67e6fdc4",
+      "title": "v0.168.0-nightly.202612180209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612180209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-18T02:09:55.000Z",
+      "excerpt": "v0.168.0-nightly.202612180209: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour mineures et corrections de bugs.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "5c1623f0b86d",
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T00:33:39.000Z",
+      "excerpt": "",
+      "summary": "Un outil de suivi des vulnérabilités mathématiques critiques dans les algorithmes et logiciels est désormais disponible.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-algorithmes"
+    },
+    {
+      "id": "9920a4e1c7b4",
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "source": "spring-blog",
+      "sourceName": "Spring Blog",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "excerpt": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central! 2.1.1: Release notes | Upgrade notes | Reference documentation 2.0.4: Release notes | Upgrade notes | Reference documentation 2.1.1 is the first maintenance release of Spring AI 2.1 , and 2.0.4 continues the 2.0.x line. 2.1.1 is built on Spring Boot 4.2.1 and 2.0.4 on Spring Boot 4.1.4. Both fix three CVEs. CVEs fixed in these releases CVE-2026-59490 - Missing session idle timeout and limit configuration in Spring AI MCP server Streamable HTTP starters CVE-2026-59491 - ParagraphPdfDocumentReader is vulnerable to a denial of service when processing untrusted PDF input CVE-2026-59493 - Spring AI WebMVC MCP transport permits remote heap exhaustion through an unbounded request body Before you upgrade Most applications can upgrade by changing the version, but check the following changes. The upgrade notes have the details. The default OpenAI models changed in both lines. OpenAI retired gpt-5-mini on December 11, 2026, and shut down gpt-image-1-mini on December 1, 2026, so requests that relied on the old defaults fail. The default chat model is now gpt-5.4-mini ( #7598 ), and the default image model is gpt-image-2.6-flare ( #7603 ). Set the model explicitly if you depend on a specific one. RedisVectorStore.searchByText escapes filter values in both lines. A value in a field == 'value' filter expression is now always matched literally. Remove any manual escaping from such values, or they no longer match. 2.1.1 uses version 2.x of the Google GenAI Java SDK ( #7514 ). The clients that Spring AI builds for the Gemini Developer API keep using the v1beta API, but a Client that you build yourself now defaults to v1 , which rejects function calling and the preview models. The upgrade notes show how to set the API version. In 2.1.1, the String constructors of MarkdownDocumentReader read a single resource",
+      "summary": "Spring AI 2.1.1 et 2.0.4 corrigent trois vulnérabilités et mettent à jour les modèles OpenAI par défaut.",
+      "theme": "java-jvm",
+      "score": 75,
+      "dynamicTheme": "securite-frameworks"
+    },
+    {
+      "id": "081c5d102128",
+      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T22:56:00.000Z",
+      "excerpt": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration code and full table rebuilds can now define each stage, from raw to cleaned to served, as a governed materialized view that stays incrementally current. With Iceberg materialized views, you declare what each table in your pipeline should contain, and the service handles the dependencies, refresh and compute. Incremental refresh now covers projections, filters and inner joins, not only aggregations. Each stage refreshes by merging only the rows that changed, so the cost of keeping your pipeline current tracks the size of the change, not the size of your data. You can also build materialized views on tables governed by AWS Lake Formation. The materialized view contains only the rows and columns its creator is allowed to read, and you can add access policies on the materialized view itself to control who reads it. To change a materialized view, restate its definition in place with CREATE OR REPLACE MATERIALIZED VIEW, without dropping it or interrupting readers. If you use Spark Declarative Pipelines, you can route its materialized views to Iceberg materialized views so they refresh incrementally with the same pipeline code. Iceberg materialized views are available in AWS Glue 6.1 and Amazon EMR 8.2 in all regions where these versions are supported. To get started, see Using materialized views with AWS Glue and Using materialized views with Amazon EMR .",
+      "summary": "Apache Iceberg permet désormais de construire des pipelines de data lake en SQL avec des vues matérialisées 9x plus rapides et des rafraîchissements incrémentaux optimisés.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "data-lake-sql"
+    },
+    {
+      "id": "3e689ff7f765",
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T22:46:08.000Z",
+      "excerpt": "",
+      "summary": "Un chercheur a remporté une prime pour avoir identifié une faille de sécurité dans Pangram, améliorant ainsi sa robustesse.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "securite-bounties"
+    },
+    {
+      "id": "4671ee24825f",
+      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T22:00:00.000Z",
+      "excerpt": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves. A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormation operation except stack creation. Previously, renaming a stack meant recreating it, which can trigger replacement of stateful resources such as databases. With stack alias, your resources, templates, and deployment history stay unchanged, because an alias only changes how you refer to a stack. Both names keep working, so you can move your scripts, pipelines, and tools over gradually and seamlessly. Common use cases include adopting new naming conventions and aligning stack names after company mergers and reorganizations. Stack alias is available today at no additional cost in all AWS Regions where CloudFormation is available. To learn more, see Stack alias in the AWS CloudFormation User Guide and read AWS CloudFormation now supports stack aliases to rename stacks without recreating them on the AWS DevOps Blog for a detailed walkthrough.",
+      "summary": "AWS CloudFormation permet désormais de renommer des stacks via un alias sans recréer les ressources, simplifiant les évolutions d'organisation.",
+      "theme": "ccaas-aws-connect",
+      "score": 70,
+      "dynamicTheme": "infrastructure-as-code"
+    },
+    {
+      "id": "1b004fbaeeb9",
+      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T21:10:00.000Z",
+      "excerpt": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansion addresses two key challenges faced by contact centers: agents having to recognize and handle voicemail manually, and agents missing or only partially hearing customer voicemail greetings when legal whisper flows are configured. With AMD enabled, contact centers can configure outbound whisper flows to handle voicemail detection in multiple ways tailored to their needs. When a call reaches voicemail, administrators can choose to hang up automatically, leave a pre-recorded message that begins after the customer’s greeting finishes, or schedule a follow-up callback, ensuring agents remain focused on live customer interactions. Additionally, agents can receive a short whisper notification such as “Voicemail detected,” so they know why the flow ended the call. To learn more about configuring Answering Machine Detection for your outbound calling workflows, see the Answering Machine Detection documentation (https://docs.aws.amazon.com/connect/latest/adminguide/outbound-call-amd.html) or visit the Amazon Connect customer page (https://aws.amazon.com/products/connect/customer).",
+      "summary": "Amazon Connect étend la détection de messagerie vocale aux appels sortants initiés par les agents, automatisant la gestion des répondeurs.",
+      "theme": "ccaas-aws-connect",
+      "score": 75,
+      "dynamicTheme": "contact-center-ia"
+    },
+    {
+      "id": "b2038f33b676",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T20:44:55.000Z",
+      "excerpt": "https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...",
+      "summary": "Une faille Keycloak (CVE-2026-127227) permet une usurpation d'authentification et un takeover de compte.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "securite-authentification"
+    },
+    {
+      "id": "2956c199b1d8",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T20:30:57.000Z",
+      "excerpt": "",
+      "summary": "Magnolia lance une autorité de certification post-quantique gratuite et européenne pour sécuriser les infrastructures.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-post-quantique"
+    },
+    {
+      "id": "ec20de4376ee",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "excerpt": "",
+      "summary": "Mistral 5 Nano et Flash lancés pour des modèles légers et performants, optimisant l'IA locale.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-optimisation"
+    },
+    {
+      "id": "691ed60d01a6",
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "source": "k8s-blog",
+      "sourceName": "Kubernetes Blog",
+      "publishedAt": "2026-12-17T18:30:00.000Z",
+      "excerpt": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler , one release at a time. In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the entire WAS core is in Beta. Workload controllers get a common language for these features, too: the building blocks they embed in their own APIs graduate alongside the core, so gang scheduling or a topology constraint looks the same on a Job, a Deployment, or any other workload whose controller adopts them. The Job integration built on them is Beta, and the Deployment integration debuts in Alpha. This release is less about new concepts and more about making the existing ones dependable. kube-apiserver and kube-scheduler now enforce the same consistency rules at every level of a workload, scheduling failures are reported on the objects you would check first, preemption prefers cheaper victims, and topology-aware scheduling stays fast in large clusters because it no longer evaluates every possible placement. Workload-aware scheduling in v1.38 at a glance Area KEP Stage in v1.38 Feature gate Change since v1.37 Gang scheduling, Workload and PodGroup APIs KEP-4671 Beta GenericWorkload Stays in Beta Workload-aware preemption KEP-5710 Beta GenericWorkload Stays in Beta; the PodGroup preemptionPolicy field joins the Beta Topology-aware scheduling KEP-5732 Beta TopologyAwareWorkloadScheduling Graduates from Alpha CompositePodGroup API KEP-6012 Beta CompositePodGroup Graduates from Alpha; now served in v1beta1 Controller integration APIs KEP-6089 Beta None of its own Graduates from Alpha; bui",
+      "summary": "Kubernetes v1.38 rend le Workload-Aware Scheduling (WAS) stable en Beta, optimisant placement, préemption et cohérence des charges distribuées.",
+      "theme": "kubernetes",
+      "score": 95,
+      "dynamicTheme": "orchestration-kubernetes"
+    },
+    {
+      "id": "87f51f1caa5b",
+      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "excerpt": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conversational insights in the Connect UI, extending the existing voice experience to chat contacts. Each trace shows which AI agents handled a conversation, their reasoning, the tools they invoked, and any errors. For example, if an AI agent fails to resolve a customer request, a manager can review the step-by-step trace to see whether the issue started before the conversation reached the AI agent, or whether the agent reasoned incorrectly, called a tool with bad parameters, or timed out. This feature is available in all AWS Regions where Amazon Connect Customer AI Agents are supported. To learn more, visit our documentation and our webpage . For Amazon Connect Customer pricing, visit our pricing page.",
+      "summary": "Amazon Connect expose désormais les traces et logs des agents IA en chat, permettant aux managers d'analyser leurs comportements et d'améliorer l'expérience client.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "contact-center-observabilite"
+    },
+    {
+      "id": "7794decd295f",
+      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "excerpt": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heavy environments that need more capacity per host. Compared with i7i instances, i7ie can lower your cost per GB of instance storage by up to 45%. You can deploy i7ie.metal-24xl hosts with VCF 9.0.x or 9.1.x through the Amazon EVS console or the Amazon EVS Deployment Orchestrator (EDO). The Amazon EVS Sizer analyzes an RVTools export of your current VMware estate and calculates host and storage options on Amazon EVS. You can run it as a standalone tool, or you can ask your AI agent for solution options using the Amazon EVS Agent Skill. We're also inviting partners to use the Amazon EVS Sizer as the calculation engine for their own sizing and migration planning tools. To get started, download the latest release from the Solutions for Amazon EVS GitHub repository . You can also point your AI agent to the repository to work with the Amazon EVS Sizer and other published tools such as EDO. Support for i7ie.metal-24xl is available in all AWS Regions where both Amazon EVS and Amazon EC2 i7ie instances are offered. To learn more, visit the Amazon EVS product detail page and user guide .",
+      "summary": "Amazon EVS supporte désormais les instances i7ie.metal-24xl et lance un outil de dimensionnement pour optimiser les déploiements VMware sur AWS.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "infrastructure-vmware"
+    },
+    {
+      "id": "13b160fb3a41",
+      "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "excerpt": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see the Regions FAQ , the Amazon MWAA in AWS GovCloud (US) , and the Amazon MWAA documentation .",
+      "summary": "Amazon MWAA Provisioned est désormais disponible dans AWS GovCloud (US), permettant aux agences gouvernementales d'orchestrer des workflows Apache Airflow à grande échelle.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "orchestration-airflow"
+    },
+    {
+      "id": "1c700b682eb6",
+      "title": "Amazon CloudWatch now supports AWS Config configuration items",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "excerpt": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured. AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region. Delivery of AWS Config CIs to CloudWatch Logs is available in all AWS commercial Regions except Middle East (Bahrain). Delivery works with customer managed configuration recorders, and CIs are charged at standard CloudWatch Logs vended log rates. To learn more, see Delivering configuration items to Amazon CloudWatch Logs in the AWS Config Developer Guide and Telemetry enablement rules in the Amazon CloudWatch User Guide. For pricing, see the Amazon CloudWatch pricing page .",
+      "summary": "CloudWatch intègre désormais les changements de configuration AWS Config pour analyser les incidents avec les logs et métriques.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-cloudwatch"
+    },
+    {
+      "id": "ea1cc6005f36",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "excerpt": "",
+      "summary": "1Password expose des données sensibles via son autofill, révélant noms, emails et numéros de cartes partiels.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "securite-gestion-identites"
+    },
+    {
+      "id": "98485e87b11c",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T17:05:34.000Z",
+      "excerpt": "",
+      "summary": "Anthropic publie des conjectures sur l'IA, proposant de nouveaux modèles pour comprendre ses capacités émergentes.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "recherche-ia"
+    },
+    {
+      "id": "a40984424fb2",
+      "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis. Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the Amazon S3 User Guide .",
+      "summary": "Amazon S3 permet désormais de sélectionner les champs des logs d'accès dans CloudWatch pour réduire coûts et volume de stockage.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-cloud"
+    },
+    {
+      "id": "798c30fd45c0",
+      "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your card. AWS sets it based on your account history, payment history, and seller of record (the AWS entity that bills you). You can track your usage against it at any time. With Payment Threshold, you can spot unusual spending spikes early, whether from legitimate workload growth, a large migration, or potential unauthorized activity, and take action before they become a billing surprise. When your usage reaches your Payment Threshold, AWS notifies you by email, and your threshold status appears on the AWS Payments page. After a few days, AWS confirms the availability of funds by placing a temporary authorization hold on your card for the Payment Threshold amount. For example, if your Payment Threshold is $100, AWS places a $100 hold. This hold is not a charge, and AWS releases it as soon as verification is complete, typically within a few minutes. The hold temporarily reduces the amount of money available for purchases on your card. After AWS releases it, your bank may take a few days to make the funds available again. If verification fails repeatedly, AWS restricts launching new resources, increasing usage, and linking new accounts until you update your payment method. To check your account's eligibility and learn more, see Payment Threshold .",
+      "summary": "AWS introduit un seuil de paiement pour alerter les clients sur les dépenses inhabituelles avant facturation et bloquer temporairement les fonds.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "gestion-couts-cloud"
+    },
+    {
+      "id": "81eede8128c8",
+      "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs. For applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based routing to support your existing partitioning strategy. With managed data movement, you can move tables or databases between clusters to balance demand while the source cluster continues serving traffic, and applications using the routing endpoint access the data in its new location without changing how existing applications work. You continue to access, configure, and tune each database using familiar open source tools and existing application connections. To learn more about database cluster groups capabilities and architecture, you can refer to our blog here . Database cluster groups are available in preview for Aurora PostgreSQL version 19.0 in the Amazon RDS Database Preview Environment in the US East (Ohio) Region. Database cluster groups are also available in preview for Aurora MySQL . There is no additional charge for database cluster groups during preview, and enrolled database clusters continue to be billed at standard Aurora rates. To learn more, see database cluster groups",
+      "summary": "AWS lance des groupes de clusters pour Aurora PostgreSQL, simplifiant la gestion, les mises à jour et le routage des requêtes entre bases.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "bases-donnees-aurora"
+    },
+    {
+      "id": "90b5f49b7753",
+      "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized users in their account. This makes it easier for users to identify the account they are working in and find the resources available to them. You can configure the account color, Visible services, and Visible Regions settings in the AWS Management Console under Unified Settings, on the Account settings tab. You can also manage them programmatically with the AWS Command Line Interface (AWS CLI), the AWS SDKs, or AWS CloudFormation. UXC is available at no additional charge. To learn more, see the AWS User Experience Customization documentation , the API Reference , and the AWS Management Console section of the AWS GovCloud (US) User Guide .",
+      "summary": "AWS UXC permet aux admins GovCloud de personnaliser couleurs, services et régions visibles dans la console, simplifiant l'identification des comptes.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "experience-cloud"
+    },
+    {
+      "id": "7a7b98483174",
+      "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "excerpt": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g and C9gd instances and M9g and M9gd instances deliver up to 25% better compute performance than AWS Graviton4-based C8g, C8gd, M8g, and M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine . The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security. C9g instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based machine learning (ML) inference, real-time analytics, and ad serving. M9g instances serve a broad range of general-purpose workloads, including application servers, microservices, gaming, caching, and containers. They also deliver the performance needed for agentic AI use cases like real-time reasoning, code generation, and multi-step orchestration. C9gd and M9gd instances add local NVMe-based SSD block-level storage for workloads that need high-speed, low-latency local storage for scratch space, temporary files, and caches. C9g, C9gd, M9g, and M9gd instances are available for purchase in these regions via Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts. Level up your compute with AWS Graviton and get started today with C9g and M9g .",
+      "summary": "AWS lance les instances EC2 C9g/M9g avec Graviton5 à Mumbai, offrant jusqu'à 35% de performance en plus et une sécurité mathématique renforcée.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "infrastructure-ec2"
+    },
+    {
+      "id": "128e75cbbb94",
+      "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "excerpt": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the WorkSpaces Applications APIs or Console. This feature helps organizations maintain tighter control over access to external cloud storage resources and reduces the risk of unauthorized access. Development teams that regularly access design files stored in Google Drive or documentation in OneDrive can ensure that each connection is explicitly authorized, resulting in reduced security exposure. Enterprises with strict compliance requirements or those handling sensitive data across multiple cloud platforms can now self-service this security control per stack. Re-authentication is turned off by default. Existing stacks keep their current behavior until you turn the setting on. This feature is available in all AWS Regions where WorkSpaces Applications is available. To learn more, see Enabling Re-authentication for Storage Connectors in the WorkSpaces Applications documentation.",
+      "summary": "WorkSpaces Applications impose désormais une ré-authentification des connecteurs de stockage externes (Google Drive, OneDrive) à chaque session pour renforcer la sécurité.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-workspaces"
+    },
+    {
+      "id": "dc8b80c81182",
+      "title": "Reliability and Security Share More Signals Than We Think",
+      "url": "https://opentelemetry.io/blog/2026/reliability-and-security-share-more-signals/",
+      "source": "opentelemetry-blog",
+      "sourceName": "OpenTelemetry Blog",
+      "publishedAt": "2026-12-17T15:52:54.000Z",
+      "excerpt": "This is the second post in a series on observing the same system with&#10;OpenTelemetry. The first post,&#10; When Missing Telemetry Is the Signal ,&#10;covers how to tell when you&rsquo;ve lost visibility. &#10; A queue starts growing, requests take longer, and workers use more CPU. The&#10;reliability team sees a capacity problem. The security team might see a service&#10;being flooded with unwanted work. &#10; Both teams are looking at the same behavior, and the queue length alone can&rsquo;t&#10;settle it. Demand might be legitimate, a deployment might have made processing&#10;more expensive, or someone might be sending expensive requests on purpose.",
+      "summary": "OpenTelemetry révèle que fiabilité et sécurité partagent des signaux communs comme la file d'attente, simplifiant leur détection et résolution.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "883d468a9108",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "excerpt": "",
+      "summary": "Rune v2.6 abandonne Electron pour des apps natives, unifiant bureau et web.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "frameworks-ui"
+    },
+    {
+      "id": "45a93c46fa75",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-17T14:24:52.000Z",
+      "excerpt": "See also https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980 Windscribe Is Leaving Canada - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931",
+      "summary": "Le Canada adopte la loi C-22, poussant les entreprises à quitter le pays pour protéger la vie privée.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "reglementation-internationale"
+    },
+    {
+      "id": "217791cf496e",
+      "title": "v1.13.12",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.12",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-17T14:19:14.000Z",
+      "excerpt": "SECURITY ADVISORIES: Resolved GHSA-6v8p-grxf-g7q5 Resolved CVE-2026-88922 and CVE-2026-19585 ( #4920 ) Resolved CVE-2026-97053 ( #4960 ) Full Changelog : v1.13.11...v1.13.12",
+      "summary": "OpenTofu v1.13.12 corrige trois vulnérabilités de sécurité critiques (CVE-2026-88922, CVE-2026-19585, CVE-2026-97053).",
+      "theme": "iac-opentofu",
+      "score": 98,
+      "dynamicTheme": "securite-infrastructure-as-code"
+    },
+    {
+      "id": "447b40a6764b",
+      "title": "v1.12.14",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.14",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-17T14:18:57.000Z",
+      "excerpt": "SECURITY ADVISORIES: Resolved GHSA-6v8p-grxf-g7q5 Resolved CVE-2026-88922 and CVE-2026-19585 ( #4920 ) Resolved CVE-2026-97053 ( #4960 ) Full Changelog : v1.12.13...v1.12.14",
+      "summary": "OpenTofu v1.12.14 corrige trois vulnérabilités de sécurité (GHSA-6v8p-grxf-g7q5, CVE-2026-88922, CVE-2026-19585 et CVE-2026-97053).",
+      "theme": "iac-opentofu",
+      "score": 95,
+      "dynamicTheme": "securite-infrastructure-as-code"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs vulnérabilités critiques sont publiées : Keycloak (CVE-2026-127227) expose à un takeover de compte, OpenTofu corrige trois CVE majeures (GHSA-6v8p-grxf-g7q5, CVE-2026-88922, etc.), et 1Password révèle une fuite de données via son autofill. Une autorité de certification post-quantique européenne (Magnolia) est également lancée.",
+      "topArticles": [
+        "b2038f33b676",
+        "642e1f0eb1ec",
+        "ea1cc6005f36",
+        "2956c199b1d8",
+        "5c1623f0b86d"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry annonce des versions nightly (v0.168.0) pour son Collector et son superviseur OpAMP, avec des corrections mineures et des binaires disponibles pour la branche principale. Une publication OpenTelemetry souligne le partage de signaux entre fiabilité et sécurité (ex : files d'attente). CloudWatch intègre désormais les changements de configuration AWS Config pour une corrélation logs/configs.",
+      "topArticles": [
+        "d785b9ac0c21",
+        "7b73439ff476",
+        "dc8b80c81182",
+        "762a67e6fdc4",
+        "1c700b682eb6"
+      ]
+    },
+    {
+      "id": "helm-traefik",
+      "label": "Helm / Traefik",
+      "trend": "Les releases Traefik v3.8.3, v3.7.23 et v2.11.67 apportent des corrections de sécurité (3 CVE par version majeure) et des améliorations de logs/traçabilité TLS. Les versions v3.x introduisent des champs de logs dédiés et des politiques BackendTLSPolicy pour renforcer la sécurité des échanges.",
+      "topArticles": [
+        "f8626c9fae46",
+        "bec7aa4f8b3a",
+        "c9813065f521"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "Spring AI 2.1.1 et 2.0.4 corrigent trois vulnérabilités et mettent à jour les modèles OpenAI par défaut. Une analyse révèle que les compilateurs GCC, Clang et Rust trient les chaînes de caractères en O(n²), impactant les performances des opérations de tri dans les applications Java/JVM.",
+      "topArticles": [
+        "2f65b8932453",
+        "9920a4e1c7b4"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "OpenTofu publie deux releases (v1.13.12 et v1.12.14) corrigeant trois vulnérabilités de sécurité critiques (CVE-2026-88922, CVE-2026-19585, CVE-2026-97053). Ces correctifs concernent la gestion des états et des modules, avec un impact direct sur les pipelines CI/CD.",
+      "topArticles": [
+        "217791cf496e",
+        "447b40a6764b"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Amazon Connect étend la détection de messagerie vocale aux appels sortants et expose les traces des agents IA en chat pour analyse. Amazon Connect Customer ajoute une visibilité sur les logs des agents IA en self-service, permettant aux managers d'optimiser les workflows clients.",
+      "topArticles": [
+        "87f51f1caa5b",
+        "13b160fb3a41"
+      ]
+    },
+    {
+      "id": "ccaas-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "Amazon Connect introduit des fonctionnalités IA (détection de messagerie vocale, traces des agents IA) et simplifie la gestion des stacks via des alias dans CloudFormation. Ces évolutions ciblent l'automatisation des workflows et l'amélioration de l'expérience client.",
+      "topArticles": [
+        "1b004fbaeeb9",
+        "4671ee24825f"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38 rend le Workload-Aware Scheduling (WAS) stable en Beta, optimisant le placement des pods, la préemption et la cohérence des charges distribuées. Cette fonctionnalité cible les environnements multi-nœuds et les workloads critiques.",
+      "topArticles": [
+        "691ed60d01a6"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures et correctifs de sécurité",
+      "trend": "Plusieurs correctifs critiques et nouvelles versions de solutions clés (Traefik, OpenTofu, OpenTelemetry) sont publiés aujourd'hui, avec un focus sur la sécurité (CVE multiples) et des optimisations fonctionnelles. Les mainteneurs accélèrent les mises à jour pour répondre aux vulnérabilités récentes.",
+      "topArticles": [
+        "f8626c9fae46",
+        "bec7aa4f8b3a",
+        "c9813065f521"
+      ]
+    },
+    {
+      "id": "observabilite-opentelemetry",
+      "label": "Observabilité et sécurité unifiées",
+      "trend": "OpenTelemetry continue d'évoluer avec des releases nightly et des annonces soulignant le chevauchement entre signaux de fiabilité et de sécurité. Les outils intègrent désormais des capacités avancées pour tracer, analyser et sécuriser les infrastructures en temps réel.",
+      "topArticles": [
+        "d785b9ac0c21",
+        "7b73439ff476",
+        "762a67e6fdc4"
+      ]
+    },
+    {
+      "id": "securite-authentification",
+      "label": "Sécurité des identités et authentification",
+      "trend": "Plusieurs vulnérabilités critiques touchent les systèmes d'authentification (Keycloak, 1Password) et les frameworks (Spring AI). Les acteurs renforcent les mécanismes de protection avec des correctifs urgents et des solutions post-quantiques émergentes comme Magnolia.",
+      "topArticles": [
+        "b2038f33b676"
+      ]
+    },
+    {
+      "id": "infrastructure-as-code",
+      "label": "Gestion des infrastructures par code",
+      "trend": "Les outils d'infrastructure as code (OpenTofu, CloudFormation) évoluent pour simplifier la gestion des ressources avec des fonctionnalités comme les alias de stacks ou les groupes de clusters. Les correctifs de sécurité dominent les releases, reflétant une pression accrue sur la fiabilité.",
+      "topArticles": [
+        "4671ee24825f"
+      ]
+    },
+    {
+      "id": "contact-center-ia",
+      "label": "Centres de contact et IA générative",
+      "trend": "Amazon Connect étend ses capacités avec la détection de messagerie vocale, l'analyse des traces d'agents IA et des logs pour améliorer l'expérience client. Les solutions intègrent désormais des outils d'observabilité avancés pour suivre les interactions automatisées.",
+      "topArticles": [
+        "1b004fbaeeb9"
+      ]
+    },
+    {
+      "id": "observabilite-cloud",
+      "label": "Observabilité et gestion des coûts cloud",
+      "trend": "AWS enrichit CloudWatch avec des intégrations (AWS Config, S3 logs) pour une meilleure visibilité sur les configurations et les coûts. Les outils de dimensionnement (Amazon EVS Sizer) et les seuils de paiement visent à optimiser les dépenses et la fiabilité des déploiements.",
+      "topArticles": [
+        "a40984424fb2"
+      ]
+    },
+    {
+      "id": "qualite-infrastructure",
+      "label": "Qualité et dégradation des infrastructures numériques",
+      "trend": "Les plateformes numériques sont pointées du doigt pour leur dégradation rapide, privilégiant les profits à la qualité. Des outils comme Mathocalypse Tracker émergent pour surveiller les vulnérabilités algorithmiques, tandis que des alternatives open-source légères (Divemakeup) tentent de répondre aux besoins de performance.",
+      "topArticles": [
+        "973ef3aef236"
+      ]
+    },
+    {
+      "id": "reglementation-legal",
+      "label": "Réglementation et pression juridique",
+      "trend": "La fermeture d'Anna's Archive illustre les tensions entre innovation et légalité, tandis que l'Allemagne valide la conservation des IP par les FAI. Au Canada, la loi C-22 pousse les entreprises à quitter le pays pour protéger la vie privée, reflétant un durcissement des cadres réglementaires.",
+      "topArticles": [
+        "ebecb25a5259"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 48,
+    "promptTokens": 20958,
+    "completionTokens": 7258,
+    "estimatedCostEur": 0.007862688
+  }
+}
