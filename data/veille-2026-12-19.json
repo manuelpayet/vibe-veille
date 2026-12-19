@@ -1,0 +1,710 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T13:05:20.632Z",
+  "window": {
+    "from": "2026-12-18T13:05:20.632Z",
+    "to": "2026-12-19T13:05:20.632Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 21
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 1
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 8
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 1
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 1
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "835426422617",
+      "title": "No Thanks",
+      "url": "https://github.com/anthropics/rattle/pull/27",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T12:13:34.000Z",
+      "excerpt": "",
+      "summary": "Anthropic abandonne Rattle, son outil open source de visualisation de données, sans explication.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "abandon-outils-open-source"
+    },
+    {
+      "id": "8e43121a6f6e",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T07:25:36.000Z",
+      "excerpt": "I&#x27;m learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https:&#x2F;&#x2F;tradernews.fyi and https:&#x2F;&#x2F;venturenews.fyi ). ML News ( https:&#x2F;&#x2F;mlnews.fyi&#x2F; ) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts. It also has: * A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https:&#x2F;&#x2F;mlnews.fyi&#x2F;?eval=vending-bench-2 . * A place to quickly see OpenRouter&#x27;s latest traffic + spend stats: https:&#x2F;&#x2F;mlnews.fyi&#x2F;?mltab=traffic Another fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert). For example, this paper: https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2612.09835 (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training&#x2F;evaluation. Comes with this simple explainer, which at least teaches you something basic&#x2F;new: https:&#x2F;&#x2F;smalldocs.org&#x2F;p&#x2F;words-as-coordinates-simple-visual-e...",
+      "summary": "ML News.fyi agrège et simplifie quotidiennement les contenus ML via des agents automatisés pour une veille technique accessible.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "veille-ia-automatisee"
+    },
+    {
+      "id": "a123c3cfef34",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T05:17:10.000Z",
+      "excerpt": "",
+      "summary": "Le bouton 'Rejeter tout' ne bloque pas le suivi sur des sites populaires malgré son clic.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "rgpd-tracking-respect"
+    },
+    {
+      "id": "77b29d4cb375",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T03:32:27.000Z",
+      "excerpt": "",
+      "summary": "GitLab.com permet désormais des clés SSH post-quantiques pour sécuriser les connexions contre les futures attaques quantiques.",
+      "theme": "ccaas-aws-connect",
+      "score": 85,
+      "dynamicTheme": "securite-ssh-quantique"
+    },
+    {
+      "id": "a47976fe418a",
+      "title": "cmd/builder/v0.168.0-nightly.202612190208",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612190208",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-19T02:09:14.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "9d7b792cf992",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612190208",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612190208",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-19T02:09:12.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly v0.168.0 du superviseur OpAMP pour le Collector OpenTelemetry.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "d13e87e1b819",
+      "title": "v0.168.0-nightly.202612190208",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612190208",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-19T02:08:55.000Z",
+      "excerpt": "v0.168.0-nightly.202612190208: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour non spécifiées.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "1e81f7a864f1",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "excerpt": "",
+      "summary": "Anthropic renforce les garde-fous sur ses recherches en IA pour limiter les risques systémiques.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "securite-ia-responsable"
+    },
+    {
+      "id": "4cb2c144b712",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "excerpt": "",
+      "summary": "Cyberpunk 2077 atteint 70 FPS sur Linux avec un MacBook M5 Max, améliorant les performances gaming.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "performances-gaming-linux"
+    },
+    {
+      "id": "3cb3ef82214d",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T23:17:24.000Z",
+      "excerpt": "",
+      "summary": "Trois bugs critiques découverts dans le parseur vérifié Rattle d'Anthropic, compromettant la sécurité des analyses de code.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "securite-parseurs-verifies"
+    },
+    {
+      "id": "2f513d4f1c79",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T22:43:00.000Z",
+      "excerpt": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only OUs, meaning OUs that have controls enabled but no baseline. To improve supply-chain security, AFT adds two opt-in options that are off by default. AFT can verify the Terraform CLI against a SHA256 or SHA512 checksum, and it can enforce Terraform dependency lock files to keep provider versions consistent across AFT's account request and customization builds. AFT 1.25.0 is available in all AWS Regions where AFT is supported, including the AWS European Sovereign Cloud. To learn more about what's included in this release, visit the AFT 1.25.0 release notes on GitHub .",
+      "summary": "AFT 1.25.0 d'AWS Control Tower supporte le cloud souverain européen et automatise le provisionnement réseau et sécurisé des comptes Terraform.",
+      "theme": "ccaas-aws-connect",
+      "score": 95,
+      "dynamicTheme": "cloud-souverainete-securite"
+    },
+    {
+      "id": "3089d0aea305",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T22:32:29.000Z",
+      "excerpt": "",
+      "summary": "Un modèle d'IA prédit le prochain token en 0,76 ms sur un seul cœur CPU, réduisant la latence.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "inference-ia-performances"
+    },
+    {
+      "id": "6add1454250a",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T21:47:17.000Z",
+      "excerpt": "",
+      "summary": "GTA VI fonctionne désormais à 30 FPS sur Linux grâce à une optimisation de compatibilité.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "performances-gaming-linux"
+    },
+    {
+      "id": "c0c7f0abf1ca",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T21:24:54.000Z",
+      "excerpt": "https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B",
+      "summary": "Meta lance Muse Glimmer 1.5, un modèle IA open-source de 30 milliards de paramètres pour générer des images.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "modeles-ia-generatifs"
+    },
+    {
+      "id": "c226ed6d151d",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T20:56:56.000Z",
+      "excerpt": "",
+      "summary": "Redis confirme une fuite GitHub : des comptes compromis ont affecté une clé de signature.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "securite-cles-signature"
+    },
+    {
+      "id": "2d2eaa65f804",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T20:50:26.000Z",
+      "excerpt": "",
+      "summary": "CockroachDB bascule en versions fermées, réduisant l'accès au code source et limitant les contributions communautaires.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "licences-logicielles"
+    },
+    {
+      "id": "5e39732661eb",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T20:06:49.000Z",
+      "excerpt": "",
+      "summary": "Bongo Cat, un chat virtuel interactif, devient viral pour son animation simple et son intégration dans les streams.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "outils-divertissants"
+    },
+    {
+      "id": "4dd9438ca941",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T19:57:18.000Z",
+      "excerpt": "",
+      "summary": "Un RTX 3090 atteint 107,9 tok/s avec Mistral 5 Nano (95B), optimisant l'inférence locale.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "inference-ia-performances"
+    },
+    {
+      "id": "acc234f87d7b",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T19:32:00.000Z",
+      "excerpt": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regions and a witness Region, which stores encrypted transaction logs but has no endpoint and no data access. A three-active cluster provides three Regional endpoints, so every Region in the cluster serves reads and writes. You choose the topology when you create a multi-Region cluster. Three-active multi-Region clusters are available in all AWS Regions where Aurora DSQL supports multi-Region clusters. To learn more, see Multi-Region cluster topologies in the Aurora DSQL User Guide.",
+      "summary": "Aurora DSQL propose désormais des clusters multi-régions à trois nœuds actifs, chacun avec une copie complète des données et un endpoint.",
+      "theme": "ccaas-aws-connect",
+      "score": 80,
+      "dynamicTheme": "bases-de-donnees-multi-regions"
+    },
+    {
+      "id": "236a12ef1fdb",
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T19:23:00.000Z",
+      "excerpt": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for example to record every status change on an orders table in an audit table. Triggers are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see Triggers in Aurora DSQL in the Aurora DSQL User Guide.",
+      "summary": "Amazon Aurora DSQL supporte désormais les déclencheurs PostgreSQL pour automatiser des actions sur les tables ou vues.",
+      "theme": "ccaas-aws-connect",
+      "score": 75,
+      "dynamicTheme": "bases-de-donnees-postgresql"
+    },
+    {
+      "id": "35c541611563",
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "source": "k8s-blog",
+      "sourceName": "Kubernetes Blog",
+      "publishedAt": "2026-12-18T18:30:00.000Z",
+      "excerpt": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown . However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, must run as non-root and drop all capabilities, therefore rendering the workaround impossible. Even in less hardened clusters, this init containers workaround still adds unnecessary friction and maintenance overhead. How it works When defaultUser is specified at the volume level, it sets the owner UID for all its data files at creation time. At the item level, the user field controls owner UID of an individual file and takes precedence over defaultUser . The following example demonstrates how the file owner UIDs are determined by the new user fields. apiVersion : v1 kind : Pod metadata : name : volume-user-fields-example spec : containers : - name : test image : busybox:1.28 command : [ 'sh' , '-c' , 'echo &#34;The app is running!&#34; && tail -f /dev/null' ] volumeMounts : - name : vol-a mountPath : /mnt/volA - name : vol-b mountPath : /mnt/volB - name : vol-c mountPath : /mnt/volC volumes : - name : vol-a configMap : defaultUser : 1000 name : cm1 items : - key : foo # Owner=defaultUser path : foo - key : bar # Owner=user path : bar user : 1001 - name : vol-b secret : # Owner=defaultUser defaultUser : 1000 secretName : secret1 - name : vol-c projected : sources : - secret : name : se",
+      "summary": "Kubernetes v1.38 permet de configurer automatiquement les droits de propriété des fichiers dans les volumes, évitant les contournements manuels.",
+      "theme": "kubernetes",
+      "score": 88,
+      "dynamicTheme": "securite-kubernetes"
+    },
+    {
+      "id": "5b08f1191efa",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T18:06:01.000Z",
+      "excerpt": "",
+      "summary": "Anna's Archive a trié un essaim Torrent de 25 To, révélant des métadonnées exploitables pour l'analyse des réseaux P2P.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "analyse-reseaux-p2p"
+    },
+    {
+      "id": "54092eafef1c",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T18:04:36.000Z",
+      "excerpt": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"",
+      "summary": "Swarmholler permet une recherche locale hors ligne dans des catalogues de livres et articles via des index SQLite générés.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "outils-recherche-offline"
+    },
+    {
+      "id": "77b5312d4e7d",
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "excerpt": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up to 768 GiB of system memory, and up to 7.6 TB of local NVMe SSD storage. G7 instances are available in 7 sizes including metal size in AWS GovCloud (US-West) Region. You can use G7 instances for Amazon EC2 in the following AWS Regions: AWS GovCloud (US-West), US West (Oregon), US East (N. Virginia, Ohio) , Canada (Central), Europe (London, Spain, Frankfurt, Stockholm), Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv) and South America (Sao Paulo). You can purchase G7 instances as On-Demand Instances, Spot Instances, or as part of Savings Plans. To get started, visit the AWS Management Console , AWS Command Line Interface (CLI), and AWS SDKs. To learn more, visit the G7 instance page .",
+      "summary": "Les instances EC2 G7 d'AWS, avec GPUs NVIDIA RTX PRO 4500, sont désormais disponibles dans AWS GovCloud (US-West) pour des workloads IA et graphiques accélérés.",
+      "theme": "ccaas-aws-connect",
+      "score": 70,
+      "dynamicTheme": "instances-gpu-cloud"
+    },
+    {
+      "id": "329ad43cb88c",
+      "title": "Amazon EC2 G7 instances now available in additional Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "excerpt": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up to 768 GiB of system memory, and up to 7.6 TB of local NVMe SSD storage. You can use G7 instances for Amazon EC2 in the following AWS Regions: AWS US West (Oregon), US East (N. Virginia, Ohio) , Canada (Central), Europe (London, Spain, Frankfurt, Stockholm) , Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv) and South America (Sao Paulo). You can purchase G7 instances as On-Demand Instances, Spot Instances, or as part of Savings Plans. To get started, visit the AWS Management Console , AWS Command Line Interface (CLI), and AWS SDKs. To learn more, visit the G7 instance page .",
+      "summary": "Les instances EC2 G7 avec GPU NVIDIA RTX PRO 4500 Blackwell sont désormais disponibles dans de nouvelles régions AWS, boostant IA et graphismes.",
+      "theme": "ccaas-aws-connect",
+      "score": 65,
+      "dynamicTheme": "instances-gpu-cloud"
+    },
+    {
+      "id": "55444eb4dc80",
+      "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T17:37:00.000Z",
+      "excerpt": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now stop executions in bulk by calling the new StopDurableExecutionsByFunction API. The new API starts a background job that stops all executions for a given function, or the set of executions that you specify. You can specify the function version, a started before time, and whether to stop running or paused executions. Before running the bulk stop operation, you can preview the job by running the API in dry run mode. You can track the job using the GetDurableExecutionJob and ListDurableExecutionJobs APIs and cancel it with CancelDurableExecutionJob . Use the new API to end executions stuck after an upstream outage or a bad deployment, stop executions using an old version of code, and clear paused executions or executions left over from a test or a one-time backfill. The new APIs for stopping executions in bulk are available in all commercial AWS Regions where Lambda durable functions is available. There is no added cost to use the new APIs. To learn more, see Durable execution jobs and Stopping executions in bulk in the AWS Lambda Developer Guide .",
+      "summary": "AWS Lambda permet désormais d'arrêter en masse des exécutions durables via une API unique, simplifiant la gestion des incidents à grande échelle.",
+      "theme": "ccaas-aws-connect",
+      "score": 75,
+      "dynamicTheme": "serverless-gestion-incidents"
+    },
+    {
+      "id": "aac8eeb03d50",
+      "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T17:15:00.000Z",
+      "excerpt": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions of records to train their multi-touch attribution model, accelerating time-to-value and optimizing costs. AWS Clean Rooms helps companies and their partners easily analyze and collaborate on their collective datasets without revealing or copying one another’s underlying data. For more information about the AWS Regions where AWS Clean Rooms is available, see the AWS Regions table. To learn more about collaborating with AWS Clean Rooms, visit AWS Clean Rooms .",
+      "summary": "AWS Clean Rooms propose désormais des workers PySpark jusqu'à 32 vCPU/244 Go pour des analyses plus lourdes et optimisées.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "analytics-distribuees"
+    },
+    {
+      "id": "93a7b0530aed",
+      "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
+      "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-18T16:57:43.000Z",
+      "excerpt": "In 2026, engineers started shipping code written by agents. In 2027, we’ll see the real-world implications of agent-driven development: more code means more services, more telemetry, and more AI in the loop. The teams that win will be the ones that can see what their agents did, what it cost, and, most importantly, why. We checked our read against the data: the 2026 Observability Survey (1,363 practitioners, 76 countries), our executive survey with ETR (300 IT and engineering leaders), outside analyst research, and the Grafanistas building for the future of observability, AI, and the convergence of both. Here is what we think happens next: 1. Your newest on-call engineer will be an AI agent In 2027, the on-call engineer&#039;s job will change more than the on-call rotation does. Always-on agents will watch for regressions, investigate alerts, and propose fixes in sandboxes, so the engineer&#039;s day shifts from doing the first pass to setting the guardrails: deciding what an agent may touch, what evidence it must show, and when a human has to approve. Engineers become the people who direct, review, and answer for the work, not the people who run every query. The appetite is already there. In the 2026 Observability Survey , 92% of respondents said AI that surfaces anomalies before they cause downtime would be valuable, and 91% said the same for root cause analysis. Our executive survey with ETR shows it&#039;s already working: 67% of leaders say AI has improved on-call, and 28% say it significantly reduced the burden. Gartner expects the shift to continue, forecasting that 33% of enterprise software applications will include agentic AI by 2028 . “The question for 2027 isn&#039;t whether agents will do work in production. They already are. The question is how much room you give them to act, and what you put around them. The teams that get this right will start small: agents that watch for drift, investigate alerts, and propose a fix, with a safe place to test it befo",
+      "summary": "En 2027, l'IA pilotera le développement et la supervision des systèmes, générant plus de données et d'agents à observer pour les équipes.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-ia-2027"
+    },
+    {
+      "id": "00bed7d324c7",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-18T16:45:08.000Z",
+      "excerpt": "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre). On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate. RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia. In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future. Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident. Propagation of RPKI information to Relying Parties (RPs) To understand what we saw in BGP, let’s first look at the timing around the certificate renewal. The certificate was signed with a validity period starting at 14:25:43 UTC on November 18. However, it entered the publication process at 14:10:02 UTC that same day. $ openssl x509 -in ripe-ncc-ta.cer -noout -text Certificate: Data: Version: 3 (0x2) Serial Number: 301 (0x12d) Signature Algorithm: sha256WithRSAEncryption Issuer: CN=ripe-ncc-ta Validity Not Before: Nov 18 14:25:43 2026 GMT Not After : Feb 18 14:25:43 2027 GMT Subject: CN=ripe-ncc-ta This means that it was visible to relying parties for up to 15 minutes before it was valid. The publication process has multiple steps before RPKI objects become visible to routers. Below is a diagram of these important steps in the order that they",
+      "summary": "Une panne RPKI en 2026 a perturbé le routage BGP, révélant sa dépendance critique à la stabilité des certificats.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "securite-routage-bgp"
+    },
+    {
+      "id": "30be574f6391",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T16:33:12.000Z",
+      "excerpt": "",
+      "summary": "Google lance Gemini Helium, un modèle léger optimisé pour les appareils mobiles et IoT.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "modeles-ia-legers"
+    },
+    {
+      "id": "5a77f8cdd42c",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T16:15:01.000Z",
+      "excerpt": "",
+      "summary": "Anthropic publie Rattle, un outil open source pour analyser et visualiser les modèles de langage.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-analyse-llm"
+    },
+    {
+      "id": "f6a07373e18d",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T16:04:39.000Z",
+      "excerpt": "",
+      "summary": "OpenAI lance GPT-Live-1.2 avec vidéo full-duplex pour des interactions en temps réel.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "interactions-ia-real-time"
+    },
+    {
+      "id": "e7cd7647a76f",
+      "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "excerpt": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a callback in US East (N. Virginia). If you switch traffic to the linked US West (Oregon) Region before the callback is dialed, the callback moves to US West (Oregon), and is dialed from there. To adopt this capability, onboard to global routing. This feature is available in all AWS Regions where Amazon Connect Customer Global Resiliency is supported. To learn more, visit the Amazon Connect Customer Admin Guide .",
+      "summary": "Les callbacks Amazon Connect basculent automatiquement vers une région AWS liée en cas de panne, garantissant leur exécution.",
+      "theme": "ccaas-aws-connect",
+      "score": 80,
+      "dynamicTheme": "resilience-cloud"
+    },
+    {
+      "id": "add5d60c1258",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T14:57:47.000Z",
+      "excerpt": "",
+      "summary": "Google accélère Gemma 4 sur desktop via LiteRT, boostant les performances des modèles IA locaux.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "inference-ia-performances"
+    },
+    {
+      "id": "7dff58e606bf",
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-18T14:18:32.000Z",
+      "excerpt": "",
+      "summary": "Libjpeg-Turbo accélère le décodage JPEG avec SIMD, optimisant les performances des applications multimédias.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "optimisation-multimedia"
+    }
+  ],
+  "themes": [
+    {
+      "id": "ccaas-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "AWS Control Tower AFT 1.35.0 ajoute le support du cloud souverain européen et automatise le provisionnement sécurisé des comptes Terraform. Amazon Connect améliore la résilience globale avec des callbacks automatiques vers une région liée en cas de panne, tandis que les instances EC2 G7 avec GPU NVIDIA RTX PRO 4500 sont déployées dans de nouvelles régions.",
+      "topArticles": [
+        "2f513d4f1c79",
+        "77b29d4cb375",
+        "acc234f87d7b",
+        "e7cd7647a76f",
+        "236a12ef1fdb"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Les releases nightly du Collector OpenTelemetry (v0.168.0) et du superviseur OpAMP renforcent les capacités de collecte et de supervision, avec des binaires disponibles pour une intégration immédiate. Grafana Labs anticipe une explosion des données observables d'ici 2027, avec une IA intégrée pour piloter la supervision.",
+      "topArticles": [
+        "93a7b0530aed",
+        "a47976fe418a",
+        "9d7b792cf992",
+        "d13e87e1b819"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Une panne RPKI en 2026 a révélé la criticité de la stabilité des certificats pour le routage BGP. Parallèlement, Redis confirme une fuite GitHub via des comptes compromis affectant une clé de signature, soulignant les risques de supply-chain dans les écosystèmes open source.",
+      "topArticles": [
+        "c226ed6d151d",
+        "00bed7d324c7",
+        "a123c3cfef34"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38 introduit une amélioration majeure pour configurer automatiquement les droits de propriété des fichiers dans les volumes, réduisant les risques de contournements manuels et simplifiant la gestion des permissions.",
+      "topArticles": [
+        "35c541611563"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "AWS Clean Rooms étend ses capacités avec des workers PySpark jusqu'à 32 vCPU pour des analyses plus lourdes, reflétant une tendance à l'intégration de l'IA pour des traitements avancés dans les centres de contact.",
+      "topArticles": [
+        "aac8eeb03d50"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures d'outils et composants",
+      "trend": "Plusieurs mises à jour majeures sont publiées aujourd'hui, notamment des versions nightly du Collector et du superviseur OpAMP pour OpenTelemetry, ainsi qu'une nouvelle version stable du Collector lui-même. Ces releases introduisent des améliorations non détaillées mais critiques pour les pipelines de monitoring et d'observabilité.",
+      "topArticles": [
+        "a47976fe418a",
+        "9d7b792cf992",
+        "d13e87e1b819"
+      ]
+    },
+    {
+      "id": "inference-ia-performances",
+      "label": "Performances d'inférence des modèles d'IA",
+      "trend": "Plusieurs avancées significatives en termes de latence et de débit d'inférence sont rapportées aujourd'hui : un modèle atteint 0,76 ms par token sur un seul cœur CPU, un RTX 3090 génère 107,9 tokens/seconde avec Mistral 5 Nano, et Google accélère Gemma 4 via LiteRT. Ces optimisations ciblent les déploiements locaux et edge.",
+      "topArticles": [
+        "3089d0aea305",
+        "4dd9438ca941",
+        "add5d60c1258"
+      ]
+    },
+    {
+      "id": "instances-gpu-cloud",
+      "label": "Instances GPU dans le cloud",
+      "trend": "Les instances EC2 G7 avec GPU NVIDIA RTX PRO 4500 Blackwell sont désormais disponibles dans de nouvelles régions AWS, dont AWS GovCloud (US-West). Ces instances ciblent les workloads IA, graphiques et accélérés, reflétant la demande croissante en ressources GPU pour le calcul intensif.",
+      "topArticles": [
+        "77b5312d4e7d",
+        "329ad43cb88c"
+      ]
+    },
+    {
+      "id": "securite-ssh-quantique",
+      "label": "Sécurité et cryptographie post-quantique",
+      "trend": "GitLab.com intègre désormais le support des clés SSH post-quantiques pour anticiper les futures attaques quantiques. Cette avancée s'inscrit dans une tendance croissante de migration vers des algorithmes résistants aux calculs quantiques, notamment pour les protocoles de connexion critiques.",
+      "topArticles": [
+        "77b29d4cb375"
+      ]
+    },
+    {
+      "id": "securite-ia-responsable",
+      "label": "Sécurité et gouvernance des modèles d'IA",
+      "trend": "Anthropic renforce ses garde-fous sur ses recherches en IA et publie des outils comme Rattle, tout en corrigeant des bugs critiques dans son parseur vérifié. Ces actions reflètent une volonté de sécuriser les pipelines d'IA et de limiter les risques systémiques liés aux modèles de langage.",
+      "topArticles": [
+        "1e81f7a864f1"
+      ]
+    },
+    {
+      "id": "cloud-souverainete-securite",
+      "label": "Cloud souverain et contrôles de sécurité",
+      "trend": "AWS Control Tower AFT 1.25.0 introduit le support du cloud souverain européen et automatise le provisionnement sécurisé des comptes Terraform. Cette évolution répond aux exigences croissantes en matière de souveraineté des données et de conformité réglementaire dans les environnements cloud.",
+      "topArticles": [
+        "2f513d4f1c79"
+      ]
+    },
+    {
+      "id": "observabilite-ia-2027",
+      "label": "Observabilité et IA en 2027",
+      "trend": "Grafana Labs prédit que l'IA pilotera le développement et la supervision des systèmes d'ici 2027, générant plus de données et d'agents à observer. Cette tendance souligne l'importance croissante de l'automatisation et de l'analyse prédictive dans les pipelines d'observabilité.",
+      "topArticles": [
+        "93a7b0530aed"
+      ]
+    },
+    {
+      "id": "bases-de-donnees-multi-regions",
+      "label": "Bases de données multi-régions et PostgreSQL",
+      "trend": "Amazon Aurora DSQL étend ses fonctionnalités avec des clusters multi-régions à trois nœuds actifs et le support des déclencheurs PostgreSQL. Ces évolutions visent à améliorer la résilience, la performance et la flexibilité des bases de données distribuées.",
+      "topArticles": [
+        "acc234f87d7b"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 37,
+    "promptTokens": 15265,
+    "completionTokens": 5380,
+    "estimatedCostEur": 0.0057785200000000005
+  }
+}
