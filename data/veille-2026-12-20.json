@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T13:10:24.411Z",
+  "window": {
+    "from": "2026-12-19T13:10:24.411Z",
+    "to": "2026-12-20T13:10:24.411Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 18
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "293a93e68933",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "excerpt": "",
+      "summary": "Bloquer le trafic d'Anthropic via un outil open source pour sécuriser ses sites web.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "securite-web-ia"
+    },
+    {
+      "id": "fb54b814ab50",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T11:13:15.000Z",
+      "excerpt": "",
+      "summary": "Cloudflare bloque les utilisateurs tentant d'éviter le fingerprinting, renforçant la détection des bots et la sécurité.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-web-ia"
+    },
+    {
+      "id": "446ec20471af",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T10:44:11.000Z",
+      "excerpt": "",
+      "summary": "Des produits laitiers et viandes américains contiennent des PFAS et boues d'épuration, sous-estimant les risques sanitaires.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "sante-environnement"
+    },
+    {
+      "id": "4bf78a3d9943",
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T10:20:00.000Z",
+      "excerpt": "",
+      "summary": "Le CCC 2026 publie son calendrier de conférences avec 40 événements confirmés pour décembre.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "evenements-tech"
+    },
+    {
+      "id": "5bd7b0f8eb5b",
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T10:19:42.000Z",
+      "excerpt": "",
+      "summary": "Google impose désormais un compte pour accéder à des résultats de recherche étendus, limitant l'accès anonyme.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "securite-web-ia"
+    },
+    {
+      "id": "a2b4f7a53346",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T07:51:46.000Z",
+      "excerpt": "",
+      "summary": "Les archives numériques risquent la fermeture face à l'IA générative qui en extrait et diffuse le contenu sans contrôle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "archives-numeriques"
+    },
+    {
+      "id": "6d89e8592c1d",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T07:48:49.000Z",
+      "excerpt": "",
+      "summary": "TypeScript introduit une API de mappage de contenu pour simplifier la gestion des types complexes et des transformations.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "outils-dev"
+    },
+    {
+      "id": "21c74e1c7af3",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T03:36:13.000Z",
+      "excerpt": "",
+      "summary": "AMD lance Venice SoC, optimisant les transferts de données pour les centres de données et serveurs.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "hardware-donnees"
+    },
+    {
+      "id": "a9a8f0b66970",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T02:43:03.000Z",
+      "excerpt": "",
+      "summary": "Un ESP32-S3 à 5$ émule une base DECT sans puce dédiée, réduisant les coûts matériels.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "hardware-embarque"
+    },
+    {
+      "id": "8c7e53a88b51",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "excerpt": "",
+      "summary": "Claudnt est un chatbot qui refuse systématiquement toutes les requêtes, limitant ainsi les interactions automatisées.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "outils-dev"
+    },
+    {
+      "id": "9ddd34979fca",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612200209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612200209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-20T02:09:41.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'opampsupervisor dans OpenTelemetry Collector pour superviser les agents.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite"
+    },
+    {
+      "id": "b6a74077343e",
+      "title": "cmd/builder/v0.168.0-nightly.202612200209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612200209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-20T02:09:41.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec binaires disponibles pour la branche principale.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite"
+    },
+    {
+      "id": "806a1af18677",
+      "title": "v0.168.0-nightly.202612200209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612200209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-20T02:09:28.000Z",
+      "excerpt": "v0.168.0-nightly.202612200209: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour non documentées.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite"
+    },
+    {
+      "id": "53b2031ed341",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "excerpt": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...",
+      "summary": "Preuve de la conjecture de Birch et Swinnerton-Dyer pour les courbes elliptiques sur Q, résolvant un problème mathématique majeur.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "recherche-mathematique"
+    },
+    {
+      "id": "7bbd39d1de25",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "excerpt": "",
+      "summary": "Un outil open source contourne les coûts de l'API Claude en utilisant des modèles locaux.",
+      "theme": "ia-contact-center",
+      "score": 90,
+      "dynamicTheme": "outils-dev"
+    },
+    {
+      "id": "5b078142736e",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T20:02:01.000Z",
+      "excerpt": "",
+      "summary": "Un inventeur de 90 ans crée des peintures avec des rayons X et un scalpel, viral sur les réseaux.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovation-artistique"
+    },
+    {
+      "id": "2c39a11c4d8d",
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T17:58:06.000Z",
+      "excerpt": "",
+      "summary": "Un processeur moderne s'inspire des motifs de tissage traditionnel Diné pour optimiser ses circuits.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovation-culturelle"
+    },
+    {
+      "id": "d608a5b0482f",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T16:14:51.000Z",
+      "excerpt": "",
+      "summary": "Le MITNC-1.0, une licence open source plus permissive que le MIT, simplifie l'utilisation et la modification des logiciels.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "licences-logicielles"
+    },
+    {
+      "id": "73562f1d93a2",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T15:15:45.000Z",
+      "excerpt": "",
+      "summary": "1Password abandonne les appareils Linux après une intrusion via un faux entretien d'embauche.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-entreprise"
+    },
+    {
+      "id": "5d2209092211",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T14:10:05.000Z",
+      "excerpt": "",
+      "summary": "Un développeur non-voyant décrit comment il perçoit et interagit avec le code via des outils d'assistance.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "accessibilite-tech"
+    },
+    {
+      "id": "c8674f293dc3",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-19T14:06:24.000Z",
+      "excerpt": "See also https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256",
+      "summary": "Anthropic limite l'accès libre à la recherche IA, menaçant l'innovation scientifique ouverte.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-web-ia"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & Supply Chain",
+      "trend": "Cloudflare renforce la détection des bots en bloquant les utilisateurs tentant d'éviter le fingerprinting. 1Password abandonne les appareils Linux après une intrusion via un faux entretien d'embauche. Anthropic est pointé du doigt pour limiter l'accès libre à la recherche IA.",
+      "topArticles": [
+        "73562f1d93a2",
+        "c8674f293dc3",
+        "fb54b814ab50",
+        "293a93e68933"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry Collector publie plusieurs versions nightly (v0.168.0) avec des mises à jour non documentées pour l'opampsupervisor et le builder. Ces releases ciblent la supervision des agents et la génération de binaires pour la branche principale.",
+      "topArticles": [
+        "9ddd34979fca",
+        "b6a74077343e",
+        "806a1af18677"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le Contact Center",
+      "trend": "Un outil open source contourne les coûts de l'API Claude en utilisant des modèles locaux, ce qui pourrait impacter les stratégies de consommation des APIs d'IA dans les centres de contact.",
+      "topArticles": [
+        "7bbd39d1de25"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & Tooling",
+      "trend": "TypeScript introduit une nouvelle API de mappage de contenu (Content Mapper API) pour simplifier la gestion des types complexes et des transformations, ce qui pourrait réduire la complexité des builds.",
+      "topArticles": [
+        "6d89e8592c1d"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "securite-web-ia",
+      "label": "Sécurité web et IA",
+      "trend": "Les acteurs de l'IA et les services web renforcent leurs mesures de sécurité, avec des blocages ciblés (Anthropic, Cloudflare) et des restrictions d'accès (Google). Les outils open source émergent pour contrer les abus tout en préservant l'anonymat.",
+      "topArticles": [
+        "c8674f293dc3",
+        "fb54b814ab50",
+        "293a93e68933",
+        "5bd7b0f8eb5b"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité et outils de supervision",
+      "trend": "OpenTelemetry Collector publie plusieurs versions nightly avec des améliorations non documentées sur l'opampsupervisor et le builder, reflétant une accélération des mises à jour pour la supervision des agents et la collecte de données.",
+      "topArticles": [
+        "9ddd34979fca",
+        "b6a74077343e",
+        "806a1af18677"
+      ]
+    },
+    {
+      "id": "outils-dev",
+      "label": "Outils pour développeurs",
+      "trend": "TypeScript introduit une API de mappage de contenu pour simplifier la gestion des types complexes, tandis qu'un outil open source contourne les coûts de l'API Claude. Un chatbot refusant toutes les requêtes est aussi mis en avant.",
+      "topArticles": [
+        "7bbd39d1de25",
+        "6d89e8592c1d",
+        "8c7e53a88b51"
+      ]
+    },
+    {
+      "id": "hardware-donnees",
+      "label": "Matériel et optimisation des données",
+      "trend": "AMD lance le Venice SoC, optimisant les transferts de données pour les centres de données, tandis qu'un ESP32-S3 à 5$ émule une base DECT sans puce dédiée, réduisant les coûts matériels.",
+      "topArticles": [
+        "21c74e1c7af3"
+      ]
+    },
+    {
+      "id": "sante-environnement",
+      "label": "Santé et environnement",
+      "trend": "Des produits laitiers et viandes américains contiennent des PFAS et boues d'épuration, avec une sous-estimation des risques sanitaires, soulevant des questions sur la régulation et la transparence des chaînes d'approvisionnement.",
+      "topArticles": [
+        "446ec20471af"
+      ]
+    },
+    {
+      "id": "evenements-tech",
+      "label": "Événements technologiques",
+      "trend": "Le CCC 2026 publie son calendrier de conférences avec 40 événements confirmés pour décembre, marquant une reprise des rassemblements technologiques et communautaires.",
+      "topArticles": [
+        "4bf78a3d9943"
+      ]
+    },
+    {
+      "id": "archives-numeriques",
+      "label": "Archives numériques et IA",
+      "trend": "Les archives numériques risquent la fermeture face à l'IA générative qui en extrait et diffuse le contenu sans contrôle, posant des défis pour la préservation et l'accès à long terme.",
+      "topArticles": [
+        "a2b4f7a53346"
+      ]
+    },
+    {
+      "id": "recherche-mathematique",
+      "label": "Recherche mathématique",
+      "trend": "La conjecture de Birch et Swinnerton-Dyer pour les courbes elliptiques sur Q a été prouvée, résolvant un problème mathématique majeur et ouvrant de nouvelles perspectives en théorie des nombres.",
+      "topArticles": [
+        "53b2031ed341"
+      ]
+    },
+    {
+      "id": "licences-logicielles",
+      "label": "Licences logicielles",
+      "trend": "Le MITNC-1.0, une licence open source plus permissive que le MIT, est proposée pour simplifier l'utilisation et la modification des logiciels, reflétant une évolution des modèles de licence.",
+      "topArticles": [
+        "d608a5b0482f"
+      ]
+    },
+    {
+      "id": "accessibilite-tech",
+      "label": "Accessibilité et innovation technologique",
+      "trend": "Un développeur non-voyant décrit son interaction avec le code via des outils d'assistance, tandis qu'un inventeur de 90 ans crée des peintures avec des rayons X et un scalpel, montrant la diversité des innovations technologiques.",
+      "topArticles": [
+        "5d2209092211"
+      ]
+    },
+    {
+      "id": "innovation-culturelle",
+      "label": "Innovation inspirée par la culture",
+      "trend": "Un processeur moderne s'inspire des motifs de tissage traditionnel Diné pour optimiser ses circuits, illustrant l'intersection entre innovation technologique et héritage culturel.",
+      "topArticles": [
+        "2c39a11c4d8d"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 23,
+    "promptTokens": 7759,
+    "completionTokens": 3797,
+    "estimatedCostEur": 0.0035236
+  }
+}
