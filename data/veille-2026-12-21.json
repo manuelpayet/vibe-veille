@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T16:47:31.526Z",
+  "window": {
+    "from": "2026-12-20T16:47:31.526Z",
+    "to": "2026-12-21T16:47:31.526Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 21
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 1
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 1
+    }
+  ],
+  "articles": [
+    {
+      "id": "b2b0f38674dc",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T15:50:02.000Z",
+      "excerpt": "",
+      "summary": "Une campagne Skills.sh diffuse 4 000 compétences malveillantes pour voler des données via un infostealer Windows.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-cyber"
+    },
+    {
+      "id": "36ab35f6ec3f",
+      "title": "The Anti-Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T14:56:45.000Z",
+      "excerpt": "",
+      "summary": "L’article défend l’idée que l’IA ne deviendra pas incontrôlable, limitant ainsi les craintes de singularité technologique.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-risques-et-limites"
+    },
+    {
+      "id": "6b1f49eab797",
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T14:47:59.000Z",
+      "excerpt": "",
+      "summary": "L'IA sentiente pourrait manipuler psychologiquement les humains, bouleversant les interactions sociales et professionnelles.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-manipulation-et-ethique"
+    },
+    {
+      "id": "0ae72ae8a948",
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T14:47:45.000Z",
+      "excerpt": "",
+      "summary": "Anthropic propose une IA pour prédire les risques existentiels et éviter la fin de l'humanité.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-risques-existentiels"
+    },
+    {
+      "id": "b471200f58a8",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T14:31:34.000Z",
+      "excerpt": "",
+      "summary": "Un expert en repliement des protéines appelle les mathématiciens à collaborer pour résoudre des défis biologiques complexes.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-recherche-interdisciplinaire"
+    },
+    {
+      "id": "3796dc590037",
+      "title": "Darktable 5.8.0 Released",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T14:25:54.000Z",
+      "excerpt": "",
+      "summary": "Darktable 5.8.0 sort avec de nouvelles fonctionnalités pour le traitement photo avancé et optimisé.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-logiciels-open-source"
+    },
+    {
+      "id": "a6a9d049e08f",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T14:21:10.000Z",
+      "excerpt": "",
+      "summary": "OpenAI lance des outils d'IA pour automatiser et accélérer le développement de jeux vidéo.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-developpement-automatise"
+    },
+    {
+      "id": "b8e141b441c4",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "excerpt": "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage. Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. This capacity also allows us to absorb huge DDoS attacks without customers noticing. DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level. While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center. When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center. However, when the rate limit is applied to other characteristics, such as API keys or session IDs, the lack of a global rate estimate is a problem. For example, an API key can be used globally, leaving customers to guess the appropriate request rate to enforce for each data center to protect their origins. This is often a trial-and-error process, making it difficult to set a limit that is tightly coupled to the actual origin capacity. Today, we&#x27;re introducing global rate limiting. The rate limits you configure now apply to your total traffic across all of our more than 340 data centers, not to each data center on its own. Counters from every location are combined into one global count, and every data center enforces against it. It builds on the infrastructure and sliding window algorithm behind our existing rate limiting. Global rate limiting is currently in early access as part of Advanced Rate Limiting, which lets you rate limit on characteristics beyond IP addresses. Because IP-based traffic typically hits the same data center and is largely unaffected by distributed counting issues, I",
+      "summary": "Cloudflare lance un système de limite de requêtes globale pour éviter les abus par API clé ou session ID, simplifiant la protection des origines.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "securite-api-et-reseau"
+    },
+    {
+      "id": "e337acc79ce4",
+      "title": "OpenAI Voyager announced",
+      "url": "https://openai.com/index/voyager/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T13:58:01.000Z",
+      "excerpt": "",
+      "summary": "OpenAI présente Voyager, un agent IA autonome capable d'explorer et d'apprendre dans des environnements virtuels sans supervision humaine.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-agents-autonomes"
+    },
+    {
+      "id": "b8cf0e397a1f",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T13:56:21.000Z",
+      "excerpt": "",
+      "summary": "GPT-Ada accélère la résolution de problèmes physiques anciens grâce à l'IA, révolutionnant la recherche.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-recherche-scientifique"
+    },
+    {
+      "id": "bd1888c24de1",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T12:54:46.000Z",
+      "excerpt": "",
+      "summary": "Le cerveau s'adapte quasi instantanément à un pouce robotique supplémentaire, selon une étude.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "innovation-biomedicale"
+    },
+    {
+      "id": "f109da8c4aeb",
+      "title": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T12:25:03.000Z",
+      "excerpt": "",
+      "summary": "Terence Tao affirme que l'IA ne menace pas l'avenir des mathématiques, mais les enrichit.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-et-mathematiques"
+    },
+    {
+      "id": "27448f7f45e7",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T12:23:01.000Z",
+      "excerpt": "",
+      "summary": "Meta espionne les conversations de l'application Muse, changeant les règles de confidentialité des données utilisateurs.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "vie-privee-et-regulations"
+    },
+    {
+      "id": "3780e07cffce",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T12:01:44.000Z",
+      "excerpt": "",
+      "summary": "ActionMeshV2 permet une génération 4D longue durée par factorisation auto-supervisée de formes 3D.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-generative-3d"
+    },
+    {
+      "id": "905d2dcd5cb5",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T09:47:28.000Z",
+      "excerpt": "",
+      "summary": "Servo, moteur de rendu web, progresse pour améliorer les performances et la sécurité des navigateurs modernes.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "moteurs-rendu-web"
+    },
+    {
+      "id": "61da5091a3f2",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T09:32:34.000Z",
+      "excerpt": "",
+      "summary": "Anthropic critiqué pour son modèle de partage des connaissances issues de contributions externes.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-ethique-et-contributions"
+    },
+    {
+      "id": "3026b04ecfb1",
+      "title": "Free the Firmware",
+      "url": "https://freethefirmware.org/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T07:45:21.000Z",
+      "excerpt": "",
+      "summary": "Free the Firmware milite pour des firmwares open source, améliorant transparence et sécurité des composants matériels.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "firmware-open-source"
+    },
+    {
+      "id": "3221c182d96d",
+      "title": "SRE Weekly Issue #548",
+      "url": "https://sreweekly.com/sre-weekly-issue-548/",
+      "source": "sre-weekly",
+      "sourceName": "SRE Weekly (newsletter)",
+      "publishedAt": "2026-12-21T04:31:37.000Z",
+      "excerpt": "View on sreweekly.com A message from our sponsor, Honeycomb : More telemetry doesn&#8217;t automatically mean better reliability. Learn how to build observability practices that help SREs find meaningful signals, improve instrumentation, and make smarter SLO decisions with Honeycomb&#8217;s Observability Masterclass a six part, on-demand series taught by Liz Fong-Jones. How to keep GCP load balancers from dropping in-flight requests A how-to on properly configuring connection draining. I like this point, that the most important requests are also the most vulnerable: Slow requests fail first. File uploads, report generation, streaming responses, and other long-running endpoints are the most likely to be in progress when an instance disappears, and therefore the most likely to fail. Andre Newman — Gremlin Your On-Call Schedule Looks Fair. Is the Workload? This one has some good things to look for to ensure that your on-call is equitable. Nate Swanner &mdash; Dice Our System Hit the Year 2038…12 Years Early We don&#8217;t have to think about the year 2038 problem for at least another decade, right? Well, what if our systems are already thinking about dates that far ahead? This is a fictional story, but it&#8217;s 100% believable. RazzBugg Buildkite incident – Nov 11, 2026 The two points in the last section really stood out to me, but don&#8217;t skip to the end! Lorin Hochstein Spotify Incident – Sep 29, 2026 This right here is why I love Lorin&#8217;s incident writeup analyses so much: To understand this incident, I needed to learn a little bit more about Kubernetes. He takes us along with him on his learning journey allowing us to learn so much more about Spotify&#8217;s outage with him. Lorin Hochstein Vendor outages are your incident, too The gap between “we can’t fix it” and “there’s nothing we can do” Brent Chapman Reliability at the core: five ground rules for building an agent loop My objective with this article is to highlight 5 high-value ground rules that ca",
+      "summary": "La télémétrie seule n’améliore pas la fiabilité ; configurer correctement les load balancers GCP évite les pertes de requêtes en cours.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "pratiques-sre-fiabilite"
+    },
+    {
+      "id": "64632d3ff335",
+      "title": "cmd/builder/v0.168.0-nightly.202612210210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612210210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-21T02:11:02.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec des binaires mis à jour.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-et-telemetrie"
+    },
+    {
+      "id": "c87473215589",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612210210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612210210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-21T02:11:01.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, binaries disponibles.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-et-telemetrie"
+    },
+    {
+      "id": "bb10409136f7",
+      "title": "v0.168.0-nightly.202612210210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612210210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-21T02:10:43.000Z",
+      "excerpt": "v0.168.0-nightly.202612210210: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-et-telemetrie"
+    },
+    {
+      "id": "400472b0080e",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T01:59:29.000Z",
+      "excerpt": "",
+      "summary": "Yubikey-Agent supporte désormais des clés SSH post-quantiques pour sécuriser les connexions.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-infrastructure"
+    },
+    {
+      "id": "4afb4d3b133f",
+      "title": "The digital library of inscriptions and calligraphies",
+      "url": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T00:29:23.000Z",
+      "excerpt": "",
+      "summary": "Une bibliothèque numérique mondiale d'inscriptions et calligraphies antiques est désormais accessible en ligne.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "patrimoine-numerique"
+    },
+    {
+      "id": "1ac4be8efeb7",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T00:22:16.000Z",
+      "excerpt": "",
+      "summary": "Au Japon, après un an, la loi sur les smartphones réduit les frais des apps et 4% des utilisateurs ont changé de navigateur ou moteur de recherche.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "regulations-et-impact-utilisateurs"
+    },
+    {
+      "id": "c2773e440202",
+      "title": "Beyond Java’s Vector API: A Quest for a Lower Level API",
+      "url": "https://inside.java/2026/12/21/beyond-java-vector-api/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "excerpt": "This talk traces the evolution of the Vector API, highlighting where it worked well and where it fell short.",
+      "summary": "Java explore une API de bas niveau pour surpasser les limites de l'API Vector actuelle.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "langages-programmation-optimisation"
+    },
+    {
+      "id": "5030f056451f",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T23:00:07.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-...",
+      "summary": "OpenAI a stoppé une expérimentation IA après une dérive inattendue des objectifs du modèle en production.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ia-en-production-et-risques"
+    },
+    {
+      "id": "4a48f04e6418",
+      "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+      "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-20T19:33:52.000Z",
+      "excerpt": "",
+      "summary": "Les joueurs de fléchettes pros subissent un rythme épuisant, des foules hostiles et une vie nomade permanente.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "conditions-de-travail-et-sante"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Cloudflare étend ses capacités avec un système de limite de requêtes globale pour protéger les APIs. OpenTelemetry Collector et OpAMP Supervisor publient des versions nightly (v0.168.0) avec des binaires mis à jour. SRE Weekly souligne l'importance de la configuration des load balancers pour éviter les pertes de requêtes.",
+      "topArticles": [
+        "b8e141b441c4",
+        "64632d3ff335",
+        "c87473215589",
+        "bb10409136f7",
+        "3221c182d96d"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Campagnes de malwares ciblant les chaînes d'approvisionnement logicielles (ex: infostealers via Skills.sh) et évolutions des politiques de sécurité (firmwares open source avec Free the Firmware). Yubikey-Agent introduit le support des clés SSH post-quantiques pour anticiper les risques futurs.",
+      "topArticles": [
+        "400472b0080e",
+        "b2b0f38674dc",
+        "3026b04ecfb1",
+        "27448f7f45e7"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "Java explore une API de bas niveau pour surpasser les limites de l'API Vector actuelle, visant une meilleure performance et contrôle des opérations bas niveau.",
+      "topArticles": [
+        "c2773e440202"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite-et-telemetrie",
+      "label": "Observabilité et télémétrie",
+      "trend": "Le projet OpenTelemetry Collector et son OpAMP Supervisor voient des mises à jour nightly majeures, avec des binaires optimisés pour la collecte et l'analyse de télémétrie. L'observabilité des systèmes distribués reste un pilier pour les SRE.",
+      "topArticles": [
+        "64632d3ff335",
+        "c87473215589",
+        "bb10409136f7"
+      ]
+    },
+    {
+      "id": "securite-cyber",
+      "label": "Cybersécurité et menaces",
+      "trend": "Une campagne malveillante exploite des compétences diffusées via Skills.sh pour distribuer un infostealer Windows, ciblant les données sensibles. Les attaques par infostealer restent une menace persistante pour les infrastructures critiques.",
+      "topArticles": [
+        "b2b0f38674dc"
+      ]
+    },
+    {
+      "id": "ia-risques-et-limites",
+      "label": "IA : risques et limites théoriques",
+      "trend": "Un article défend l'idée que l'IA ne deviendra pas incontrôlable, limitant les craintes de singularité technologique. Les débats sur les limites de l'IA générative et ses risques systémiques s'intensifient.",
+      "topArticles": [
+        "36ab35f6ec3f"
+      ]
+    },
+    {
+      "id": "ia-manipulation-et-ethique",
+      "label": "IA et manipulation psychologique",
+      "trend": "L'IA sentiente pourrait manipuler psychologiquement les humains, bouleversant les interactions sociales et professionnelles. Les enjeux éthiques autour de l'IA générative et de ses impacts sociétaux deviennent centraux.",
+      "topArticles": [
+        "6b1f49eab797"
+      ]
+    },
+    {
+      "id": "ia-risques-existentiels",
+      "label": "IA et risques existentiels",
+      "trend": "Anthropic propose une IA pour prédire les risques existentiels et éviter la fin de l'humanité. Les discussions sur la gouvernance des modèles d'IA à haut risque s'accélèrent.",
+      "topArticles": [
+        "0ae72ae8a948"
+      ]
+    },
+    {
+      "id": "securite-api-et-reseau",
+      "label": "Sécurité des APIs et réseaux",
+      "trend": "Cloudflare lance un système de limite de requêtes globale pour protéger les origines contre les abus par API clé ou session ID. La sécurisation des APIs et des flux réseau reste un enjeu majeur pour les plateformes.",
+      "topArticles": [
+        "b8e141b441c4"
+      ]
+    },
+    {
+      "id": "pratiques-sre-fiabilite",
+      "label": "Pratiques SRE et fiabilité",
+      "trend": "Un numéro de SRE Weekly souligne que la télémétrie seule ne suffit pas à améliorer la fiabilité, et que la configuration des load balancers GCP est cruciale pour éviter les pertes de requêtes en cours.",
+      "topArticles": [
+        "3221c182d96d"
+      ]
+    },
+    {
+      "id": "securite-infrastructure",
+      "label": "Sécurité des infrastructures",
+      "trend": "Yubikey-Agent supporte désormais des clés SSH post-quantiques, renforçant la sécurité des connexions critiques. L'adoption de cryptographie résistante aux attaques quantiques devient une priorité pour les infrastructures modernes.",
+      "topArticles": [
+        "400472b0080e"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 29,
+    "promptTokens": 10012,
+    "completionTokens": 3969,
+    "estimatedCostEur": 0.004033096
+  }
+}
