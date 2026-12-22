@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T14:54:27.020Z",
+  "window": {
+    "from": "2026-12-21T14:54:27.020Z",
+    "to": "2026-12-22T14:54:27.020Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 19
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 1
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 10
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 5
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "32ddaadb5820",
+      "title": "v1.13.13",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-22T14:43:36.000Z",
+      "excerpt": "1.13.13",
+      "summary": "OpenTofu v1.13.13 corrige des bugs critiques, améliorant stabilité et compatibilité.",
+      "theme": "iac-opentofu",
+      "score": 80,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "2d4fb5f4e0c1",
+      "title": "13.4.1",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.1",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-22T14:42:44.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111006 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621 Features and enhancements Git Sync: Keep user annotations in files and report the ones it ignores #140177 , @grafana-writer[bot] Provisioning: Stop requesting branches when the branch can't be changed #140114 , @grafana-writer[bot] Bug fixes Dashboards: Fix crash when a constant variable references itself #140829 , @ivanortegaalba Dashboards: Keep row and tab variables working after undoing a layout switch #140297 , @jackeddisciple Dashboards: Reject v2 specs on v0 and v1 updates #140663 , @grafana-writer[bot] Public dashboards: Fix rendering across organizations #140559 , @grafana-writer[bot]",
+      "summary": "Grafana 13.4.1 corrige 7 vulnérabilités critiques et améliore la gestion des annotations et des variables dans les dashboards.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "736075019e10",
+      "title": "v1.12.15",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.15",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-22T14:42:19.000Z",
+      "excerpt": "1.12.15",
+      "summary": "OpenTofu v1.12.15 corrige des bugs critiques, améliorant stabilité et compatibilité Terraform.",
+      "theme": "iac-opentofu",
+      "score": 75,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "eafec1b78bf2",
+      "title": "13.3.4",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.3.4",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-22T14:41:13.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621 Bug fixes OpenFeature: Return 404 for undefined flags on the static OFREP endpoint #140450 , @grafana-writer[bot] Public dashboards: Fix rendering across organizations #140564 , @macabu",
+      "summary": "Grafana 13.3.4 corrige 7 vulnérabilités critiques et résout des bugs d'affichage pour les tableaux de bord publics.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "dadce288fba5",
+      "title": "13.2.9",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.2.9",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-22T14:41:11.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621 Bug fixes Azure Monitor: Fix metrics queries skipping the Batch API after picking a metric namespace #140864 , @bossinc Public dashboards: Fix rendering across organizations #140563 , @macabu",
+      "summary": "Grafana 13.2.9 corrige 7 vulnérabilités critiques et résout des bugs Azure Monitor et public dashboards.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "013e97621c99",
+      "title": "13.0.16",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.0.16",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-22T14:36:12.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111019 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621",
+      "summary": "Grafana 13.0.16 corrige 8 vulnérabilités de sécurité critiques, dont CVE-2026-110329.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "6ecd36038fa9",
+      "title": "12.4.18",
+      "url": "https://github.com/grafana/grafana/releases/tag/v12.4.18",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-22T14:31:04.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111019 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-142621",
+      "summary": "Grafana 12.4.18 corrige quatre vulnérabilités de sécurité critiques.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "78cdae99956c",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T14:08:25.000Z",
+      "excerpt": "",
+      "summary": "L'endométriose présente des mécanismes similaires au cancer, ouvrant de nouvelles pistes de recherche et traitements.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "sante-recherche"
+    },
+    {
+      "id": "e90cc7a92e91",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T13:38:26.000Z",
+      "excerpt": "",
+      "summary": "Linux supporte désormais les puces Apple Silicon M1 à M6, ouvrant la porte à des alternatives open source sur Mac.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "infrastructure-reseau"
+    },
+    {
+      "id": "f2ca64799453",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "url": "https://lwn.net/Articles/1115634/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T13:37:05.000Z",
+      "excerpt": "",
+      "summary": "OpenWrt 25.12.7 corrige une faille critique affectant la sécurité des routeurs.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "infrastructure-reseau"
+    },
+    {
+      "id": "9d8cbdf8c407",
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T11:50:33.000Z",
+      "excerpt": "",
+      "summary": "Un modèle de langage conçu manuellement sans apprentissage automatique, révolutionnant l'IA par sa transparence et son contrôle total.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-innovation"
+    },
+    {
+      "id": "9860aca1658f",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T11:36:06.000Z",
+      "excerpt": "",
+      "summary": "Bosch propose des APIs officielles pour contrôler ses pompes à chaleur localement ou à distance via des applications tierces.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "iot-maison-connectee"
+    },
+    {
+      "id": "bbe3d9d29189",
+      "title": "A Little Gift: Inboxctl",
+      "url": "https://xlii.space/eng/little-gift-inboxctl/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T10:27:33.000Z",
+      "excerpt": "",
+      "summary": "Inboxctl simplifie la gestion des boîtes mail avec un outil CLI léger et efficace.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "productivite-outils"
+    },
+    {
+      "id": "a9fc6654ea07",
+      "title": "Zotero 11",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T07:32:58.000Z",
+      "excerpt": "",
+      "summary": "Zotero 11 améliore la gestion des références avec une meilleure intégration et des fonctionnalités avancées.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "productivite-outils"
+    },
+    {
+      "id": "c20d3e997716",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T06:05:14.000Z",
+      "excerpt": "",
+      "summary": "Claude refuse d'auditer seul les vulnérabilités XSS sans l'outil 'Defense Access'.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "securite-audit"
+    },
+    {
+      "id": "b5e277f6b077",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T05:48:35.000Z",
+      "excerpt": "",
+      "summary": "Une injection simple pourrait inverser l'arthrose en quelques semaines selon une étude récente.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "sante-recherche"
+    },
+    {
+      "id": "5898df30591f",
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T02:39:45.000Z",
+      "excerpt": "",
+      "summary": "Près de 40 000 lieux aux États-Unis ont été renommés, reflétant des changements historiques et culturels.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "societe-donnees"
+    },
+    {
+      "id": "139e0500aea2",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "excerpt": "",
+      "summary": "DeepSeek réduit ses coûts, poussant Anthropic à influencer les régulations gouvernementales pour rester compétitive.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "economie-ia"
+    },
+    {
+      "id": "05b5b6349a62",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T02:10:43.000Z",
+      "excerpt": "",
+      "summary": "Kimi K3.2 Flash améliore les performances d'IA avec un modèle plus rapide et léger, optimisé pour le temps réel.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-models"
+    },
+    {
+      "id": "1404ce49fc3b",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612220210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612220210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-22T02:10:17.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAmp Supervisor pour le Collector OpenTelemetry, avec des binaires disponibles.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "a09cea79c1c4",
+      "title": "cmd/builder/v0.168.0-nightly.202612220210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612220210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-22T02:10:17.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec des binaires disponibles pour la branche principale.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "56ef347576d5",
+      "title": "v0.168.0-nightly.202612220210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612220210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-22T02:10:00.000Z",
+      "excerpt": "v0.168.0-nightly.202612220210: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour mineures et corrections de bugs.",
+      "theme": "observabilite",
+      "score": 60,
+      "dynamicTheme": "observabilite-securite"
+    },
+    {
+      "id": "433a2deb9b90",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T00:48:53.000Z",
+      "excerpt": "",
+      "summary": "Un modèle TTS open source, 600 à 1200 fois plus rapide et léger que les solutions existantes, avec une taille de 0,7 Mo.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-recherche"
+    },
+    {
+      "id": "8afd950883a7",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T00:09:39.000Z",
+      "excerpt": "",
+      "summary": "Anthropic lance Claude 5.6 Sonnet et Opus, optimisés pour des tâches complexes et une meilleure précision.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-models"
+    },
+    {
+      "id": "93b81fb35a5e",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "excerpt": "",
+      "summary": "Les modèles d'IA refusent désormais de partager leurs tokenizers, limitant leur réutilisation et leur auditabilité.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-transparence"
+    },
+    {
+      "id": "1570cc84b482",
+      "title": "Amazon VPC now supports custom rule limits for individual security groups",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T23:31:00.000Z",
+      "excerpt": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level limit applied to every security group and counted against the quota for security group rules per network interface. Customers who needed a larger rule count for any of the security groups would set higher rule limit at account level. This meant fewer number of security groups per network interface. With this launch, you can size each security group for the rules it needs and attach up to 16 security groups to each network interface. You can set the limit when you create a security group or change it later using the AWS CLI or AWS SDKs.",
+      "summary": "Amazon VPC permet désormais de définir des limites de règles personnalisées par groupe de sécurité, optimisant leur gestion et leur nombre.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "cloud-aws-securite"
+    },
+    {
+      "id": "26225d9fc1ea",
+      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T23:12:00.000Z",
+      "excerpt": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. Previously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Now, render farm administrators and finance teams can see idle worker costs separately from in-session costs in the Deadline Cloud usage explorer. The Deadline Cloud budget manager also counts these costs toward budget spend and threshold alerts. This gives teams a more complete view of what their fleets cost, so they can plan and control spend with confidence. Idle worker cost tracking is available in all AWS Regions where Deadline Cloud is available. To learn more, visit the AWS Deadline Cloud documentation .",
+      "summary": "AWS Deadline Cloud affiche désormais les coûts des workers inactifs dans Usage Explorer et Budget Manager, améliorant la visibilité des dépenses.",
+      "theme": "ia-contact-center",
+      "score": 60,
+      "dynamicTheme": "cloud-aws-couts"
+    },
+    {
+      "id": "e70186196148",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T20:25:00.000Z",
+      "excerpt": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts for work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases and tracing outages to their root cause. Anthropic says improved vision and spatial awareness make Claude Opus 5.6 its strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation. Claude Sonnet 5.6 is a better Sonnet for everyday work. It improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Chief of staff and personal assistant products built on Claude Sonnet 5.6 can help with a full workday of email, scheduling, and follow-ups, and it can see longer tasks through with less back and forth. Claude Sonnet 5.6 also pairs well with Claude Opus and Claude Fable. In larger agent workflows, they can hand off routine, well-defined tasks to Claude Sonnet 5.6, which lowers costs and saves Claude Opus and Claude Fable for the hardest problems. Amazon Bedrock in AWS GovCloud (US) gives you the capabilities of both models while keeping your data within AWS GovCloud (US) infrastructure, and provides access through a unified service with AWS-managed features like Guardrails and Knowledge Bases. To learn more, see the Amazon Bedrock documentation and regional availability . To get started, visit the Amazon Bedrock console i",
+      "summary": "AWS GovCloud propose désormais les modèles Claude Sonnet 5.6 et Opus 5.6 pour le codage et le travail professionnel.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "cloud-aws-ia"
+    },
+    {
+      "id": "030f7a1e4fa9",
+      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T20:13:00.000Z",
+      "excerpt": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect your brand. The expanded voice selection covers English (Ireland, New Zealand, Singapore, South Africa, and the United States), Spanish (Spain), French (Canada), German (Switzerland), Portuguese (Brazil and Portugal), Dutch (Belgium), Arabic (Saudi Arabia and the United Arab Emirates), Japanese, Indonesian, Malay, Thai, Vietnamese, Kannada, Marathi, Tamil, Telugu, Bulgarian, Croatian, Czech, Danish, Finnish, Greek, Hebrew, Hungarian, Norwegian, Polish, Romanian, Swedish, Turkish, and Ukrainian. To learn how to build voice AI experiences with Amazon Connect Customer’s agentic self-service capabilities, see the Conversational AI page . For supported languages and Region availability, see Supported languages and Availability of Connect Customer features by Region in the Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website .",
+      "summary": "Amazon Connect propose désormais 200+ voix naturelles en 36 langues pour des services clients automatisés plus réalistes et multilingues.",
+      "theme": "ia-contact-center",
+      "score": 80,
+      "dynamicTheme": "cloud-aws-contact-center"
+    },
+    {
+      "id": "b0a24a1d6057",
+      "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T20:00:00.000Z",
+      "excerpt": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative in US East (N. Virginia) updates a customer's contact information, that change is available to representatives in US West (Oregon). This consistency is maintained whether both Regions carry live traffic or one Region handles the full workload supporting business continuity. This feature is available in the US East (N. Virginia) and US West (Oregon) linked Regions. To get started, contact your AWS account team or an AWS representative. To learn more, see the Amazon Connect Administrator Guide and the Amazon Connect Customer Profiles API Reference .",
+      "summary": "Amazon Connect Customer Profiles synchronise automatiquement les données clients entre deux régions pour une continuité globale sans effort.",
+      "theme": "ia-contact-center",
+      "score": 75,
+      "dynamicTheme": "cloud-aws-contact-center"
+    },
+    {
+      "id": "27cc86e273ba",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "excerpt": "See also https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces",
+      "summary": "Partager vos logs d'agents accélère la recherche sur les LLM open-source via des traces standardisées.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-recherche"
+    },
+    {
+      "id": "945597f48594",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "excerpt": "System card: https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...",
+      "summary": "Anthropic lance Opus 5.6 et Sonnet 5.6 avec améliorations de performance et de précision.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-models"
+    },
+    {
+      "id": "3d627eddd24a",
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "source": "k8s-blog",
+      "sourceName": "Kubernetes Blog",
+      "publishedAt": "2026-12-21T18:30:00.000Z",
+      "excerpt": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true. Unfortunately, sometimes this means not being able to introduce breaking changes, even when they would protect users from unintentional deletions. kuberc solves this by letting each user opt into safer behavior, without breaking anyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited to announce that kubectl user preferences ( kuberc ) are graduating to stable in the 1.38 release. The functionality of kuberc can be divided into three main categories: Aliases let you create shorter alternatives to built-in kubectl commands, optionally with preset flags and arguments. Defaults let you set default values for kubectl flags. Credential plugin policy controls which credential plugins kubectl may execute. How it works A full description of this functionality is available in our official documentation , but this blog post should give you a quick introduction into the land of customizing kubectl. kuberc is a configuration file like any other one you may be familiar with. By default, it is located in ~/.kube/kuberc and is loaded by kubectl during every command invocation. You don't need to create it by hand, run kubectl kuberc view and if the file doesn't exist, kubectl offers to generate one: Note: Make sure to use kubectl v1.38 or later. $ kubectl kuberc view kuberc file not found at /home/user/.kube/kuberc Would you like to generate a default kuberc file with recommended options? (y/N): y Updated /home/user/.kube/kuberc Answering y will create the file with the Kubernetes recommended default options : apply commands will use --server-side by d",
+      "summary": "Kubernetes v1.38 rend stable kuberc, permettant aux utilisateurs de personnaliser kubectl via des alias, valeurs par défaut et politiques de plugins.",
+      "theme": "kubernetes",
+      "score": 95,
+      "dynamicTheme": "kubernetes-core"
+    },
+    {
+      "id": "ece79e842cbd",
+      "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T18:30:00.000Z",
+      "excerpt": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers across more regions and languages. To learn about Amazon Connect Customer’s agentic self-service capabilities and how to deliver voice AI experiences in more languages, see the Conversational AI page . For supported languages and Region availability, see Supported languages and Availability of Connect Customer features by Region in the Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website .",
+      "summary": "Amazon Connect ajoute 4 nouvelles langues (catalan, basque, galicien, cantonais) avec 18 voix IA naturelles pour élargir ses services vocaux.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "cloud-aws-contact-center"
+    },
+    {
+      "id": "f30b2c5f055d",
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T17:48:14.000Z",
+      "excerpt": "",
+      "summary": "Google lance Antigravity sur mobile pour Android et iOS, améliorant les performances des apps.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "mobile-performances"
+    },
+    {
+      "id": "4377390698f3",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-21T17:05:56.000Z",
+      "excerpt": "",
+      "summary": "Pi Roam permet de transformer un Raspberry Pi en routeur mobile 4G/5G avec basculement automatique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "infrastructure-reseau"
+    },
+    {
+      "id": "4ad7f64ed740",
+      "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T16:06:00.000Z",
+      "excerpt": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability. Participant feedback helps OpenAI refine safeguards and shape what it develops next. GPT-Ada is the first Voyager program model available on Amazon Bedrock, and eligible organizations can use it with the AWS tools and controls they already rely on. Participation during the preview is limited, and all current participants have already been notified. Access to the Voyager program is managed by OpenAI and limited to specific applications. To learn more, read the OpenAI blog.",
+      "summary": "AWS propose en préversion privée le programme OpenAI Voyager avec GPT-Ada sur Bedrock pour un accès anticipé aux modèles IA avancés.",
+      "theme": "ia-contact-center",
+      "score": 65,
+      "dynamicTheme": "cloud-aws-ia"
+    },
+    {
+      "id": "b844d891818c",
+      "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "excerpt": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases by reference ID, eliminating the need to first look up system-generated IDs. The GetCase API also returns all fields on a case by default, including their names and values. For example, developers building a custom agent workspace can use the same template name, “Billing Dispute,” to create cases across development, testing, and production environments without managing separate template IDs. Custom applications can display fields such as “Transaction Date” and “Disputed Amount” directly from the GetCase response without requiring developers to maintain mappings between field IDs and names. Existing integrations continue to work without changes. Cases is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town). To learn more and get started, visit the Cases webpage and documentation .",
+      "summary": "Amazon Connect Cases simplifie ses APIs avec des noms au lieu d'IDs, accélérant les intégrations et réduisant le code nécessaire.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "cloud-aws-contact-center"
+    },
+    {
+      "id": "b61f5c089224",
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "excerpt": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for advanced security tasks. GPT-6.2 Cyber helps defenders determine which vulnerabilities can actually be exploited, so they can prioritize remediation. In OpenAI's November preview, GPT-6.2 Cyber outperformed GPT-6 Cyber on ExploitGym, a benchmark that measures real-world exploitability of known vulnerabilities. GPT-6.2 Cyber also improves at binary reverse engineering, helping researchers understand how a compiled program behaves when they cannot inspect its source code. The model is trained to respect the scope of a security review, following the researcher's defined limits on which systems it may test, including when another reachable service falls outside the authorized scope. The model runs on Bedrock's inference engine with zero-operator access (ZOA) enforced at the chip during inference and supports Private Safety Processing (PSP), now in preview. With PSP, inputs and outputs that Amazon Bedrock retains for automated safety review can stay in your own Amazon S3 bucket, encrypted with your own AWS KMS key, so you control who can access it. The review is automated: AWS and OpenAI personnel don't read your inputs, outputs, or the model's responses. Daybreak Red: GPT-6.2 Cyber is now available to eligible customers on Amazon Bedrock in supported AWS Regions. For the list of AWS Regions, see Models support by AWS Region in Amazon Bedrock . Access to the models requires enrollment in Daybreak access from OpenAI. To apply, complete the OpenAI application form or contact your AWS account team. Once approved, work with your account team to request access on AWS. To learn more, visit the OpenAI models documentation . For more information on Private Safety Processing (preview),",
+      "summary": "OpenAI propose GPT-6.2 Cyber sur Amazon Bedrock pour analyser les vulnérabilités exploitables et le reverse engineering binaire.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "cloud-aws-ia"
+    },
+    {
+      "id": "a881e6c899af",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "excerpt": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality visual artifacts for work. Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases and tracing outages to their root cause. Anthropic says improved vision and spatial awareness make Claude Opus 5.6 its strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation. Claude Sonnet 5.6 is a better Sonnet for everyday work. Chief of staff and personal assistant products built on Claude Sonnet 5.6 can help with a full workday of email, scheduling, and follow-ups. It can see longer tasks through with less back and forth. Claude Sonnet 5.6 also pairs well with Claude Opus and Claude Fable. Claude Opus and Claude Fable can pass smaller, well-defined tasks to Claude Sonnet 5.6. In larger agent workflows, they can hand off routine, well-defined tasks to Sonnet, which lowers costs and saves Claude Opus and Claude Fable for the hardest problems. Customers have two ways to access both models: Amazon Bedrock and Claude Platform on AWS. Amazon Bedrock gives you the capabilities of both models while keeping your data within AWS infrastructure and provides access through a unified service with AWS-managed features like Guardrails and Knowledge Bases. To learn more, see the Amazon Bedrock documentation and regional availability. Claude Platform on AWS gives you direct access to Anthropic's native platform experience an",
+      "summary": "AWS propose désormais les modèles Claude Sonnet 5.6 et Opus 5.6 pour le codage, l'ingénierie et les tâches professionnelles complexes.",
+      "theme": "ia-contact-center",
+      "score": 80,
+      "dynamicTheme": "cloud-aws-ia"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Grafana publie plusieurs correctifs de sécurité critiques (7 vulnérabilités par version) sur ses releases 12.x à 13.x, incluant des résolutions pour des bugs d'affichage et des vulnérabilités Azure Monitor. OpenTelemetry Collector sort des versions nightly (v0.168.0) avec des mises à jour mineures et corrections de bugs.",
+      "topArticles": [
+        "2d4fb5f4e0c1",
+        "eafec1b78bf2",
+        "013e97621c99",
+        "dadce288fba5",
+        "6ecd36038fa9"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Amazon Connect étend ses fonctionnalités avec des voix IA naturelles (200+ voix en 36 langues), des APIs simplifiées pour Cases, et une synchronisation globale des données clients. AWS propose également des modèles IA avancés (Claude Sonnet 5.6, Opus 5.6) et des outils comme GPT-6.2 Cyber pour l'analyse de vulnérabilités.",
+      "topArticles": [
+        "b61f5c089224",
+        "030f7a1e4fa9",
+        "a881e6c899af",
+        "b0a24a1d6057",
+        "e70186196148"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "OpenTofu publie deux releases (v1.13.13 et v1.12.15) corrigeant des bugs critiques et améliorant la stabilité et la compatibilité avec Terraform. Ces mises à jour sont essentielles pour les équipes utilisant OpenTofu en production.",
+      "topArticles": [
+        "32ddaadb5820",
+        "736075019e10"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38 stabilise kuberc (kubectl user preferences), permettant une personnalisation avancée de kubectl via des alias, valeurs par défaut et politiques de plugins. Cette évolution simplifie la gestion des configurations et renforce la cohérence des opérations.",
+      "topArticles": [
+        "3d627eddd24a"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Amazon VPC introduit des limites de règles personnalisées par groupe de sécurité, optimisant la gestion des politiques de sécurité et réduisant les risques de saturation des règles.",
+      "topArticles": [
+        "1570cc84b482"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite-securite",
+      "label": "Observabilité et sécurité des outils de monitoring",
+      "trend": "Grafana et OpenTelemetry Collector publient plusieurs correctifs de sécurité critiques (7 vulnérabilités pour Grafana, mises à jour nightly pour le Collector). Les versions ciblent des failles affectant les dashboards publics, Azure Monitor et les annotations.",
+      "topArticles": [
+        "2d4fb5f4e0c1",
+        "eafec1b78bf2",
+        "013e97621c99",
+        "dadce288fba5",
+        "6ecd36038fa9"
+      ]
+    },
+    {
+      "id": "cloud-aws-ia",
+      "label": "Intelligence artificielle et modèles sur AWS",
+      "trend": "AWS propose plusieurs modèles IA avancés (Claude Sonnet/Opus 5.6, GPT-6.2 Cyber) sur Bedrock, incluant des fonctionnalités pour le codage, l'analyse de vulnérabilités et des services gouvernementaux. Des APIs officielles pour pompes à chaleur Bosch sont aussi disponibles.",
+      "topArticles": [
+        "b61f5c089224",
+        "a881e6c899af",
+        "e70186196148",
+        "4ad7f64ed740"
+      ]
+    },
+    {
+      "id": "cloud-aws-contact-center",
+      "label": "Services clients et expérience utilisateur sur AWS",
+      "trend": "Amazon Connect enrichit ses fonctionnalités avec 200+ voix naturelles en 36 langues, une synchronisation globale des données clients et des APIs simplifiées pour les intégrations. Ces évolutions visent à améliorer l'expérience client multilingue et résiliente.",
+      "topArticles": [
+        "030f7a1e4fa9",
+        "b0a24a1d6057",
+        "ece79e842cbd",
+        "b844d891818c"
+      ]
+    },
+    {
+      "id": "infrastructure-reseau",
+      "label": "Infrastructure réseau et compatibilité matérielle",
+      "trend": "Linux étend son support aux puces Apple Silicon M1-M6, tandis que OpenWrt corrige une faille critique sur ses routeurs. Ces évolutions élargissent les options open source pour les environnements hybrides et embarqués.",
+      "topArticles": [
+        "e90cc7a92e91",
+        "f2ca64799453",
+        "4377390698f3"
+      ]
+    },
+    {
+      "id": "ia-models",
+      "label": "Modèles d'IA et performances",
+      "trend": "Anthropic lance plusieurs versions de ses modèles (Claude 5.6 Sonnet/Opus, Kimi K3.2 Flash) avec des améliorations de performance et de précision. Ces évolutions ciblent des tâches complexes et le temps réel.",
+      "topArticles": [
+        "05b5b6349a62",
+        "8afd950883a7",
+        "945597f48594"
+      ]
+    },
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures de solutions DevOps et IaC",
+      "trend": "Plusieurs mises à jour critiques pour OpenTofu (v1.13.13 et v1.12.15) sont publiées aujourd'hui, ciblant des bugs de stabilité et de compatibilité avec Terraform. Ces versions renforcent la fiabilité des infrastructures gérées par IaC.",
+      "topArticles": [
+        "32ddaadb5820",
+        "736075019e10"
+      ]
+    },
+    {
+      "id": "cloud-aws-securite",
+      "label": "Sécurité et optimisation des coûts sur AWS",
+      "trend": "Amazon VPC introduit des limites de règles personnalisables par groupe de sécurité, tandis qu'AWS Deadline Cloud affiche désormais les coûts des workers inactifs. Ces fonctionnalités améliorent la gouvernance et la visibilité des dépenses cloud.",
+      "topArticles": [
+        "1570cc84b482"
+      ]
+    },
+    {
+      "id": "kubernetes-core",
+      "label": "Évolutions et stabilité de Kubernetes",
+      "trend": "Kubernetes v1.38 rend stable kuberc, permettant aux utilisateurs de personnaliser kubectl via des alias, valeurs par défaut et politiques de plugins. Cette fonctionnalité renforce l'expérience utilisateur et la productivité des équipes SRE.",
+      "topArticles": [
+        "3d627eddd24a"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 42,
+    "promptTokens": 16974,
+    "completionTokens": 5791,
+    "estimatedCostEur": 0.006319848000000001
+  }
+}
