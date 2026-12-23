@@ -1,0 +1,740 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T14:46:03.775Z",
+  "window": {
+    "from": "2026-12-22T14:46:03.775Z",
+    "to": "2026-12-23T14:46:03.775Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 21
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 1
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 5
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 3
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 1
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "af21fd9b9415",
+      "title": "What Claude 3D Builds produces",
+      "url": "https://compilecad.com/claude-3d-builds",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T14:08:29.000Z",
+      "excerpt": "",
+      "summary": "Claude 3D Builds automatise la génération de code 3D et d'objets 3D à partir de prompts textuels.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "generation-3d-ia"
+    },
+    {
+      "id": "caf11fb46704",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "excerpt": "",
+      "summary": "Inferrax exécute un modèle MoE de 95 milliards de paramètres en 23 GiB grâce à Rust et Metal 4.1.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "infrastructure-llm"
+    },
+    {
+      "id": "5b086dd47614",
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "url": "https://sunfield.dev/alexandria",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T13:25:58.000Z",
+      "excerpt": "",
+      "summary": "Une bibliothèque antique d'Alexandrie navigable en 3D procédurale via Three.js, dans seulement 154 Ko.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "generation-3d-ia"
+    },
+    {
+      "id": "f56d2de5913d",
+      "title": "The Great AI Freakout Is Coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T13:24:42.000Z",
+      "excerpt": "",
+      "summary": "L'IA générative va déclencher une panique massive chez les utilisateurs et entreprises d'ici 2025.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "panique-ia-2025"
+    },
+    {
+      "id": "838522de5eff",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "excerpt": "",
+      "summary": "Claude 5.6 supprime les sorties JSON garanties et facture en cas d'échec, impactant les workflows automatisés.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "evolution-llm"
+    },
+    {
+      "id": "d42adcb803fc",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T13:18:34.000Z",
+      "excerpt": "",
+      "summary": "Hacker News cache des fonctionnalités non documentées comme les filtres avancés ou les raccourcis clavier.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "outils-communautaires"
+    },
+    {
+      "id": "d9b9c1be5ee8",
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T12:58:14.000Z",
+      "excerpt": "",
+      "summary": "Anthropic vend massivement ses cryptos, impactant les marchés et les investisseurs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "crypto-economie"
+    },
+    {
+      "id": "96dc5e10ac3d",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T12:36:47.000Z",
+      "excerpt": "",
+      "summary": "Les entreprises développent des implants cochléaires entièrement invisibles, révolutionnant l'accessibilité auditive.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "innovation-medicale"
+    },
+    {
+      "id": "fce5b6c2268f",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T12:33:51.000Z",
+      "excerpt": "",
+      "summary": "Le Royaume-Uni archive désormais 100 milliards de pages web pour préserver l'histoire numérique nationale.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "archivage-web"
+    },
+    {
+      "id": "587bcae66249",
+      "title": "Building a Flying Whale",
+      "url": "https://uzupan.com/projects/flying-whale/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T12:14:13.000Z",
+      "excerpt": "",
+      "summary": "Un dirigeable géant autonome de 150 mètres conçu pour transporter des charges lourdes sur de longues distances.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "innovation-transport"
+    },
+    {
+      "id": "ace4e083f5cd",
+      "title": "Show HN: Cubicles",
+      "url": "https://karimmaassen.com/cubicles/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T11:58:33.000Z",
+      "excerpt": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.",
+      "summary": "Un jeu web rétro inspiré de Yoshi's Cookie, recréé après 15 ans grâce à l'IA.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "retro-gaming-ia"
+    },
+    {
+      "id": "0bc24f4eeb48",
+      "title": "How the Clipboard Works (2022)",
+      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T10:34:21.000Z",
+      "excerpt": "",
+      "summary": "Le presse-papiers stocke temporairement des données entre copier-coller, géré par le système d'exploitation ou des applications tierces.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "systemes-fondamentaux"
+    },
+    {
+      "id": "d38afb3cca88",
+      "title": "The PhD System in Mathematics",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T09:36:47.000Z",
+      "excerpt": "",
+      "summary": "Le système de doctorat en mathématiques évolue avec le projet Langlands Lab pour moderniser la recherche.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "recherche-academique"
+    },
+    {
+      "id": "ba04b61c7fea",
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T07:44:01.000Z",
+      "excerpt": "",
+      "summary": "Microsoft cartographie 1,4 milliard de bâtiments dans le monde d’ici 2026 pour améliorer ses services cloud et géolocalisés.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cartographie-geospatial"
+    },
+    {
+      "id": "a215c4d26077",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T07:10:24.000Z",
+      "excerpt": "",
+      "summary": "Baldur's Gate II sort en 2026, modernisant l'RPG classique avec des graphismes et mécaniques revus.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "jeux-video"
+    },
+    {
+      "id": "73abdadf97ba",
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T07:02:00.000Z",
+      "excerpt": "",
+      "summary": "GitHub devient accessible depuis des hôtes IPv6-only, simplifiant l'accès pour les utilisateurs sans IPv4.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "reseaux-ipv6"
+    },
+    {
+      "id": "5e9662d8af22",
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T06:36:28.000Z",
+      "excerpt": "",
+      "summary": "La compression ciblée des modèles d'IA réduit les besoins en calculs, multipliant leur efficacité énergétique et leur déploiement.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "optimisation-ia"
+    },
+    {
+      "id": "e73662f8cc69",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T06:27:34.000Z",
+      "excerpt": "",
+      "summary": "Kimi 3.2 Flash améliore les performances des modèles d'IA avec une latence réduite et une efficacité accrue.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "infrastructure-llm"
+    },
+    {
+      "id": "e3459f7714b3",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T04:44:21.000Z",
+      "excerpt": "",
+      "summary": "UTM 5 ajoute des instantanés et des VM jetables sur Apple Virtualization, simplifiant la gestion des environnements.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "virtualisation-apple"
+    },
+    {
+      "id": "252ab46fe8eb",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612230210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612230210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-23T02:10:30.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAmp Supervisor pour le Collector OpenTelemetry, incluant des binaires.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "5a0ef92d1362",
+      "title": "cmd/builder/v0.168.0-nightly.202612230210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612230210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-23T02:10:30.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec des binaires disponibles.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "90c8c9063328",
+      "title": "v0.168.0-nightly.202612230210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612230210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-23T02:10:15.000Z",
+      "excerpt": "v0.168.0-nightly.202612230210: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour mineures et corrections de bugs.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "394d60067dc3",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T00:49:00.000Z",
+      "excerpt": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to contact AWS Support to reopen a closed account. To reopen an account, sign in as the root user and choose Reopen account on the Account page of the AWS Management Console. If the account has a linked AWS GovCloud (US) account, the AWS GovCloud (US) account also reopens. Users with the required permissions in the management account can attach a service control policy (SCP) to prevent member accounts from reopening themselves. If a member account was closed from the management account, contact AWS Support from the management account to reopen it. To learn more, see Reopen an AWS account in the AWS Account Management Reference Guide. Self-service account reopening is available in all AWS Regions except the AWS GovCloud (US) Regions and the China Regions.",
+      "summary": "AWS permet désormais de rouvrir soi-même un compte fermé dans la période post-fermeture, sans contacter le support.",
+      "theme": "ccaas-aws-connect",
+      "score": 75,
+      "dynamicTheme": "gestion-cloud-aws"
+    },
+    {
+      "id": "a6e8715b5822",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "excerpt": "",
+      "summary": "Mistral lance Max-Tier à 1 800 $ pour un usage intensif de Vibe, ciblant les entreprises.",
+      "theme": "ia-contact-center",
+      "score": 80,
+      "dynamicTheme": "economie-ia"
+    },
+    {
+      "id": "0fa2b8f12d2b",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-22T20:50:57.000Z",
+      "excerpt": "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF. Over the last few weeks, we have seen more attacks from agentic offensive frameworks such as ARTEX . They chain off-the-shelf scanners, mine a site&#x27;s JavaScript for API routes, and rotate tools and IP addresses as they go. Most of their requests match no signature and look harmless on their own. The attack is in the pattern: one client requests /backup.zip , /db.sql , and /.env , tries a few passwords on the login page, then calls /api/admin/users . When an IP address gets blocked, the requests continue from a new one, with a different TLS fingerprint, picking up where the last one stopped. A traditional WAF is not built to see that pattern. Spotting it requires following the activity of a client, or a group of clients, across many requests over a period of time. In other words, it requires stateful detection. Today, we are announcing Autonomous WAF, a new capability of Cloudflare WAF that analyzes a zone&#x27;s traffic over time to identify anomalies, stateful attacks, and agentic vulnerability scanning. This first release is in closed beta and it detects this activity, alerts the application owner, and recommends a WAF rule to block further attempts. It does not block or challenge any traffic by default. If you would like to try it, reach out to your account team. Future plans include fully automating the loop ahead of general availability, allowing Autonomous WAF to deploy temporary rules independently and cut mitigation time from first probe down to minutes. Attacks you can&#x27;t see one request at a time Since early December, Autonomous WAF has been analyzing tra",
+      "summary": "Cloudflare lance Autonomous WAF pour détecter les attaques par motifs via une analyse stateful des requêtes, bloquant les outils offensifs comme ARTEX.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-cloudflare"
+    },
+    {
+      "id": "2327ce81eb29",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-22T20:00:00.000Z",
+      "excerpt": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Rows become queryable in about a minute by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB. To see where direct streaming ingestion is available, visit the S3 Tables documentation . You can get started using the AWS CLI, AWS SDKs, or the S3 Tables API. For pricing details, visit the S3 pricing page . To learn more, visit the S3 Tables overview page and documentation .",
+      "summary": "Amazon S3 Tables permet désormais d'écrire directement des lignes dans Iceberg via PutRows dans 9 régions AWS, réduisant les coûts jusqu'à 80%.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "stockage-donnees"
+    },
+    {
+      "id": "4016960f435f",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-star... Starship Flight 16 - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451 (135 comments)",
+      "summary": "SpaceX réussit l'atterrissage simultané des deux étages de Starship, marquant une avancée majeure pour les vols spatiaux réutilisables.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "innovation-aerospatiale"
+    },
+    {
+      "id": "1b292d51fb2d",
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "excerpt": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set of terms documents belonged to a single app client, which meant copying the same settings for every app client and deleting a style to change an app client's branding. Now you can create a style once, assign it to up to 100 app clients, and update it once for all of them. For example, a company with separate web, mobile, and partner app clients can keep one brand across all three. Terms of use and privacy policy documents work the same way, and you can switch an app client to a different style or set of terms documents without deleting the existing branding style. Shared branding styles and terms documents are available in all AWS Regions where Amazon Cognito managed login is available. You can assign them with the Amazon Cognito console , API , AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see Apply branding to managed login pages .",
+      "summary": "Amazon Cognito permet désormais de partager un style de branding et des documents de conditions entre plusieurs clients d'application.",
+      "theme": "ccaas-aws-connect",
+      "score": 60,
+      "dynamicTheme": "authentification-cloud"
+    },
+    {
+      "id": "f3c00860c53b",
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "source": "k8s-blog",
+      "sourceName": "Kubernetes Blog",
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "excerpt": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser. The feature needs support in the container runtime. CRI-O supports it starting with v1.38, and containerd support is in progress (see container runtime support ). Why pull seccomp profiles from a registry? A Localhost seccomp profile has to exist as a file on every node that might run the Pod. Getting it there means baking it into the node image, copying it with a privileged DaemonSet, or running the Security Profiles Operator to sync it. In each case, the profile lives apart from the workload that needs it. It ships on a different schedule than the application, and on a node that misses the file, the container cannot start. Registries already solve this problem for images. A profile in a registry sits next to the application images, gets versioned, can be signed and mirrored with the same tools, and is pulled with the same credentials. Because the reference is pinned by digest, the Pod spec names exactly one profile, and that profile changes only when you change the reference. How it works A Pod or a container references the profile like this: securityContext : seccompProfile : type : OCI oci : ref : registry.example.com/profiles/app@sha256:<digest> The oci.ref field must name the registry and be pinned by a sha256 , sha384 or sha512 digest. The API server rejects tags and references without a registry. Before the kubelet creates the Pod sandbox, it asks the container runtime to pull every referenced profile through a new CRI call, PullSecurityProfile , with the",
+      "summary": "Kubernetes v1.38 permet de charger des profils seccomp depuis des registries OCI, simplifiant leur gestion et leur versioning.",
+      "theme": "kubernetes",
+      "score": 92,
+      "dynamicTheme": "securite-kubernetes"
+    },
+    {
+      "id": "a147d9c3adc4",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-22T18:28:16.000Z",
+      "excerpt": "Cloudflare Realtime is a toolkit that lets developers build highly performant, worldwide real-time products. This post is related to two of the underlying services: The first is stun.cloudflare.com , which is open to anyone on the Internet, and tells you the source IP address and port observed by the STUN server. If another peer can’t reach it, we provide a second service, turn.cloudflare.com , that relays data from one peer to the other. TURN is also reachable worldwide , but requires authentication. Both services are the most performant on the market , but they need to be resilient, not just fast. To protect them, we built a network filter that drops traffic from very high-rate sources without adding any latency to other users relying on these services. Building a protection suitable for real-time products is challenging, since it must not introduce any latency for users. Here’s how we built UDP protection for Realtime. Are UDP floods still a thing? DoS attacks can be nasty. The first time I suffered from one was when I was 15 years old, playing Call of Duty. For some reason, someone from the opposite team held a grudge against me. The guy managed to find my IP address and flood it with tens of thousands of packets per second, which was more than enough to bring my poor Wi-Fi down, my router overwhelmed by all this incoming traffic. Fast forward a few years, real-time products like multiplayer games or media servers are often targeted by such attacks because, contrary to classic HTTP traffic, real-time streaming involves ingesting and forwarding a really high throughput of traffic with as little latency as possible and most often uses UDP as its first-class citizen transport protocol. (See this article for more details about UDP-based DoS attacks .) Our edge network is a natural fit for distributed media, which led us to introduce Cloudflare Realtime. Common uses for it are video conferencing, video game networking, or cloud gaming (my favorite demo is our cloud g",
+      "summary": "Cloudflare a déployé un filtre réseau pour bloquer les attaques UDP flood sur ses services STUN/TURN sans ajouter de latence aux utilisateurs.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-cloudflare"
+    },
+    {
+      "id": "1265d5ae169e",
+      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-22T18:24:00.000Z",
+      "excerpt": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3. For a full list of AWS Regions where Amazon S3 Files is available, visit the AWS Capabilities tool . To learn more, visit the product and documentation pages.",
+      "summary": "Amazon S3 Files est désormais disponible dans le cloud souverain européen d'AWS, permettant un accès direct aux données S3 via un système de fichiers.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "souverainete-cloud"
+    },
+    {
+      "id": "2ed6ed788192",
+      "title": "13.1.13",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.1.13",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-22T18:11:08.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111019 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621",
+      "summary": "Grafana 13.1.13 corrige 8 vulnérabilités critiques de sécurité, dont CVE-2026-110329.",
+      "theme": "observabilite",
+      "score": 98,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "02832e912cd9",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "excerpt": "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged. By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets. Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1. The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies. This shift to AI-powered attacks has exposed where cyber defenses are thinnest. First, threat actors are focusing on staging, development, test, and quality assurance sites. Credentials stolen in bulk are tipping the status quo in the threat actor’s favor, while AOFs effortlessly turn routine error messages into detailed attack guides. Finally, web application attacks are shifting away from SQL injection and towards business logic flaws. We’ll start by sharing what we are seeing and then offer important guidance on actions to take now to protect against these fast-moving threats. Agentic offensive frameworks are actively targeting non-production environments Attackers are targeting domains, subdomains, and IP ranges that lack edge defenses. These are almost always non-production environments that lack the strict monitoring, patching, or access controls of production. Yet they frequently contain production code, credentials, or cloned data. User acceptance testing portals, public pull-request preview URLs, default routes, and even forgotten regional APIs have become prime targets for large-scale data exfiltration. Non-production systems need production-level security or, better yet, an identity-gated edge to protect these sites from threat actors. To convey how such attacks are carried out, we share here an actual, anonymized attack based on a recent c",
+      "summary": "Les attaques cyber boostées par l'IA explosent, ciblant les environnements non-prod et exploitant les failles logiques métiers.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "cybersecurite-ia"
+    },
+    {
+      "id": "f6c6ec287b07",
+      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "excerpt": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. You can upgrade your database using Amazon RDS Blue/Green Deployments , in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the Amazon RDS for PostgreSQL User Guide . Amazon RDS for PostgreSQL makes it simple to set up, operate, and scale PostgreSQL deployments in the cloud. Create or update a fully managed Amazon RDS database in the Amazon RDS Management Console or by using the AWS Command Line Interface (AWS CLI).",
+      "summary": "AWS étend le support des versions mineures PostgreSQL 11, 12 et 13 jusqu'en 2026 pour corriger vulnérabilités et bugs.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "32ddaadb5820",
+      "title": "v1.13.13",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-22T15:08:45.000Z",
+      "excerpt": "SECURITY ADVISORIES: Resolved GHSA-3mc8-9hxh-qf8w Full Changelog : v1.13.12...v1.13.13",
+      "summary": "OpenTofu v1.13.13 corrige une faille de sécurité (GHSA-3mc8-9hxh-qf8w) signalée dans la version précédente.",
+      "theme": "iac-opentofu",
+      "score": 88,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "736075019e10",
+      "title": "v1.12.15",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.15",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-22T14:56:10.000Z",
+      "excerpt": "SECURITY ADVISORIES: Resolved GHSA-3mc8-9hxh-qf8w Full Changelog : v1.12.14...v1.12.15",
+      "summary": "OpenTofu v1.12.15 corrige une faille de sécurité critique (GHSA-3mc8-9hxh-qf8w) signalée dans la version précédente.",
+      "theme": "iac-opentofu",
+      "score": 88,
+      "dynamicTheme": "releases-majeures"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Les releases nightly du Collector OpenTelemetry (v0.168.0) et du builder intègrent des binaires et des corrections mineures. Grafana 13.1.13 corrige 8 vulnérabilités critiques. Amazon S3 Tables étend son support d'écriture directe dans Apache Iceberg à 9 régions AWS.",
+      "topArticles": [
+        "2ed6ed788192",
+        "252ab46fe8eb",
+        "5a0ef92d1362",
+        "90c8c9063328",
+        "2327ce81eb29"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & Supply Chain",
+      "trend": "Cloudflare lance Autonomous WAF pour détecter les attaques par motifs via une analyse stateful, bloquant des outils offensifs comme ARTEX. Cloudflare renforce aussi sa protection contre les attaques UDP flood sur ses services STUN/TURN sans latence. Analyse des attaques cyber boostées par l'IA ciblant les environnements non-prod.",
+      "topArticles": [
+        "0fa2b8f12d2b",
+        "02832e912cd9",
+        "a147d9c3adc4"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "OpenTofu publie deux versions (v1.13.13 et v1.12.15) corrigeant une faille de sécurité critique (GHSA-3mc8-9hxh-qf8w) signalée dans les versions précédentes.",
+      "topArticles": [
+        "32ddaadb5820",
+        "736075019e10"
+      ]
+    },
+    {
+      "id": "ccaas-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "AWS permet de rouvrir soi-même un compte Amazon Connect fermé dans la période post-fermeture. Partage de branding et documents de conditions entre plusieurs clients d'application via Amazon Cognito.",
+      "topArticles": [
+        "394d60067dc3",
+        "1b292d51fb2d"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38 introduit en alpha la possibilité de charger des profils seccomp directement depuis des registries OCI, simplifiant la gestion des politiques de sécurité pour les pods.",
+      "topArticles": [
+        "f3c00860c53b"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "AWS étend le support des versions mineures PostgreSQL 11, 12 et 13 jusqu'en 2026 pour corriger vulnérabilités et bugs, impactant les environnements Java/JVM utilisant ces bases.",
+      "topArticles": [
+        "f6c6ec287b07"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Mistral lance Max-Tier à 1 800 $ pour un usage intensif de Vibe, ciblant les entreprises dans le domaine du contact center et des agents virtuels.",
+      "topArticles": [
+        "a6e8715b5822"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures et mises à jour critiques",
+      "trend": "Plusieurs composants majeurs voient des mises à jour critiques aujourd'hui, notamment des correctifs de sécurité pour Grafana et OpenTofu, ainsi que des versions nightly du Collector OpenTelemetry. Ces releases impactent directement les pipelines de déploiement et la stabilité des infrastructures.",
+      "topArticles": [
+        "2ed6ed788192",
+        "252ab46fe8eb",
+        "5a0ef92d1362",
+        "90c8c9063328",
+        "32ddaadb5820"
+      ]
+    },
+    {
+      "id": "infrastructure-llm",
+      "label": "Infrastructure pour modèles de langage",
+      "trend": "Les avancées en infrastructure pour LLM se multiplient avec des solutions comme Inferrax (Rust/Metal 4.1) ou Kimi 3.2 Flash, optimisant l'exécution de modèles massifs. Ces innovations réduisent les coûts de calcul et améliorent l'efficacité énergétique, un enjeu clé pour les déploiements à grande échelle.",
+      "topArticles": [
+        "caf11fb46704",
+        "e73662f8cc69"
+      ]
+    },
+    {
+      "id": "generation-3d-ia",
+      "label": "Génération 3D par IA",
+      "trend": "L'automatisation de la génération d'objets 3D et d'environnements via IA progresse rapidement. Des outils comme Claude 3D Builds ou des projets procéduraux en Three.js (ex. bibliothèque d'Alexandrie) montrent une démocratisation de la 3D générative, avec des applications potentielles en simulation et visualisation.",
+      "topArticles": [
+        "af21fd9b9415",
+        "5b086dd47614"
+      ]
+    },
+    {
+      "id": "securite-cloudflare",
+      "label": "Sécurité et protection des services cloud",
+      "trend": "Cloudflare renforce ses capacités de protection avec Autonomous WAF (analyse stateful) et un filtre UDP flood pour ses services temps réel. Ces innovations ciblent les attaques modernes, notamment celles boostées par l'IA, et réduisent les risques pour les infrastructures exposées.",
+      "topArticles": [
+        "0fa2b8f12d2b",
+        "a147d9c3adc4"
+      ]
+    },
+    {
+      "id": "stockage-donnees",
+      "label": "Évolution des systèmes de stockage",
+      "trend": "Amazon S3 Tables étend son support pour Apache Iceberg dans 9 régions, permettant des écritures directes et réduisant les coûts jusqu'à 80%. Par ailleurs, Amazon S3 Files arrive dans le cloud souverain européen, offrant un accès direct aux données S3 via un système de fichiers.",
+      "topArticles": [
+        "2327ce81eb29"
+      ]
+    },
+    {
+      "id": "cybersecurite-ia",
+      "label": "Cybersécurité et IA offensive",
+      "trend": "Les attaques cyber exploitant l'IA deviennent une menace majeure, ciblant les environnements non-prod et les failles logiques métiers. Les acteurs comme Cloudflare documentent ces risques et proposent des contre-mesures adaptées, soulignant l'évolution des tactiques offensives.",
+      "topArticles": [
+        "02832e912cd9"
+      ]
+    },
+    {
+      "id": "gestion-cloud-aws",
+      "label": "Gestion et gouvernance cloud (AWS)",
+      "trend": "AWS introduit des fonctionnalités clés comme le réouverture autonome des comptes fermés ou le partage de branding pour Cognito. Ces évolutions visent à simplifier la gestion multi-clients et à améliorer l'expérience utilisateur dans des environnements cloud complexes.",
+      "topArticles": [
+        "394d60067dc3"
+      ]
+    },
+    {
+      "id": "securite-kubernetes",
+      "label": "Sécurité des conteneurs et Kubernetes",
+      "trend": "Kubernetes v1.38 introduit une fonctionnalité alpha pour charger des profils seccomp depuis des registries OCI, simplifiant la gestion des politiques de sécurité. Cette approche centralisée améliore la cohérence et la traçabilité des configurations de sécurité dans les clusters.",
+      "topArticles": [
+        "f3c00860c53b"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 38,
+    "promptTokens": 15025,
+    "completionTokens": 5607,
+    "estimatedCostEur": 0.0058596640000000005
+  }
+}

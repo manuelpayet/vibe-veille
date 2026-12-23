@@ -1,6 +1,13 @@
 {
   "veilles": [
     {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T14:46:03.775Z",
+      "file": "veille-2026-12-23.json",
+      "articlesCount": 36,
+      "sourcesCount": 23
+    },
+    {
       "date": "2026-12-22",
       "generatedAt": "2026-12-22T14:54:27.020Z",
       "file": "veille-2026-12-22.json",
