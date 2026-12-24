@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T14:46:38.432Z",
+  "window": {
+    "from": "2026-12-23T14:46:38.432Z",
+    "to": "2026-12-24T14:46:38.432Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 21
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 1
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 7
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 1
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "4db8d3602c3a",
+      "title": "Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T14:10:34.000Z",
+      "excerpt": "",
+      "summary": "Rust 1.101.0 est sorti avec des améliorations de stabilité et de performances pour les développeurs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "languages-outils-devops"
+    },
+    {
+      "id": "d7b04f0e5a16",
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T13:33:24.000Z",
+      "excerpt": "",
+      "summary": "Loyal Puli 1.5 améliore la gestion des workflows cloud avec une orchestration plus efficace et simplifiée.",
+      "theme": "hors-sujet",
+      "score": 30,
+      "dynamicTheme": "orchestration-cloud-native"
+    },
+    {
+      "id": "19a060372fef",
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T13:12:45.000Z",
+      "excerpt": "",
+      "summary": "BUSE permet de gérer des périphériques bloc directement en espace utilisateur, simplifiant les tests et le développement.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "devices-peripheriques-uspace"
+    },
+    {
+      "id": "136f15c289a8",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T12:47:51.000Z",
+      "excerpt": "",
+      "summary": "OpenAI interdit la composition musicale via Codex, limitant les usages créatifs de son modèle.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "restrictions-ia-creative"
+    },
+    {
+      "id": "c0a3720a89ed",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T11:45:46.000Z",
+      "excerpt": "",
+      "summary": "Les lunettes connectées de Meta sont interdites aux Pays-Bas pour violation de la vie privée.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "regulations-privacy-tech"
+    },
+    {
+      "id": "7e080304ea3d",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T11:35:41.000Z",
+      "excerpt": "",
+      "summary": "Un juge néerlandais interdit immédiatement les lunettes Meta en raison de violations de la vie privée.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "regulations-privacy-tech"
+    },
+    {
+      "id": "d259095bd86a",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T11:33:09.000Z",
+      "excerpt": "",
+      "summary": "Nvidia se positionne désormais comme un acteur clé des modèles d'IA de pointe, élargissant son champ d'action au-delà des GPU.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-model-frontier"
+    },
+    {
+      "id": "721b371fe84c",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T11:28:35.000Z",
+      "excerpt": "",
+      "summary": "Les lunettes Meta sont interdites à la vente aux Pays-Bas pour non-respect des règles de protection des données.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "regulations-privacy-tech"
+    },
+    {
+      "id": "ba8fd74d4c41",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T11:23:22.000Z",
+      "excerpt": "",
+      "summary": "Un tribunal néerlandais interdit à Meta de vendre ses lunettes connectées aux Pays-Bas dès 2026 pour non-respect du RGPD.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "regulations-privacy-tech"
+    },
+    {
+      "id": "8097098cc0a4",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T11:07:04.000Z",
+      "excerpt": "",
+      "summary": "Un développeur a reconstruit en 3D un tronçon de 5,3 km du Mur de Berlin avec ses graffitis de 1984.",
+      "theme": null,
+      "score": null
+    },
+    {
+      "id": "634390f098f1",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T10:20:46.000Z",
+      "excerpt": "",
+      "summary": "Une nouvelle technologie diagnostique quatre maladies mortelles en une heure avec très peu de sang.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "healthtech-diagnostics"
+    },
+    {
+      "id": "40449e30a4d7",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T08:12:25.000Z",
+      "excerpt": "",
+      "summary": "Samsung restreint l'accès à l'API SmartThings via un paywall, impactant les intégrations tierces.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "api-paywalls-integrations"
+    },
+    {
+      "id": "7e1cef006368",
+      "title": "Derek Lowe: A Clinical Trial Nightmare",
+      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T07:18:00.000Z",
+      "excerpt": "",
+      "summary": "Un essai clinique tourne au cauchemar, révélant des risques majeurs dans les protocoles de test.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "sante-essais-cliniques"
+    },
+    {
+      "id": "d2821c789fc9",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T06:01:58.000Z",
+      "excerpt": "",
+      "summary": "Neutrino-2 réduit un modèle de raisonnement de 26 milliards de paramètres à 4,8 Go, optimisant son déploiement.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "optimisation-modeles-ia"
+    },
+    {
+      "id": "44d2170fa7a6",
+      "title": "cmd/builder/v0.168.0-nightly.202612240210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612240210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-24T02:10:28.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec des binaires mis à jour.",
+      "theme": null,
+      "score": null,
+      "dynamicTheme": "observability-telemetry"
+    },
+    {
+      "id": "f6296ae15867",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612240210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612240210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-24T02:10:25.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, publiée le 24/12/2026.",
+      "theme": null,
+      "score": null,
+      "dynamicTheme": "observability-telemetry"
+    },
+    {
+      "id": "c2d66133bdaf",
+      "title": "v0.168.0-nightly.202612240210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612240210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-24T02:10:09.000Z",
+      "excerpt": "v0.168.0-nightly.202612240210: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": null,
+      "score": null,
+      "dynamicTheme": "observability-telemetry"
+    },
+    {
+      "id": "8190fc6149ec",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "excerpt": "",
+      "summary": "Opus 5.6 surpasse Opus 5.5 en condescendance, selon un benchmark humoristique.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "benchmarking-llm-humoristique"
+    },
+    {
+      "id": "6c91f7592eaf",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "excerpt": "",
+      "summary": "Neon surpasse Opus en performances réelles malgré des benchmarks similaires, changeant l'évaluation des modèles.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "benchmarking-llm-reel"
+    },
+    {
+      "id": "b7fc2b413092",
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T22:23:00.000Z",
+      "excerpt": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites. FIPS is a U.S. and Canadian government standard that specifies the security requirements for cryptographic modules that protect sensitive information. When your tasks use Service Connect TLS and run on FIPS-enabled compute, Amazon ECS automatically configures Service Connect to accept only FIPS-approved AES-GCM cipher suites. On Fargate, you turn on FIPS mode with the fargateFIPSMode account setting. On Managed Instances, you turn it on with the fipsEnabled setting when you create your capacity provider. On EC2, you turn on FIPS mode in the operating system of your container instances that use the latest Amazon ECS-optimized AMI. Tasks pick up FIPS mode when they start, so redeploy existing services after you turn it on. There are no new APIs, and you don't need to change your application code. If you don't use Service Connect TLS yet, turn it on for your services to encrypt the traffic between them. Service Connect FIPS mode is available on EC2 in all AWS Regions where Service Connect is available, and on Fargate and Managed Instances in the AWS GovCloud (US) Regions. There is no additional charge for Service Connect FIPS mode. Standard pricing applies for AWS Private Certificate Authority, which Service Connect TLS uses. To learn more, see Service Connect TLS in the Amazon ECS Developer Guide and FIPS on AWS .",
+      "summary": "Amazon ECS Service Connect supporte désormais le mode FIPS pour chiffrer les communications inter-services sans modifier le code applicatif.",
+      "theme": "ia-contact-center",
+      "score": 80,
+      "dynamicTheme": "securite-communications-cloud"
+    },
+    {
+      "id": "b54de68aeb69",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T21:18:15.000Z",
+      "excerpt": "",
+      "summary": "Les ordonnances de substances contrôlées sont désormais autorisées en permanence via téléconsultation aux États-Unis.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "regulations-sante-telemedecine"
+    },
+    {
+      "id": "c6aedf67deb0",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T20:57:30.000Z",
+      "excerpt": "",
+      "summary": "Paged Out #10 publie des articles techniques variés, dont un sur les attaques par canaux auxiliaires en Rust.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "securite-attaques-rust"
+    },
+    {
+      "id": "56b11ad96685",
+      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T20:37:00.000Z",
+      "excerpt": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the WorkSpaces they already run. Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence. Users keep their apps and data during the upgrade, and user profiles and D: drive data are preserved so the work users have done stays with them. The in-place upgrade capability is available in all regions where Amazon WorkSpaces is available. For Windows 11 24H2 and later, you can use standard Microsoft-supported upgrade methods, such as Windows Update, SCCM, or an ISO. The legacy in-place process is optional. Customers who prefer it can still use it, for example to choose whether user profiles are restored to drive C or drive D after the upgrade. For details, see Upgrade Windows BYOL WorkSpaces in WorkSpaces Personal .",
+      "summary": "AWS permet désormais de mettre à jour Windows 11 BYOL WorkSpaces en place, conservant apps et données sans migration.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "mises-a-jour-infra-aws"
+    },
+    {
+      "id": "2f18cb91dbf4",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "cloudflare-blog",
+      "sourceName": "Cloudflare Blog",
+      "publishedAt": "2026-12-23T20:11:04.000Z",
+      "excerpt": "Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others. We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation , which allows us to independently scale compute-bound prefill and memory-bound decode based on real-time traffic patterns. The full inference pipeline, however, has additional stages beyond prefill and decode: before prefill can begin, the input must be converted into tokens. This typically happens on the CPU and can contribute significantly to time to first token (TTFT), particularly when large requests compete for tokenization resources. Furthermore, as frontier models increasingly support multimodal inputs natively, such as Inkling 2 Small, Gemma 4, DeepSeek-V4.1-Flash-1214, and GLM 5.4, serving them at scale introduces additional challenges. Multimodal input preprocessing and vision encoders compete with the language model for GPU resources, reducing the memory available for KV cache and potentially causing out-of-memory errors when processing large inputs. To address these challenges, we separated tokenization and vision encoding into independently scalable services, a serving architecture we call tokenize-encode-prefill-decode (TEPD) disaggregation . We will apply this architecture to all models on our service, and initially implemented and benchmarked it on our DeepSeek-V4.1-Flash-1214 deployment. We describe our findings for that model in more detail below. Our tokenizer service runs entirely on CPUs, while just four single-GPU encoder replicas support our entire production deployment. By decoupling these stages across different pods, we’re able to efficiently process requests in parallel and scale each pool independently to match traffic. This architecture also enables precise KV cache-aware routing without session affinity hints and allows us to skip redundant",
+      "summary": "Cloudflare sépare tokenisation et encodage multimodal en services scalables (TEPD) pour accélérer les LLM open-weight.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "scaling-llm-multimodal"
+    },
+    {
+      "id": "422d291ba0d5",
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+      "source": "k8s-blog",
+      "sourceName": "Kubernetes Blog",
+      "publishedAt": "2026-12-23T18:30:00.000Z",
+      "excerpt": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse. The problem: one limit fits all Kubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster administrators can set a per-pod PID budget through the kubelet's podPidsLimit configuration, capping how many PIDs any single Pod can consume on a node. This protects the node from runaway processes and fork bombs. The node-level cap works well as a safety ceiling, but it has a limitation: it applies equally to every Pod on the node. Modern clusters often host a mix of workloads with very different PID requirements: Restricted workloads such as AI agent sandboxes or single-purpose microservices that run untrusted code and should be tightly contained. Infrastructure Pods such as monitoring agents, log collectors, and service mesh proxies that legitimately need more headroom. Raising the node's podPidsLimit to accommodate infrastructure Pods also relaxes the limit for untrusted workloads. Lowering it to contain untrusted Pods may starve legitimate infrastructure Pods. Without per-pod granularity, the administrator must choose between safety and functionality. The solution: spec.resources.limits.pids Kubernetes v1.38, with the PerPodPIDLimit feature gate enabled, lets you set a PID limit directly on a Pod using spec.resources.limits.pids . Note that pids is a limit-only resource — spec.resources.requests.pids is not supported and is rejected by the API server. apiVersion : v1 kind : Pod metadata : name : agent-sandbox spec : resources : limits : pids : &#34;512&#34; containers : - name : agent image : sandbox-agent:latest The kubelet enforces the lower of the two limits: the Pod's requested limit and the ",
+      "summary": "Kubernetes v1.38 permet aux Pods de définir leurs propres limites de PID, évitant les conflits entre charges de travail variées.",
+      "theme": "kubernetes",
+      "score": 90,
+      "dynamicTheme": "kubernetes-ressources-pods"
+    },
+    {
+      "id": "4a04bf257431",
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T18:11:00.000Z",
+      "excerpt": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users. When you sign up, AWS assigns your first project a home Region based on the country in your contact address. Until now, your projects were placed in one of three Regions: US East (Ohio) us-east-2, Europe (Stockholm) eu-north-1, or Asia Pacific (Sydney) ap-southeast-2. Starting today, if you are in Ireland, the United Kingdom, India, Japan, or one of 32 other countries and territories, your new projects are placed in a closer Region. You can find your project's home Region in your project settings under \"Additional info.\" For a complete list of country to Region assignment, see AWS Regions for your projects .",
+      "summary": "AWS étend son expérience utilisateur à 4 nouvelles régions (Irlande, Londres, Mumbai, Tokyo) pour héberger les projets plus près des utilisateurs.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "expansion-geographique-aws"
+    },
+    {
+      "id": "2dddb68f8580",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "excerpt": "",
+      "summary": "Un outil suit en temps réel l'opinion des utilisateurs de Hacker News sur les labos d'IA et leurs modèles.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "veille-opinion-ia"
+    },
+    {
+      "id": "0157219599a9",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "excerpt": "",
+      "summary": "Shellvetica propose un terminal minimaliste et rétro pour Linux, changeant l'expérience utilisateur des développeurs.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "outils-dev-terminal"
+    },
+    {
+      "id": "da5c8cbfbb87",
+      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "excerpt": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and address Common Vulnerabilities and Exposures (CVEs), as detailed in the release notes . You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable automatic minor version upgrades and use the AWS Organizations Upgrade Rollout Policy to orchestrate multiple upgrades in phases, validating on lower-priority environments before upgrading your most critical ones. For more information, see Upgrading Amazon Aurora PostgreSQL DB clusters . Amazon Aurora is designed for high performance and availability at global scale with full PostgreSQL compatibility. It provides scale-to-zero serverless compute, Aurora Global Database for multi-Region resilience, Aurora I/O-Optimized for improved price performance on I/O-intensive workloads, and built-in security and continuous backups. To get started, take a look at our getting started page .",
+      "summary": "Amazon Aurora supporte désormais PostgreSQL 14.25 à 18.7 avec correctifs et améliorations, simplifiant les mises à jour automatiques.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "bases-donnees-postgresql-aws"
+    },
+    {
+      "id": "b57494e3c883",
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T16:36:00.000Z",
+      "excerpt": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best price performance for memory-intensive workloads running on Amazon EC2. M9g instances deliver up to 25% better performance compared to AWS Graviton4-based M8g instances. They are up to 30% faster for databases. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine , harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security. M9g instances are ideal for workloads such as open-source databases, in-memory caches, big data analytics, and memory-intensive applications. M9g instances are available for purchase in these four regions via Savings Plans, On-Demand, Spot instances, Dedicated instances, or Dedicated hosts. Level up your compute with AWS Graviton and get started today.",
+      "summary": "Les instances EC2 M9g avec Graviton5 sont désormais disponibles en Europe, offrant jusqu'à 25% de performance en plus pour les charges mémoire-intensive.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "instances-ec2-graviton5"
+    },
+    {
+      "id": "56452d72f11b",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "excerpt": "",
+      "summary": "Rust natif rivalise avec les performances optimisées de CUDA sans dépendre de bibliothèques GPU spécialisées.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "performance-rust-vs-cuda"
+    },
+    {
+      "id": "6db03f146fe4",
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T16:26:00.000Z",
+      "excerpt": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g instances deliver up to 25% better compute performance than AWS Graviton4-based C8g instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine . The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security. C9g instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based machine learning (ML) inference, real-time analytics, and ad serving. C9g instances are available for purchase in these regions via Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts. Level up your compute with AWS Graviton and get started with C9g today .",
+      "summary": "Les instances EC2 C9g d'AWS, avec processeurs Graviton5, sont désormais disponibles dans trois nouvelles régions avec jusqu'à 35% de performance en plus.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "instances-ec2-graviton5"
+    },
+    {
+      "id": "394981f878c1",
+      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "excerpt": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can now use these models at scale while keeping inference within Europe. Claude Fable 5.2 brings stronger coding, reasoning, and vision capabilities for demanding technical work. Claude Mythos 5.2 is the same underlying model, offered to organizations approved through Anthropic's Cyber and Life Sciences Verification Programs. Requests sent to the EU inference profiles are routed only to EU Regions, and global cross-Region inference remains available for workloads without residency requirements. See the Claude Fable 5.2 and Claude Mythos 5.2 model cards. For the most current information about model availability in each Region, see Regional availability by models in the Amazon Bedrock User Guide.",
+      "summary": "Claude Fable 5.2 et Mythos 5.2 disponibles sur Bedrock en UE pour des inférences locales, renforçant les capacités techniques et la conformité sectorielle.",
+      "theme": "ia-contact-center",
+      "score": 75,
+      "dynamicTheme": "ia-model-frontier"
+    }
+  ],
+  "themes": [
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Amazon ECS Service Connect supporte désormais le mode FIPS pour les communications inter-services, renforçant la conformité et la sécurité des architectures de contact center. Par ailleurs, Amazon Bedrock propose en UE les modèles Claude Fable 5.2 et Mythos 5.2 pour des inférences locales, alignées sur les exigences sectorielles.",
+      "topArticles": [
+        "b7fc2b413092",
+        "394981f878c1"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38 introduit en alpha les limites de PID par Pod, permettant une meilleure isolation des ressources et évitant les conflits entre charges de travail variées. Cette fonctionnalité répond aux besoins croissants de sécurité et de stabilité dans les environnements multi-tenant.",
+      "topArticles": [
+        "422d291ba0d5"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "regulations-privacy-tech",
+      "label": "Régulations et vie privée",
+      "trend": "Les lunettes connectées de Meta sont interdites aux Pays-Bas pour violation du RGPD, avec des décisions judiciaires immédiates et des interdictions de vente dès 2026. Ces mesures soulignent l'importance croissante de la conformité RGPD dans le déploiement de technologies grand public.",
+      "topArticles": [
+        "c0a3720a89ed",
+        "7e080304ea3d",
+        "721b371fe84c",
+        "ba8fd74d4c41"
+      ]
+    },
+    {
+      "id": "observability-telemetry",
+      "label": "Observabilité et télémétrie",
+      "trend": "OpenTelemetry Collector et ses composants (builder, OpAMP Supervisor) voient des mises à jour nightly fréquentes (v0.168.0), reflétant une évolution rapide des outils de collecte et d'analyse de métriques. Ces outils deviennent centraux pour le monitoring des infrastructures modernes.",
+      "topArticles": [
+        "44d2170fa7a6",
+        "f6296ae15867",
+        "c2d66133bdaf"
+      ]
+    },
+    {
+      "id": "ia-model-frontier",
+      "label": "Modèles d'IA de pointe",
+      "trend": "Nvidia se positionne comme acteur clé des modèles d'IA de pointe, élargissant son champ d'action au-delà des GPU. Les modèles comme Neutrino-2 réduisent drastiquement leur empreinte mémoire (26B → 4.8 Go), optimisant leur déploiement en production.",
+      "topArticles": [
+        "394981f878c1",
+        "d259095bd86a"
+      ]
+    },
+    {
+      "id": "instances-ec2-graviton5",
+      "label": "Instances EC2 et Graviton5",
+      "trend": "Les instances EC2 M9g et C9g avec Graviton5 sont désormais disponibles dans de nouvelles régions, offrant jusqu'à 35% de performance en plus pour les charges mémoire-intensive. Ces instances renforcent l'offre AWS pour les workloads exigeants.",
+      "topArticles": [
+        "b57494e3c883",
+        "6db03f146fe4"
+      ]
+    },
+    {
+      "id": "languages-outils-devops",
+      "label": "Langages et outils DevOps",
+      "trend": "Rust 1.101.0 sort avec des améliorations de stabilité et de performances, renforçant son rôle clé dans les infrastructures critiques. Les outils comme BUSE permettent de manipuler des périphériques bloc en espace utilisateur, simplifiant les tests et le développement système.",
+      "topArticles": [
+        "4db8d3602c3a"
+      ]
+    },
+    {
+      "id": "orchestration-cloud-native",
+      "label": "Orchestration et workflows cloud",
+      "trend": "Loyal Puli 1.5 améliore l'orchestration des workflows cloud avec une gestion simplifiée et plus efficace. OpenTelemetry Collector voit ses composants nightly mis à jour (v0.168.0), reflétant une évolution continue des outils d'observabilité.",
+      "topArticles": [
+        "d7b04f0e5a16"
+      ]
+    },
+    {
+      "id": "securite-communications-cloud",
+      "label": "Sécurité des communications cloud",
+      "trend": "Amazon ECS Service Connect supporte désormais le mode FIPS pour chiffrer les communications inter-services sans modification applicative. Cette fonctionnalité renforce la conformité et la sécurité des architectures microservices dans le cloud.",
+      "topArticles": [
+        "b7fc2b413092"
+      ]
+    },
+    {
+      "id": "kubernetes-ressources-pods",
+      "label": "Gestion des ressources Kubernetes",
+      "trend": "Kubernetes v1.38 introduit en alpha les limites de PID par Pod, permettant une meilleure isolation des ressources et évitant les conflits entre charges de travail variées. Cette fonctionnalité améliore la stabilité des clusters multi-tenant.",
+      "topArticles": [
+        "422d291ba0d5"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 35,
+    "promptTokens": 13836,
+    "completionTokens": 4621,
+    "estimatedCostEur": 0.005096616
+  }
+}
