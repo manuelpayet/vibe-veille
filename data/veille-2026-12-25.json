@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T14:39:50.510Z",
+  "window": {
+    "from": "2026-12-24T14:39:50.510Z",
+    "to": "2026-12-25T14:39:50.510Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 20
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 1
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "3edf8d050480",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T14:02:29.000Z",
+      "excerpt": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native&#x27;s renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.",
+      "summary": "Swift Native permet de développer des apps iOS et Android en Swift avec rechargement à chaud via SwiftUI et React Native.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cross-platform-dev"
+    },
+    {
+      "id": "76f2ede4a432",
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T14:00:12.000Z",
+      "excerpt": "",
+      "summary": "Ruby 4.1 introduit des optimisations de performance et de nouvelles fonctionnalités syntaxiques pour améliorer la productivité.",
+      "theme": "java-jvm",
+      "score": 60,
+      "dynamicTheme": "languages-runtime"
+    },
+    {
+      "id": "ff7027e9247b",
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T13:35:44.000Z",
+      "excerpt": "",
+      "summary": "Le développeur Grug met en garde contre la complexité excessive et prône la simplicité dans le code.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "software-engineering-culture"
+    },
+    {
+      "id": "5e1085fad775",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T13:10:21.000Z",
+      "excerpt": "",
+      "summary": "Ruby 4.1.0 est sorti avec des améliorations de performance et de nouvelles fonctionnalités.",
+      "theme": "java-jvm",
+      "score": 70,
+      "dynamicTheme": "languages-runtime"
+    },
+    {
+      "id": "744ea34796e7",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T12:45:18.000Z",
+      "excerpt": "",
+      "summary": "Un collègue a contredit mes choix, modifié mon projet et menti à ce sujet, impactant directement son déroulement.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "team-dynamics"
+    },
+    {
+      "id": "0fe1e85b3703",
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T12:36:02.000Z",
+      "excerpt": "",
+      "summary": "Une série d'échecs logistiques a provoqué une épidémie de rougeole au Bangladesh, causant plus de 1400 morts.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "incidents-securite"
+    },
+    {
+      "id": "efaadb6b492b",
+      "title": "How Perplexity made sessions faster",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T12:30:48.000Z",
+      "excerpt": "",
+      "summary": "Perplexity optimise ses sessions en réduisant la latence grâce à des optimisations backend et frontend.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "performance-optimisation"
+    },
+    {
+      "id": "a68c0afeb0cd",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T11:44:04.000Z",
+      "excerpt": "",
+      "summary": "La Finlande abat un objet identifié comme probablement un missile de croisière russe, renforçant les tensions régionales.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "geopolitique-securite"
+    },
+    {
+      "id": "7105c61888c4",
+      "title": "Trying Nuance Audio's Glasses",
+      "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T11:39:20.000Z",
+      "excerpt": "",
+      "summary": "Nuance Audio propose des lunettes à conduction osseuse pour une écoute discrète et sans casque.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovations-hardware"
+    },
+    {
+      "id": "11efaa36c28f",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T11:34:31.000Z",
+      "excerpt": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+      "summary": "Plateforme open-source pour créer des jeux pixel art en Rust/Lua, avec IA anti-clones et publication instantanée.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "gaming-dev-tools"
+    },
+    {
+      "id": "1b489e07c50c",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T11:12:12.000Z",
+      "excerpt": "",
+      "summary": "KFC Japan révèle une fuite de données affectant jusqu'à 17,45 millions de comptes d'application.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "incidents-securite"
+    },
+    {
+      "id": "33c96ed3a018",
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T05:54:30.000Z",
+      "excerpt": "",
+      "summary": "Evenlab introduit un nouvel espace colorimétrique pour une représentation plus précise des couleurs.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "standards-tech"
+    },
+    {
+      "id": "30ad5ba73d85",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T05:34:38.000Z",
+      "excerpt": "",
+      "summary": "Opus a supprimé discrètement les séquences protéiques complètes de ses données d'entraînement pour les mutations.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "data-integrity"
+    },
+    {
+      "id": "de6aba71d115",
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T03:05:17.000Z",
+      "excerpt": "",
+      "summary": "Anacron, outil de planification Linux, a été compromis par une porte dérobée dans sa version 2.3.2.",
+      "theme": "securite-supply-chain",
+      "score": 100,
+      "dynamicTheme": "incidents-securite"
+    },
+    {
+      "id": "e2cc6e7a66fb",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T02:58:54.000Z",
+      "excerpt": "",
+      "summary": "Ruby 4.1 introduit des optimisations de performance et des améliorations de syntaxe pour simplifier le développement.",
+      "theme": "java-jvm",
+      "score": 65,
+      "dynamicTheme": "languages-runtime"
+    },
+    {
+      "id": "44ab773b7a44",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T02:49:27.000Z",
+      "excerpt": "",
+      "summary": "Zerotier signale une faille de sécurité ayant exposé des données clients, impactant la confidentialité des réseaux privés.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "incidents-securite"
+    },
+    {
+      "id": "0ee3fe9261dd",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612250210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612250210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-25T02:10:36.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, publiée le 25/12/2026.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observability"
+    },
+    {
+      "id": "aa422ce05a39",
+      "title": "cmd/builder/v0.168.0-nightly.202612250210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612250210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-25T02:10:35.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observability"
+    },
+    {
+      "id": "0f01fb92d2e4",
+      "title": "v0.168.0-nightly.202612250210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612250210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-25T02:10:22.000Z",
+      "excerpt": "v0.168.0-nightly.202612250210: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour et corrections.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observability"
+    },
+    {
+      "id": "a2c3e55d182c",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T21:42:31.000Z",
+      "excerpt": "",
+      "summary": "Une faille TLS permet une attaque 0-click sur AirDrop, exposant des données sans interaction utilisateur.",
+      "theme": "securite-supply-chain",
+      "score": 92,
+      "dynamicTheme": "incidents-securite"
+    },
+    {
+      "id": "ed71a8a4f38b",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T19:48:05.000Z",
+      "excerpt": "",
+      "summary": "Une backdoor a été découverte dans anacron upstream depuis décembre 2025, compromettant les systèmes Linux.",
+      "theme": "securite-supply-chain",
+      "score": 100,
+      "dynamicTheme": "incidents-securite"
+    },
+    {
+      "id": "da80bdd7e784",
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-24T18:09:00.000Z",
+      "excerpt": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements. M8a instances are built using the latest sixth generation AWS Nitro Cards and ideal for applications that benefit from high performance and high throughput such as financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, application development environments, and caching fleets. To get started, sign in to the AWS Management Console. Customers can purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information visit the Amazon EC2 M8a instance page .",
+      "summary": "Les instances EC2 M8a d'AWS, avec processeurs AMD EPYC 5e génération, sont désormais disponibles à Londres, offrant jusqu'à 30% de performance en plus.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "cloud-infrastructure"
+    },
+    {
+      "id": "f723a10a3f87",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T17:05:01.000Z",
+      "excerpt": "",
+      "summary": "La CIA a révélé des documents secrets sur son antenne au Mexique liés à l'assassinat de JFK en 1963.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "geopolitique-securite"
+    },
+    {
+      "id": "c820671ce05e",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-24T15:42:51.000Z",
+      "excerpt": "",
+      "summary": "Un Hackintosh Arm avec pilote Metal supporte désormais les GPU AMD RDNA3, élargissant les options matérielles.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "innovations-hardware"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs articles signalent des failles critiques : une backdoor dans anacron upstream depuis décembre 2025, une faille TLS permettant une attaque 0-click sur AirDrop, et une suppression discrète de données sensibles par Opus. Zerotief et KFC Japan ont également subi des incidents de sécurité majeurs.",
+      "topArticles": [
+        "de6aba71d115",
+        "ed71a8a4f38b",
+        "30ad5ba73d85",
+        "a2c3e55d182c",
+        "1b489e07c50c"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "Ruby 4.1.0 est sorti avec des améliorations de performance et des optimisations de syntaxe. Les releases 4.1 et 4.0 sont comparées, mettant en avant une productivité accrue pour les développeurs.",
+      "topArticles": [
+        "5e1085fad775",
+        "e2cc6e7a66fb",
+        "76f2ede4a432"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Le Collector OpenTelemetry voit une nouvelle version nightly (v0.168.0) publiée avec des mises à jour et corrections. L'OpAMP Supervisor et le builder sont également mis à jour pour améliorer la stabilité et les performances.",
+      "topArticles": [
+        "0f01fb92d2e4",
+        "0ee3fe9261dd",
+        "aa422ce05a39"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "incidents-securite",
+      "label": "Incidents et failles de sécurité",
+      "trend": "Plusieurs incidents majeurs de sécurité sont signalés aujourd'hui, incluant des fuites de données massives (KFC Japan), des backdoors dans des outils critiques (Anacron, Zerotier), et des failles critiques (AirDrop, TLS). Ces événements soulignent l'importance de la vigilance continue et des audits de sécurité.",
+      "topArticles": [
+        "de6aba71d115",
+        "ed71a8a4f38b",
+        "a2c3e55d182c",
+        "1b489e07c50c",
+        "44ab773b7a44"
+      ]
+    },
+    {
+      "id": "languages-runtime",
+      "label": "Langages et runtime",
+      "trend": "Ruby 4.1 est annoncé avec des optimisations de performance et des améliorations syntaxiques, tandis que Swift Native étend son support multiplateforme. Ces évolutions reflètent une dynamique d'innovation continue dans les écosystèmes de développement.",
+      "topArticles": [
+        "5e1085fad775",
+        "e2cc6e7a66fb",
+        "76f2ede4a432"
+      ]
+    },
+    {
+      "id": "observability",
+      "label": "Observabilité et outils de monitoring",
+      "trend": "OpenTelemetry continue ses mises à jour avec plusieurs versions nightly du Collector et de ses composants (OpAMP Supervisor, builder). Ces releases visent à améliorer la collecte et l'analyse des données de télémétrie pour les plateformes modernes.",
+      "topArticles": [
+        "0f01fb92d2e4",
+        "0ee3fe9261dd",
+        "aa422ce05a39"
+      ]
+    },
+    {
+      "id": "innovations-hardware",
+      "label": "Innovations matérielles",
+      "trend": "Deux avancées matérielles notables émergent aujourd'hui : des lunettes à conduction osseuse pour une écoute discrète (Nuance Audio) et un Hackintosh Arm supportant les GPU AMD RDNA3 via un pilote Metal. Ces innovations élargissent les possibilités d'usage et de compatibilité.",
+      "topArticles": [
+        "7105c61888c4",
+        "c820671ce05e"
+      ]
+    },
+    {
+      "id": "geopolitique-securite",
+      "label": "Géopolitique et sécurité",
+      "trend": "Deux articles soulignent des enjeux géopolitiques liés à la sécurité : un objet abattu en Finlande identifié comme probablement un missile russe, et la révélation de documents secrets de la CIA sur son antenne au Mexique. Ces événements rappellent l'interconnexion entre cybersécurité et tensions internationales.",
+      "topArticles": [
+        "a68c0afeb0cd",
+        "f723a10a3f87"
+      ]
+    },
+    {
+      "id": "cloud-infrastructure",
+      "label": "Infrastructure cloud et virtualisation",
+      "trend": "AWS déploie ses instances EC2 M8a (AMD EPYC 5e génération) dans une nouvelle région (Europe/Londres), offrant jusqu'à 30% de performance supplémentaire. Cette évolution s'inscrit dans la course à l'optimisation des coûts et des performances pour les workloads cloud.",
+      "topArticles": [
+        "da80bdd7e784"
+      ]
+    },
+    {
+      "id": "cross-platform-dev",
+      "label": "Développement multiplateforme",
+      "trend": "Swift Native propose une solution pour développer des applications iOS et Android en Swift avec rechargement à chaud, combinant SwiftUI et React Native. Cette approche vise à réduire la fragmentation et accélérer le développement d'applications mobiles.",
+      "topArticles": [
+        "3edf8d050480"
+      ]
+    },
+    {
+      "id": "software-engineering-culture",
+      "label": "Culture et pratiques du génie logiciel",
+      "trend": "L'article 'The Grug Brained Developer' met en lumière une critique récurrente de la complexité excessive dans le développement logiciel, prônant la simplicité et la clarté. Ce débat reflète une tension permanente entre innovation et maintenabilité dans les équipes techniques.",
+      "topArticles": [
+        "ff7027e9247b"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 26,
+    "promptTokens": 8888,
+    "completionTokens": 3781,
+    "estimatedCostEur": 0.0037225040000000006
+  }
+}
