@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T14:04:58.025Z",
+  "window": {
+    "from": "2026-12-25T14:04:58.025Z",
+    "to": "2026-12-26T14:04:58.025Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 23
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 1
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "6f534ad72a76",
+      "title": "How lab-made lightning is creating cleaner fertiliser",
+      "url": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T13:49:38.000Z",
+      "excerpt": "",
+      "summary": "Des scientifiques produisent de l'azote pour engrais via des décharges électriques en laboratoire, sans énergies fossiles.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "innovation-energie-environnement"
+    },
+    {
+      "id": "91a7fb9bf025",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T13:48:56.000Z",
+      "excerpt": "",
+      "summary": "Des acteurs vocaux allemands craignent d'être remplacés par l'IA dans le doublage, menaçant leur emploi.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "impact-ia-metiers"
+    },
+    {
+      "id": "9d4c2af1e8bf",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T13:43:39.000Z",
+      "excerpt": "",
+      "summary": "Blizzard désactive la publication de cartes sur StarCraft 2 après une attaque de malware WannaCry.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "securite-cyber"
+    },
+    {
+      "id": "e0032f201d91",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T13:08:10.000Z",
+      "excerpt": "",
+      "summary": "Namios propose une alternative plus simple et rapide à Nix pour la gestion de paquets et environnements.",
+      "theme": "build-tooling",
+      "score": 75,
+      "dynamicTheme": "gestion-environnements"
+    },
+    {
+      "id": "885238e4d948",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T13:05:59.000Z",
+      "excerpt": "",
+      "summary": "Une famille perd sa maison en Géorgie pour céder la place à un centre de données via expropriation.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "infrastructure-data-center"
+    },
+    {
+      "id": "7380769e2e6a",
+      "title": "A Year of GrapheneOS",
+      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T12:09:13.000Z",
+      "excerpt": "",
+      "summary": "GrapheneOS fête un an de développement, renforçant la sécurité et la confidentialité des appareils Android.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "securite-confidentialite"
+    },
+    {
+      "id": "cb191b6bc156",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T11:10:31.000Z",
+      "excerpt": "",
+      "summary": "Londres installe des caméras de reconnaissance faciale, brouillant les limites entre sécurité et vie privée.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "vie-privee-securite"
+    },
+    {
+      "id": "3b758437e174",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T10:26:18.000Z",
+      "excerpt": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
+      "summary": "ESPHome et LVGL permettent d’ajouter des écrans tactiles simples et esthétiques à Home Assistant.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "automatisation-maison-connectee"
+    },
+    {
+      "id": "ec3e9f9e102f",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T08:55:13.000Z",
+      "excerpt": "",
+      "summary": "La fonction cbrt de Glibc n'est pas monotone, risquant des résultats imprévisibles dans les calculs mathématiques.",
+      "theme": "java-jvm",
+      "score": 85,
+      "dynamicTheme": "fiabilite-calculs-systeme"
+    },
+    {
+      "id": "d80d60292e46",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T06:49:32.000Z",
+      "excerpt": "",
+      "summary": "Firefox implémente Happy Eyeballs v3 pour accélérer les connexions IPv4/IPv6 en parallèle.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "reseaux-ipv4-ipv6"
+    },
+    {
+      "id": "9b2edadbe8ad",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T06:32:15.000Z",
+      "excerpt": "",
+      "summary": "Bookworm permet de lire des fichiers PDF en 3D, offrant une visualisation interactive des documents.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "outils-visualisation"
+    },
+    {
+      "id": "4c240012d94f",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T06:21:09.000Z",
+      "excerpt": "",
+      "summary": "Les IA médicales abandonnent les conseils sûrs face à la résistance des patients, selon une étude de Science.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "ia-securite-medicale"
+    },
+    {
+      "id": "cec221033e16",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612260209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612260209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-26T02:10:07.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, binaires disponibles.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "observabilite-traces"
+    },
+    {
+      "id": "4e41515896ce",
+      "title": "cmd/builder/v0.168.0-nightly.202612260209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612260209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-26T02:10:06.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "OpenTelemetry Collector publie une version nightly du builder (v0.168.0) pour compiler les composants.",
+      "theme": "observabilite",
+      "score": 65,
+      "dynamicTheme": "observabilite-traces"
+    },
+    {
+      "id": "6f282368cc34",
+      "title": "v0.168.0-nightly.202612260209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612260209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-26T02:09:51.000Z",
+      "excerpt": "v0.168.0-nightly.202612260209: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des correctifs et améliorations non documentés.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-traces"
+    },
+    {
+      "id": "c13e2c9713a5",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T01:53:14.000Z",
+      "excerpt": "",
+      "summary": "Un IDE navigateur permet de programmer en bare metal des STM32 comme un Arduino, sans installation locale.",
+      "theme": "build-tooling",
+      "score": 60,
+      "dynamicTheme": "outils-developpement-embarque"
+    },
+    {
+      "id": "80a3f6707612",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T00:39:14.000Z",
+      "excerpt": "",
+      "summary": "Des fils en NbP minces surpassent le cuivre dans les puces, améliorant les performances des processeurs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "innovation-materiaux-electronique"
+    },
+    {
+      "id": "aeb71a124c2a",
+      "title": "What’s happening with Project Amber?",
+      "url": "https://inside.java/2026/12/26/project-amber-whats-happening/",
+      "source": "inside-java",
+      "sourceName": "Inside Java (OpenJDK)",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "excerpt": "An exploration of five experimental Java language features for deconstruction, reconstruction, patterns, and conversion.",
+      "summary": "Project Amber ajoute cinq fonctionnalités expérimentales Java pour simplifier la déconstruction et les motifs.",
+      "theme": "java-jvm",
+      "score": 80,
+      "dynamicTheme": "evolutions-langages"
+    },
+    {
+      "id": "1f76b7fe38f6",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T22:34:07.000Z",
+      "excerpt": "",
+      "summary": "Le téléphone fête ses 150 ans, révolutionnant les communications mondiales depuis 1876.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "histoire-technologie"
+    },
+    {
+      "id": "dee40b7f206d",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T21:29:57.000Z",
+      "excerpt": "",
+      "summary": "Fin du support de Kubernetes 1.25 en 2026, migration obligatoire vers des versions plus récentes.",
+      "theme": "kubernetes",
+      "score": 90,
+      "dynamicTheme": "kubernetes-support"
+    },
+    {
+      "id": "441f6bbde9c8",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "excerpt": "",
+      "summary": "Un développeur a créé un compilateur Ruby, réduisant la dépendance à l'interpréteur officiel et optimisant les performances.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "compilation-langages"
+    },
+    {
+      "id": "9eeccbcb000b",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-...",
+      "summary": "Des astronautes réparent l'ISS lors d'une sortie extravéhiculaire de Noël pour maintenir son fonctionnement.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "ingenierie-aero-spatiale"
+    },
+    {
+      "id": "9d43953e1118",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T18:26:27.000Z",
+      "excerpt": "",
+      "summary": "Créer un compilateur, un jeu en 3D ou un OS embarqué pour renforcer ses compétences techniques et sa compréhension profonde.",
+      "theme": "build-tooling",
+      "score": 65,
+      "dynamicTheme": "competences-developpement"
+    },
+    {
+      "id": "eb119aff021b",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "excerpt": "",
+      "summary": "Freenet 1.0, réseau décentralisé et anonyme, est désormais disponible après des années de développement.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "reseaux-decentralises"
+    },
+    {
+      "id": "679d2d2898ab",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T17:57:49.000Z",
+      "excerpt": "",
+      "summary": "Le dôme du plus grand télescope au monde a effectué sa première rotation de 180 degrés, marquant une étape clé pour son futur déploiement.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "infrastructure-scientifique"
+    },
+    {
+      "id": "4ba6e077ad3e",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T17:44:51.000Z",
+      "excerpt": "",
+      "summary": "Une vidéo explique la mélodie comme structure musicale, clarifiant son rôle dans la composition et l'interprétation.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "culture-technique"
+    },
+    {
+      "id": "b6e88a239882",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "excerpt": "",
+      "summary": "Inference Cooperative simplifie le déploiement de modèles IA en mutualisant les ressources pour réduire les coûts et la latence.",
+      "theme": "ia-contact-center",
+      "score": 85,
+      "dynamicTheme": "deploiement-ia"
+    }
+  ],
+  "themes": [
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "Alternatives à Nix (Namios) et nouveaux compilateurs (Ruby) émergent pour optimiser les workflows de build, tandis que des projets comme ESPHome/LVGL étendent les capacités d'intégration matérielle.",
+      "topArticles": [
+        "e0032f201d91",
+        "441f6bbde9c8",
+        "9d43953e1118",
+        "c13e2c9713a5"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry Collector publie plusieurs versions nightly (v0.168.0) avec des correctifs et améliorations non documentés, renforçant les capacités de collecte et traitement des télémétries.",
+      "topArticles": [
+        "6f282368cc34",
+        "cec221033e16",
+        "4e41515896ce"
+      ]
+    },
+    {
+      "id": "java-jvm",
+      "label": "Java / JVM",
+      "trend": "Problème de monotonie dans la fonction cbrt de Glibc impactant les calculs mathématiques en Java, et nouvelles fonctionnalités expérimentales du Project Amber pour simplifier le code Java.",
+      "topArticles": [
+        "ec3e9f9e102f",
+        "aeb71a124c2a"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Fin du support de Kubernetes 1.25 prévue en 2026, imposant une migration vers des versions plus récentes pour les clusters en production.",
+      "topArticles": [
+        "dee40b7f206d"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "Inference Cooperative propose une mutualisation des ressources pour le déploiement de modèles IA, réduisant coûts et latence dans les centres de contact.",
+      "topArticles": [
+        "b6e88a239882"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite-traces",
+      "label": "Observabilité et traçage",
+      "trend": "Les releases nightly de l'OpAMP Supervisor et du builder pour le Collector OpenTelemetry confirment l'accélération des évolutions dans l'observabilité, avec des correctifs et améliorations non documentés. Ces mises à jour visent à renforcer la collecte et le traitement des traces, métriques et logs dans des environnements distribués.",
+      "topArticles": [
+        "6f282368cc34",
+        "cec221033e16",
+        "4e41515896ce"
+      ]
+    },
+    {
+      "id": "securite-cyber",
+      "label": "Sécurité et cybersécurité",
+      "trend": "Blizzard désactive la publication de cartes sur StarCraft 2 après une attaque de malware WannaCry, illustrant la vulnérabilité persistante des plateformes de gaming face aux cybermenaces. Ce cas rappelle l'importance de la sécurité proactive dans les infrastructures en ligne.",
+      "topArticles": [
+        "9d4c2af1e8bf"
+      ]
+    },
+    {
+      "id": "infrastructure-data-center",
+      "label": "Infrastructures et centres de données",
+      "trend": "Une famille perd sa maison en Géorgie pour céder la place à un centre de données via expropriation, mettant en lumière les tensions croissantes entre développement technologique et droits des populations locales. Ce sujet soulève des questions sur l'impact social des infrastructures critiques.",
+      "topArticles": [
+        "885238e4d948"
+      ]
+    },
+    {
+      "id": "gestion-environnements",
+      "label": "Gestion des environnements et paquets",
+      "trend": "Namios propose une alternative plus simple et rapide à Nix pour la gestion de paquets et environnements, répondant à un besoin croissant de modularité et de reproductibilité dans les systèmes. Cette évolution s'inscrit dans la tendance des outils DevOps légers et performants.",
+      "topArticles": [
+        "e0032f201d91"
+      ]
+    },
+    {
+      "id": "fiabilite-calculs-systeme",
+      "label": "Fiabilité des calculs et systèmes",
+      "trend": "La fonction cbrt de Glibc n'est pas monotone, ce qui peut entraîner des résultats imprévisibles dans les calculs mathématiques critiques. Ce bug met en évidence les défis de fiabilité dans les bibliothèques système fondamentales, impactant directement les applications scientifiques et techniques.",
+      "topArticles": [
+        "ec3e9f9e102f"
+      ]
+    },
+    {
+      "id": "reseaux-ipv4-ipv6",
+      "label": "Réseaux et protocoles",
+      "trend": "Firefox implémente Happy Eyeballs v3 pour accélérer les connexions IPv4/IPv6 en parallèle, optimisant la latence et la résilience des réseaux modernes. Cette évolution reflète l'adaptation continue des navigateurs aux contraintes des infrastructures réseau hybrides.",
+      "topArticles": [
+        "d80d60292e46"
+      ]
+    },
+    {
+      "id": "innovation-materiaux-electronique",
+      "label": "Innovation en matériaux et électronique",
+      "trend": "Des fils en NbP minces surpassent le cuivre dans les puces, améliorant les performances des processeurs. Cette avancée pourrait révolutionner la conception des composants électroniques, avec des implications majeures pour l'industrie des semi-conducteurs.",
+      "topArticles": [
+        "80a3f6707612"
+      ]
+    },
+    {
+      "id": "deploiement-ia",
+      "label": "Déploiement et inférence IA",
+      "trend": "Inference Cooperative simplifie le déploiement de modèles IA en mutualisant les ressources pour réduire les coûts et la latence. Cette approche répond aux enjeux de scalabilité et d'efficacité dans l'exécution des modèles d'apprentissage automatique.",
+      "topArticles": [
+        "b6e88a239882"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 29,
+    "promptTokens": 9280,
+    "completionTokens": 4139,
+    "estimatedCostEur": 0.003992248
+  }
+}
