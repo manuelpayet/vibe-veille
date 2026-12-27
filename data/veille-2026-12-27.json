@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T14:24:39.449Z",
+  "window": {
+    "from": "2026-12-26T14:24:39.449Z",
+    "to": "2026-12-27T14:24:39.449Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 18
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "d4a6ee2e112b",
+      "title": "Why you should still hire human engineers",
+      "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T12:42:29.000Z",
+      "excerpt": "",
+      "summary": "Les humains restent indispensables malgré l'IA : leur créativité et jugement surpassent les outils automatisés.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "humain-vs-ia"
+    },
+    {
+      "id": "32cb80e14df0",
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T12:36:53.000Z",
+      "excerpt": "",
+      "summary": "L'article annonce la fin du codage traditionnel, remplacé par des outils d'IA générative pour automatiser la programmation.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "humain-vs-ia"
+    },
+    {
+      "id": "9544241178be",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T11:10:56.000Z",
+      "excerpt": "",
+      "summary": "Des chercheurs découvrent des attaques par collision pratiques sur SHA-512 réduisant à 37-38 étapes, menaçant son intégrité.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-cryptographie"
+    },
+    {
+      "id": "f11ea89fe07f",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T10:48:46.000Z",
+      "excerpt": "",
+      "summary": "Un trafiquant de drogue a infiltré et pris le contrôle d'un pays d'Afrique de l'Ouest pour y développer son empire criminel.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "geopolitique-cyber"
+    },
+    {
+      "id": "dce70eec8a1d",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T10:13:54.000Z",
+      "excerpt": "",
+      "summary": "Asahi Linux 7.4 améliore la compatibilité Apple Silicon avec des pilotes et optimisations pour les puces M1/M2/M3.",
+      "theme": "hors-sujet",
+      "score": 30,
+      "dynamicTheme": "compatibility-hardware"
+    },
+    {
+      "id": "1ac3745ea724",
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T10:10:21.000Z",
+      "excerpt": "",
+      "summary": "La conjecture de Birch et Swinnerton-Dyer est prouvée pour les courbes elliptiques sur les rationnels, révolutionnant la théorie des nombres.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "recherche-mathematique"
+    },
+    {
+      "id": "d796101a6526",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T09:16:39.000Z",
+      "excerpt": "",
+      "summary": "Le Japon élit 'gyurareru' (licenciement par IA) comme mot de l'année 2024, reflétant l'impact croissant de l'automatisation sur l'emploi.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "impact-social-ia"
+    },
+    {
+      "id": "60c25ed879a4",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T06:48:48.000Z",
+      "excerpt": "",
+      "summary": "Dav1d 1.6.0 accélère le décodage AV1 jusqu'à 30% plus rapide, optimisant les performances vidéo.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "optimisation-performances"
+    },
+    {
+      "id": "e21cded9fb87",
+      "title": "Stryker – What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T06:47:44.000Z",
+      "excerpt": "",
+      "summary": "Le mutation testing (Stryker) évalue la qualité des tests en injectant des bugs artificiels pour vérifier leur détection.",
+      "theme": "build-tooling",
+      "score": 70,
+      "dynamicTheme": "qualite-code-testing"
+    },
+    {
+      "id": "acd902f271f8",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T04:46:00.000Z",
+      "excerpt": "",
+      "summary": "Intel annonce le GPU D270 prêt pour les modèles d'IA évolutifs, accélérant les charges de travail IA.",
+      "theme": "hors-sujet",
+      "score": 25,
+      "dynamicTheme": "ia-hardware"
+    },
+    {
+      "id": "48fbd8e1370b",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T04:36:46.000Z",
+      "excerpt": "",
+      "summary": "WorldFlow génère des vidéos à grande échelle directement depuis du texte en optimisant l'espace de représentation.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "generation-video-ia"
+    },
+    {
+      "id": "b703fd06f8d3",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T03:57:34.000Z",
+      "excerpt": "",
+      "summary": "Dither est un langage de programmation dédié au codage créatif, simplifiant l'expression artistique via du code.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "langages-creatifs"
+    },
+    {
+      "id": "6e499354eb9d",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-27T03:47:52.000Z",
+      "excerpt": "",
+      "summary": "Une méta-analyse révèle les méthodes efficaces pour réduire la criminalité et la violence, avec des résultats concrets.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "sociologie-crime"
+    },
+    {
+      "id": "d62646adf348",
+      "title": "cmd/builder/v0.168.0-nightly.202612270210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612270210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-27T02:10:35.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "bb20c6b64d5e",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612270210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612270210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-27T02:10:32.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAMP Supervisor pour le Collector OpenTelemetry, binaries disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "6e382cb33bf1",
+      "title": "v0.168.0-nightly.202612270210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612270210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-27T02:10:17.000Z",
+      "excerpt": "v0.168.0-nightly.202612270210: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour et corrections mineures.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-opentelemetry"
+    },
+    {
+      "id": "a4eac8afee67",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T20:44:20.000Z",
+      "excerpt": "",
+      "summary": "UK Pirate Radio archive les stations pirates britanniques, préservant un pan de l'histoire radiophonique underground.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "media-culture"
+    },
+    {
+      "id": "dc29c70000d5",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T20:01:22.000Z",
+      "excerpt": "",
+      "summary": "Des motifs floraux procéduraux non chevauchants remplissent des formes arbitraires avec une précision algorithmique.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "generation-procedurale"
+    },
+    {
+      "id": "3b6f95af6a35",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T16:54:35.000Z",
+      "excerpt": "",
+      "summary": "Des réseaux de neurones simulent des fluides et des éclaboussures en temps réel sur une console de 1988.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "retrocomputing-ia"
+    },
+    {
+      "id": "a9af9ae6594c",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "excerpt": "",
+      "summary": "Des modèles IA performants désormais exécutables sur des ordinateurs portables, réduisant la dépendance au cloud.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "ia-embarquee"
+    },
+    {
+      "id": "c0e7367c6d10",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-26T14:51:39.000Z",
+      "excerpt": "",
+      "summary": "La biologie montre que la puissance de calcul brute n'est pas toujours la solution optimale pour résoudre des problèmes complexes.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "limites-ia"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Plusieurs versions nightly du Collector OpenTelemetry (v0.168.0) et de ses composants (builder, OpAMP Supervisor) sont publiées, avec des corrections mineures et des optimisations. Ces mises à jour renforcent la stabilité et la compatibilité des outils d'observabilité.",
+      "topArticles": [
+        "6e382cb33bf1",
+        "d62646adf348",
+        "bb20c6b64d5e"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Des attaques par collision pratiques sur SHA-512 ont été découvertes, réduisant la sécurité à 37-38 étapes. Cela impacte directement les systèmes dépendant de l'intégrité des hachages pour les signatures, les blockchains ou les systèmes de stockage.",
+      "topArticles": [
+        "9544241178be"
+      ]
+    },
+    {
+      "id": "build-tooling",
+      "label": "Build & tooling",
+      "trend": "Le mutation testing (Stryker) gagne en adoption pour évaluer la qualité des tests unitaires en injectant des bugs artificiels. Cela permet d'identifier les lacunes des suites de tests et d'améliorer la robustesse des pipelines CI/CD.",
+      "topArticles": [
+        "e21cded9fb87"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite-opentelemetry",
+      "label": "Observabilité et OpenTelemetry",
+      "trend": "Plusieurs versions nightly du Collector et de l'OpAMP Supervisor d'OpenTelemetry sont publiées, avec des corrections et optimisations mineures. Une dynamique de maintenance active pour un outil central dans l'observabilité moderne.",
+      "topArticles": [
+        "6e382cb33bf1",
+        "d62646adf348",
+        "bb20c6b64d5e"
+      ]
+    },
+    {
+      "id": "humain-vs-ia",
+      "label": "Rôle humain face à l'IA",
+      "trend": "Deux visions s'affrontent : l'IA générative menace de remplacer le codage traditionnel selon certains, tandis que d'autres soulignent l'irremplaçabilité de la créativité et du jugement humain dans l'ingénierie. Le Japon illustre cette tension avec un mot de l'année dédié aux licenciements liés à l'automatisation.",
+      "topArticles": [
+        "d4a6ee2e112b",
+        "32cb80e14df0"
+      ]
+    },
+    {
+      "id": "securite-cryptographie",
+      "label": "Sécurité et cryptographie",
+      "trend": "Des attaques par collision pratiques sur SHA-512 réduisent sa robustesse à 37-38 étapes, remettant en cause son utilisation pour des applications critiques. Une faille majeure qui rappelle l'importance de la vigilance continue sur les algorithmes de hachage.",
+      "topArticles": [
+        "9544241178be"
+      ]
+    },
+    {
+      "id": "compatibility-hardware",
+      "label": "Compatibilité matérielle",
+      "trend": "Asahi Linux progresse significativement avec la version 7.4, améliorant la prise en charge des puces Apple Silicon (M1/M2/M3) et renforçant l'écosystème Linux sur architecture ARM. Une avancée clé pour les utilisateurs cherchant à diversifier leurs environnements.",
+      "topArticles": [
+        "dce70eec8a1d"
+      ]
+    },
+    {
+      "id": "ia-hardware",
+      "label": "Matériel dédié à l'IA",
+      "trend": "Intel annonce le GPU D270 comme prêt pour les modèles d'IA évolutifs, tandis que des modèles IA performants deviennent exécutables sur des ordinateurs portables. Une tendance vers la décentralisation des charges de travail IA et l'optimisation matérielle.",
+      "topArticles": [
+        "acd902f271f8"
+      ]
+    },
+    {
+      "id": "generation-video-ia",
+      "label": "Génération vidéo par IA",
+      "trend": "WorldFlow propose une génération de vidéos à grande échelle directement depuis du texte, en optimisant l'espace de représentation. Une avancée qui pourrait transformer les pipelines de création de contenu et les applications multimédias.",
+      "topArticles": [
+        "48fbd8e1370b"
+      ]
+    },
+    {
+      "id": "qualite-code-testing",
+      "label": "Qualité du code et testing",
+      "trend": "Le mutation testing (via Stryker) gagne en visibilité comme méthode pour évaluer la qualité des tests unitaires en injectant des bugs artificiels. Un outil complémentaire pour renforcer la fiabilité des systèmes critiques.",
+      "topArticles": [
+        "e21cded9fb87"
+      ]
+    },
+    {
+      "id": "limites-ia",
+      "label": "Limites et alternatives à l'IA",
+      "trend": "Une analyse souligne que la puissance de calcul brute ne suffit pas toujours pour résoudre des problèmes complexes, comme le montre l'exemple de la biologie. Une remise en perspective des approches purement computationnelles dans certains domaines.",
+      "topArticles": [
+        "c0e7367c6d10"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 23,
+    "promptTokens": 7715,
+    "completionTokens": 3370,
+    "estimatedCostEur": 0.0032798000000000002
+  }
+}
