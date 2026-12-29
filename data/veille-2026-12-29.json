@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T15:43:24.522Z",
+  "window": {
+    "from": "2026-12-28T15:43:24.522Z",
+    "to": "2026-12-29T15:43:24.522Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 21
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 1
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 1
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 2
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "616dace46c4c",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T15:20:13.000Z",
+      "excerpt": "",
+      "summary": "Les projets open source générés par IA ('vibe coded') peuvent contenir des vulnérabilités ou du code malveillant malgré leur transparence.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-ia-et-open-source"
+    },
+    {
+      "id": "48e01467d680",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T15:18:47.000Z",
+      "excerpt": "",
+      "summary": "Claude intègre une technique de fingerprinting avancée nommée Glistening Summit, renforçant le suivi des utilisateurs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "privacy-et-tracking-ia"
+    },
+    {
+      "id": "f343a8a2fbad",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T14:34:56.000Z",
+      "excerpt": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output. You can try both models on our website (processes the audio on your own device, no telemetry). This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days! We&#x27;d love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead! Github: https:&#x2F;&#x2F;github.com&#x2F;kantiai&#x2F;kanti-tts Hugging Face: https:&#x2F;&#x2F;huggingface.co&#x2F;kantiml&#x2F;kanti-tiny",
+      "summary": "Kanti TTS propose des modèles neuronaux de synthèse vocale ultra-légers (254 Ko à 5,4 Mo) exécutables sans GPU sur divers appareils embarqués.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "innovations-tech-embarquees"
+    },
+    {
+      "id": "267d9a2dafc2",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T14:26:54.000Z",
+      "excerpt": "",
+      "summary": "Un utilisateur craint des implications légales en interagissant avec l'IA Claude, nécessitant un avocat.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "enjeux-legaux-ia"
+    },
+    {
+      "id": "4079601c7c4d",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "excerpt": "",
+      "summary": "Un attaquant a copié du code interne de Google lié à l'IA (Gemini 4 Hydrogen et Carbon) depuis un environnement de test.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-et-vol-de-code"
+    },
+    {
+      "id": "607b9275a0ae",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T13:22:29.000Z",
+      "excerpt": "",
+      "summary": "Un chercheur revendique des preuves simplifiées de conjectures mathématiques majeures comme Langlands et Riemann.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "recherche-mathematique-et-ia"
+    },
+    {
+      "id": "cd103dbeb6bf",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "excerpt": "",
+      "summary": "Sony modifie la politique de confidentialité de la PS5 pour entraîner des IA sur les données utilisateurs sans possibilité de refus.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "politiques-de-confidentialite-et-ia"
+    },
+    {
+      "id": "711573dcb633",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "excerpt": "",
+      "summary": "Anthropic supprime un module de Claude qui scannait discrètement les appareils des utilisateurs sans leur consentement.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "privacy-et-tracking-ia"
+    },
+    {
+      "id": "ae13f8f54bb8",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T10:54:19.000Z",
+      "excerpt": "",
+      "summary": "L'armée américaine a envisagé d'abattre Vénus avec des missiles dans les années 1950 pour des raisons de sécurité nationale.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "histoire-et-anecdotes-tech"
+    },
+    {
+      "id": "f45ee87f7c53",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T05:21:30.000Z",
+      "excerpt": "",
+      "summary": "32Silicon permet d'exécuter des applications 32 bits Mac sur Apple Silicon sans Rosetta.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "compatibilite-et-emulation"
+    },
+    {
+      "id": "3aee9ed1a953",
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T03:48:08.000Z",
+      "excerpt": "",
+      "summary": "L'achat par des fonds d'investissement menace l'indépendance des entreprises tech et leur culture créative.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "economie-et-impact-industriel"
+    },
+    {
+      "id": "8f65991033d3",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612290216",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612290216",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-29T02:16:57.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAmp Supervisor pour le Collector OpenTelemetry, avec des binaires disponibles.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "46ef15aefd40",
+      "title": "cmd/builder/v0.168.0-nightly.202612290216",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612290216",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-29T02:16:54.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector avec des binaires pour la branche principale.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "7091311c826c",
+      "title": "v0.168.0-nightly.202612290216",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612290216",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-29T02:16:39.000Z",
+      "excerpt": "v0.168.0-nightly.202612290216: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "58f657657cdd",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T01:30:04.000Z",
+      "excerpt": "",
+      "summary": "OpenRouter propose des modèles d'IA non censurés via une API unifiée, simplifiant l'accès aux LLM alternatifs.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "alternatives-et-modeles-ia"
+    },
+    {
+      "id": "02098b1a61cb",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "excerpt": "",
+      "summary": "Claude supprime un test anti-fraude, impactant potentiellement la sécurité des interactions utilisateur.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "securite-et-anti-fraude"
+    },
+    {
+      "id": "3d2199d80106",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T01:13:50.000Z",
+      "excerpt": "",
+      "summary": "Humane lance un appareil IA portable sans écran, changeant l'interaction homme-machine.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "innovations-interaction-homme-machine"
+    },
+    {
+      "id": "3222956589fe",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-28T22:13:22.000Z",
+      "excerpt": "",
+      "summary": "Le code source du ver Morris, premier malware internet, a été retrouvé après 38 ans, révélant son fonctionnement historique.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "histoire-et-anecdotes-tech"
+    },
+    {
+      "id": "6d30b833ec75",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-28T20:36:56.000Z",
+      "excerpt": "",
+      "summary": "Un outil vérifie si l'outil caché de surveillance de Claude Desktop a été exécuté sur votre machine.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "privacy-et-tracking-ia"
+    },
+    {
+      "id": "4534ed39f70b",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
+      "excerpt": "",
+      "summary": "DéClaude propose une alternative open source à Claude Code pour automatiser le développement et la maintenance logicielle.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "alternatives-et-modeles-ia"
+    },
+    {
+      "id": "b558230ee69f",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-28T20:16:25.000Z",
+      "excerpt": "",
+      "summary": "Les pages de manuel Linux ne sont plus maintenues faute de financement, impactant la documentation système.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "documentation-et-maintenance-systeme"
+    },
+    {
+      "id": "e2333778a880",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-28T19:51:59.000Z",
+      "excerpt": "",
+      "summary": "DeepSeek révèle les coulisses de son IA open-source, changeant l'équilibre des modèles de langage.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "strategies-et-architecture-ia"
+    },
+    {
+      "id": "4c5082050828",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-28T19:39:32.000Z",
+      "excerpt": "",
+      "summary": "En 2027, des œuvres de 1933 (livres, films, musiques) entreront dans le domaine public, libres de droits.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "propriete-intellectuelle-et-droit"
+    },
+    {
+      "id": "c8fe38703fcb",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-28T18:31:00.000Z",
+      "excerpt": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384. When your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use to verify that they're communicating with AWS IoT Core and not a server impersonating it. Until now, custom domains have accepted server certificates with RSA 2048 and ECDSA P-256 keys, which provide 112-bit and 128-bit security strength respectively. The newly added P-384 certificates offer 192-bit security strength for stronger protection of your device connections. You can get started by creating a domain configuration with an ECDSA P-384 certificate from AWS Certificate Manager (ACM). Before you switch, confirm that the TLS libraries on your devices support P-384. Support for P-384 server certificates for custom domains is available in all AWS Regions where AWS IoT Core is available, at no additional cost. To learn more, see Creating and configuring customer managed domains in the AWS IoT Core Developer Guide.",
+      "summary": "AWS IoT Core accepte désormais les certificats P-384 pour les domaines personnalisés, renforçant la sécurité des connexions IoT.",
+      "theme": "securite-supply-chain",
+      "score": 60,
+      "dynamicTheme": "securite-iot-et-certificats"
+    },
+    {
+      "id": "68fb8495763f",
+      "title": "v1.13.14",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.14",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-28T17:59:23.000Z",
+      "excerpt": "SECURITY ADVISORIES: Resolved GHSA-9jm2-7fph-28cr Full Changelog : v1.13.13...v1.13.14",
+      "summary": "OpenTofu v1.13.14 corrige une faille de sécurité (GHSA-9jm2-7fph-28cr) signalée dans la version précédente.",
+      "theme": "iac-opentofu",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "01304d8058a7",
+      "title": "v1.12.16",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.16",
+      "source": "opentofu-releases",
+      "sourceName": "OpenTofu (releases GitHub)",
+      "publishedAt": "2026-12-28T17:47:58.000Z",
+      "excerpt": "SECURITY ADVISORIES: Resolved GHSA-9jm2-7fph-28cr Full Changelog : v1.12.15...v1.12.16",
+      "summary": "OpenTofu v1.12.16 corrige une faille de sécurité (GHSA-9jm2-7fph-28cr) signalée dans la version précédente.",
+      "theme": "iac-opentofu",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "5a0c949f1ba3",
+      "title": "Grafana Labs: Top 10 moments of 2026",
+      "url": "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026/",
+      "source": "grafana-blog",
+      "sourceName": "Grafana Blog",
+      "publishedAt": "2026-12-28T17:06:02.000Z",
+      "excerpt": "What didn&#039;t change in 2026? \"The pace of change both internally within the company and externally around the world has just been staggering, breathtaking even,\" Raj Dutt, Grafana Labs co-founder and CEO, said at ObservabilityCON 2026 . This year, from intelligent automation to major open source and open weight releases to a growing list of industry accolades, we worked to help Grafana Cloud, our open, agentic observability platform, and its open source foundations meet the needs of beginners and experts alike. \"We&#039;re just getting started at Grafana Labs,\" Dutt went on to say. \"We are at a very, very interesting time—we think we&#039;re in the early days of an architectural shift that is going to be much, much more transformative than the previous architectural shifts that have come before it.\" While the year feels like a blur, here are the moments that stood out in 2026. 1. AI for observability, observability for AI: two sides of the same coin If 2025 was the year Grafana Labs moved into agentic tooling with Grafana Assistant , then 2026 was the year we kicked it into overdrive (or ludicrous speed , for the plaid-clad fans of a certain Star Wars spoof). \"AI is already changing both sides of observability,\" said Anthony Woods, Grafana Labs co-founder, in October . \"Teams are using it to understand and operate increasingly complex systems, while at the same time they need visibility into the AI applications and agents they&#039;re putting into production.\" To help with that, we honed the AI capabilities in Grafana Cloud to help teams maintain observability amid the shift to agentic-driven development. Now your team can be ready for the unexpected with Investigations , which help you troubleshoot issues across services and telemetry types, while Watchers conduct scheduled checks against your telemetry to tell you when a service needs attention. What does that look like in production? \"Correlating backend errors and traces to specific front-end page IDs would ",
+      "summary": "Grafana Labs accélère en 2026 avec l'IA et l'observabilité agentique, transformant durablement ses outils et l'industrie.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-et-ia"
+    },
+    {
+      "id": "3fc564507c07",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-28T16:52:49.000Z",
+      "excerpt": "",
+      "summary": "Claymation permet de créer des animations 3D avec Three.js directement dans le navigateur.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "creativite-et-3d"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Les releases nightly du Collector OpenTelemetry (v0.168.0) et les annonces de Grafana Labs (top 10 moments 2026) montrent une accélération des innovations en observabilité agentique et IA intégrée. Les outils évoluent vers des solutions plus légères et intégrées.",
+      "topArticles": [
+        "5a0c949f1ba3",
+        "8f65991033d3",
+        "46ef15aefd40",
+        "7091311c826c"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Les projets open source générés par IA ('vibe coded') et les fuites de code interne (ex: Google) soulignent l'importance de renforcer les contrôles de supply-chain. Les certificats P-384 pour AWS IoT Core et les correctifs OpenTofu (GHSA-9jm2-7fph-28cr) illustrent une tendance à l'amélioration des mécanismes de sécurité et de traçabilité.",
+      "topArticles": [
+        "616dace46c4c",
+        "4079601c7c4d",
+        "c8fe38703fcb"
+      ]
+    },
+    {
+      "id": "iac-opentofu",
+      "label": "IaC — OpenTofu",
+      "trend": "OpenTofu publie deux correctifs de sécurité (v1.13.14 et v1.12.16) pour la faille GHSA-9jm2-7fph-28cr, confirmant l'importance des mises à jour régulières dans l'écosystème IaC. Les versions corrigent des vulnérabilités critiques impactant la gestion d'infrastructure.",
+      "topArticles": [
+        "68fb8495763f",
+        "01304d8058a7"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures et correctifs",
+      "trend": "Plusieurs versions nightly et correctifs de sécurité sont publiés aujourd'hui pour des outils clés comme OpenTelemetry Collector et OpenTofu. Ces mises à jour ciblent des améliorations techniques et des corrections de vulnérabilités critiques, notamment pour les environnements de production.",
+      "topArticles": [
+        "68fb8495763f",
+        "01304d8058a7",
+        "8f65991033d3",
+        "46ef15aefd40",
+        "7091311c826c"
+      ]
+    },
+    {
+      "id": "privacy-et-tracking-ia",
+      "label": "Vie privée, tracking et pratiques IA",
+      "trend": "Plusieurs articles révèlent des pratiques intrusives de la part d'outils IA, comme le fingerprinting avancé (Glistening Summit), des scans silencieux d'appareils, ou des politiques de confidentialité modifiées pour entraîner des IA sans consentement. Ces révélations alimentent les débats sur l'éthique et la régulation des technologies.",
+      "topArticles": [
+        "48e01467d680",
+        "711573dcb633",
+        "6d30b833ec75"
+      ]
+    },
+    {
+      "id": "alternatives-et-modeles-ia",
+      "label": "Alternatives et modèles d'IA",
+      "trend": "Des initiatives comme OpenRouter (modèles non censurés) ou DéClaude (alternative open source à Claude Code) émergent pour contourner les limitations des solutions dominantes. Ces alternatives reflètent une recherche croissante d'indépendance et de transparence dans l'écosystème IA.",
+      "topArticles": [
+        "58f657657cdd",
+        "4534ed39f70b"
+      ]
+    },
+    {
+      "id": "histoire-et-anecdotes-tech",
+      "label": "Histoire et anecdotes technologiques",
+      "trend": "La récupération du code source du ver Morris après 38 ans, ou les projets militaires historiques comme l'étude d'abattre Vénus, rappellent l'importance de l'archivage et de l'étude rétrospective des technologies. Ces anecdotes offrent un éclairage unique sur l'évolution des pratiques techniques.",
+      "topArticles": [
+        "ae13f8f54bb8",
+        "3222956589fe"
+      ]
+    },
+    {
+      "id": "securite-ia-et-open-source",
+      "label": "Sécurité des projets IA et open source",
+      "trend": "Les projets open source générés par IA ('vibe coded') sont pointés du doigt pour leur manque de fiabilité en termes de sécurité, malgré leur transparence. Un vol de code interne lié à des modèles d'IA est également signalé, soulignant les risques liés à l'innovation rapide dans ce domaine.",
+      "topArticles": [
+        "616dace46c4c"
+      ]
+    },
+    {
+      "id": "observabilite-et-ia",
+      "label": "Observabilité et intégration de l'IA",
+      "trend": "Grafana Labs met en avant son accélération en 2026 avec l'intégration de l'IA et de l'observabilité agentique, transformant ses outils pour répondre aux besoins des plateformes modernes. Cette évolution marque une étape clé dans l'automatisation et l'analyse des systèmes distribués.",
+      "topArticles": [
+        "5a0c949f1ba3"
+      ]
+    },
+    {
+      "id": "securite-iot-et-certificats",
+      "label": "Sécurité IoT et gestion des certificats",
+      "trend": "AWS IoT Core étend son support aux certificats P-384 pour les domaines personnalisés, renforçant la sécurité des connexions IoT. Cette mise à jour s'inscrit dans une tendance plus large de sécurisation des infrastructures connectées et des échanges de données sensibles.",
+      "topArticles": [
+        "c8fe38703fcb"
+      ]
+    },
+    {
+      "id": "innovations-tech-embarquees",
+      "label": "Innovations pour l'embarqué et les devices",
+      "trend": "Kanti TTS propose des modèles neuronaux de synthèse vocale ultra-légers (254 Ko à 5,4 Mo) exécutables sans GPU, tandis que Humane lance un appareil IA portable sans écran. Ces innovations visent à démocratiser l'accès aux technologies avancées sur des devices contraints.",
+      "topArticles": [
+        "f343a8a2fbad"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 30,
+    "promptTokens": 10933,
+    "completionTokens": 4492,
+    "estimatedCostEur": 0.004491256000000001
+  }
+}
