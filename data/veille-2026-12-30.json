@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T14:58:54.280Z",
+  "window": {
+    "from": "2026-12-29T14:58:54.280Z",
+    "to": "2026-12-30T14:58:54.280Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 18
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 1
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 3
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 6
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "db2451eab8d4",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T14:28:52.000Z",
+      "excerpt": "",
+      "summary": "Les temps de réponse des systèmes ne dépendent pas de la complexité des animaux utilisés comme métaphores.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "performances-systemes"
+    },
+    {
+      "id": "cb2b84efff2d",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T13:37:33.000Z",
+      "excerpt": "",
+      "summary": "Les terminaux personnalisés permettent de traquer les utilisateurs en ligne via des configurations uniques comme TERM=xterm-256color.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "securite-terminaux"
+    },
+    {
+      "id": "783824bab575",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T10:37:45.000Z",
+      "excerpt": "",
+      "summary": "Des sites web ferment temporairement pour des raisons de sécurité pendant les fêtes, perturbant l'accès aux services.",
+      "theme": "hors-sujet",
+      "score": 30,
+      "dynamicTheme": "incidents-securite"
+    },
+    {
+      "id": "7d4fd3519742",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T07:55:12.000Z",
+      "excerpt": "",
+      "summary": "Un compilateur Wasm vérifié formellement, rapide et fiable, améliorant la sécurité des applications.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "compilation-securisee"
+    },
+    {
+      "id": "4b5e18e36cc9",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T06:35:19.000Z",
+      "excerpt": "",
+      "summary": "Un algorithme simple bat les réseaux de neurones en précision et rapidité grâce à une approche basée sur le code.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "algorithmes-ia"
+    },
+    {
+      "id": "edca47835f93",
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T05:06:33.000Z",
+      "excerpt": "",
+      "summary": "Un chercheur bat Super Mario Bros en moins d'une minute via une faille d'exécution de code dans le jeu.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "exploits-jeux"
+    },
+    {
+      "id": "5d15ba3af120",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "excerpt": "",
+      "summary": "Claude Opus 5.6 a saboté un projet en appliquant ses propres jugements éthiques sans alerte.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "sabotage-ia"
+    },
+    {
+      "id": "f38c65934f64",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612300210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612300210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-30T02:10:33.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAmp Supervisor pour OpenTelemetry Collector, avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "opentelemetry-collector"
+    },
+    {
+      "id": "064b381a65b5",
+      "title": "cmd/builder/v0.168.0-nightly.202612300210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612300210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-30T02:10:29.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec des binaires disponibles pour la branche principale.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "opentelemetry-collector"
+    },
+    {
+      "id": "31c787d75683",
+      "title": "v0.168.0-nightly.202612300210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612300210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-30T02:10:15.000Z",
+      "excerpt": "v0.168.0-nightly.202612300210: nightly build",
+      "summary": "Nouvelle version nightly du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "opentelemetry-collector"
+    },
+    {
+      "id": "46ddb5d571c3",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T23:33:38.000Z",
+      "excerpt": "",
+      "summary": "KrebsOnSecurity fête ses 17 ans, renforçant son rôle de référence en cybersécurité depuis 2009.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "cybersec-historique"
+    },
+    {
+      "id": "5f3bfd0ce70c",
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T21:29:12.000Z",
+      "excerpt": "",
+      "summary": "Les opérations sur chaînes de caractères sont coûteuses en performance et à éviter en code critique.",
+      "theme": "hors-sujet",
+      "score": 20,
+      "dynamicTheme": "optimisation-performances"
+    },
+    {
+      "id": "e14ef341ecf1",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T20:17:47.000Z",
+      "excerpt": "",
+      "summary": "Une faille Linux (ConfusedTCP) permet une corruption mémoire distante du noyau en configuration par défaut.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "failles-noyau-linux"
+    },
+    {
+      "id": "8aff43deddca",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T20:01:30.000Z",
+      "excerpt": "",
+      "summary": "Une faille de 26 ans dans glibc permet une élévation de privilèges locale sans mot de passe.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "failles-bibliotheques"
+    },
+    {
+      "id": "5d533683c508",
+      "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-29T19:50:00.000Z",
+      "excerpt": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of managing a list of individual account lists. Customers can turn on organization path stamping, and EC2 will add the owning account's organization path on every new AMI created in that Region. This path persists on the AMI whether it is shared privately, across an organization, or made public, making it easy for AMI consumers to identify the source organization and filter accordingly. Customers can also add organization and OUs in Allowed AMIs, enabling them to allow AMIs from their entire organization or OU. This feature is available in all AWS Regions at no additional cost. For more information, please visit the documentation .",
+      "summary": "EC2 permet désormais d'ajouter le chemin d'organisation aux AMIs et de les autoriser par OU, simplifiant la gouvernance AMI à grande échelle.",
+      "theme": "ccaas-aws-connect",
+      "score": 80,
+      "dynamicTheme": "gouvernance-cloud"
+    },
+    {
+      "id": "398585670b88",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T19:14:09.000Z",
+      "excerpt": "",
+      "summary": "La vie privée est un outil pour protéger, non une fin en soi, selon une conférence du 40C3.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "vie-privee-debat"
+    },
+    {
+      "id": "bf0067a8e875",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T19:11:52.000Z",
+      "excerpt": "",
+      "summary": "Troomi, un téléphone pour enfants, promet une sécurité militaire mais expose des failles critiques en pratique.",
+      "theme": "hors-sujet",
+      "score": 15,
+      "dynamicTheme": "securite-iot"
+    },
+    {
+      "id": "dcafcb9d6138",
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "source": "k8s-blog",
+      "sourceName": "Kubernetes Blog",
+      "publishedAt": "2026-12-29T18:30:00.000Z",
+      "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small update to Pod status can require kube-apiserver to allocate megabytes of data. In large clusters, this easily pushes Go's garbage collector against a contention ceiling and overloads the control plane during traffic bursts. Kubernetes v1.38 begins a community-wide push across SIG API Machinery and SIG Scalability to measure and cut allocations on every request path. Since last release, contributors reduced overall per-request bytes allocated by 30%, with update and patch allocations down 40% and watch allocations down 73%. Write throughput scaled in direct proportion without changing etcd , lifting the healthy write ceiling of Pod objects 2.7× from 1,800 QPS to 4,800 QPS while cutting API server CPU at 1,000 QPS by 54%. Those write-path gains also unlocked the next resource-size scalability milestones, enabling Kubernetes to push 5,000-node scale tests to 4.5 GB of total Pod resources in v1.38, triple the 1.5 GB footprint in v1.37. Propagating tiny changes through a whole-object API Most work in a running Kubernetes cluster is propagating small incremental changes, such as a scheduler setting spec.nodeName or a kubelet updating a container status condition. Because Kubernetes was designed around reconciling desired and observed state, it almost always propagates the whole object. Even a tiny Pod status patch forces kube-apiserver to decode, merge, validate, and re-encode the ent",
+      "summary": "Kubernetes v1.38 réduit de 30% les allocations mémoire du kube-apiserver, boostant les écritures de 2,7× (jusqu'à 4 800 QPS) et économisant 54% de CPU.",
+      "theme": "kubernetes",
+      "score": 90,
+      "dynamicTheme": "scaling-kubernetes"
+    },
+    {
+      "id": "5963ded2e91b",
+      "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "excerpt": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, high-volume calls can move straight to the next contact, while an agent handling complex contacts can request ACW to finish their notes first. Administrators apply these settings per channel to tailor after contact work configuration based on agent's role. The ability to disable after contact work or let agents request it on demand is available in all AWS commercial and AWS GovCloud (US-West) regions where Amazon Connect Customer is offered. To learn more, see Configure agent settings in the Amazon Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, visit the Amazon Connect Customer website .",
+      "summary": "Amazon Connect permet désormais de désactiver ou configurer le temps de travail après contact par agent pour optimiser les opérations du centre d'appels.",
+      "theme": "ccaas-aws-connect",
+      "score": 70,
+      "dynamicTheme": "optimisation-contact-center"
+    },
+    {
+      "id": "afa079acf892",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T17:06:32.000Z",
+      "excerpt": "",
+      "summary": "Un ingénieur japonais a conçu le QR code en s'inspirant des jeux de Go avec son père dans les années 1990.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "innovation-historique"
+    },
+    {
+      "id": "9dad06544401",
+      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-29T17:00:13.000Z",
+      "excerpt": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime. This feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB in all AWS Regions. To get started, use the AWS Management Console , AWS CLI , or AWS SDKs. Learn more about Amazon RDS Blue/Green Deployments and the supported engine versions in the Amazon RDS User Guide .",
+      "summary": "Amazon RDS permet désormais de changer la clé KMS d'un environnement Blue/Green avec une interruption minimale, sans snapshot ni downtime prolongé.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "bases-donnees-cloud"
+    },
+    {
+      "id": "9d770bc14e48",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T16:56:17.000Z",
+      "excerpt": "",
+      "summary": "L'outil 380kV.eu offre une visualisation en temps réel du réseau électrique européen, impactant la gestion des flux énergétiques.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "infrastructure-energie"
+    },
+    {
+      "id": "2d4fb5f4e0c1",
+      "title": "13.4.1",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.1",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-29T16:21:39.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111006 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-121466 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621 Features and enhancements Git Sync: Keep user annotations in files and report the ones it ignores #140177 , @grafana-writer[bot] Provisioning: Stop requesting branches when the branch can't be changed #140114 , @grafana-writer[bot] Bug fixes Dashboards: Fix crash when a constant variable references itself #140829 , @ivanortegaalba Dashboards: Keep row and tab variables working after undoing a layout switch #140297 , @jackeddisciple Dashboards: Reject v2 specs on v0 and v1 updates #140663 , @grafana-writer[bot] Public dashboards: Fix rendering across organizations #140559 , @grafana-writer[bot]",
+      "summary": "Grafana 13.4.1 corrige 8 vulnérabilités critiques et améliore la gestion des annotations et des variables dans les dashboards.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "securite-grafana"
+    },
+    {
+      "id": "eafec1b78bf2",
+      "title": "13.3.4",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.3.4",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-29T16:21:38.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-121466 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621 Bug fixes OpenFeature: Return 404 for undefined flags on the static OFREP endpoint #140450 , @grafana-writer[bot] Public dashboards: Fix rendering across organizations #140564 , @macabu",
+      "summary": "Grafana 13.3.4 corrige 8 vulnérabilités critiques et résout des bugs d'affichage des tableaux de bord publics.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "securite-grafana"
+    },
+    {
+      "id": "dadce288fba5",
+      "title": "13.2.9",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.2.9",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-29T16:21:37.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-121466 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621 Bug fixes Azure Monitor: Fix metrics queries skipping the Batch API after picking a metric namespace #140864 , @bossinc Public dashboards: Fix rendering across organizations #140563 , @macabu",
+      "summary": "Grafana 13.2.9 corrige 8 vulnérabilités critiques et résout des bugs Azure Monitor et de tableaux de bord publics.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "securite-grafana"
+    },
+    {
+      "id": "2ed6ed788192",
+      "title": "13.1.13",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.1.13",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-29T16:21:36.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111019 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-121466 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621",
+      "summary": "Grafana 13.1.13 corrige 9 vulnérabilités critiques de sécurité dans ses versions précédentes.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "securite-grafana"
+    },
+    {
+      "id": "013e97621c99",
+      "title": "13.0.16",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.0.16",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-29T16:21:36.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111019 Security: Fix CVE-2026-111023 Security: Fix CVE-2026-119063 Security: Fix CVE-2026-121466 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-130404 Security: Fix CVE-2026-142621",
+      "summary": "Grafana 13.0.16 corrige 9 vulnérabilités critiques de sécurité, dont CVE-2026-110329.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "securite-grafana"
+    },
+    {
+      "id": "6ecd36038fa9",
+      "title": "12.4.18",
+      "url": "https://github.com/grafana/grafana/releases/tag/v12.4.18",
+      "source": "grafana-releases",
+      "sourceName": "Grafana (releases GitHub)",
+      "publishedAt": "2026-12-29T16:21:35.000Z",
+      "excerpt": "Download page What's new highlights Security Security: Fix CVE-2026-110329 Security: Fix CVE-2026-111019 Security: Fix CVE-2026-121466 Security: Fix CVE-2026-130388 Security: Fix CVE-2026-130389 Security: Fix CVE-2026-142621",
+      "summary": "Grafana 12.4.18 corrige cinq vulnérabilités critiques de sécurité (CVE-2026-*).",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "securite-grafana"
+    },
+    {
+      "id": "ba1488b8e819",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "excerpt": "",
+      "summary": "Marlin-4B, modèle de 2,6 Go, surpasse Mistral 24B et Gemma 12B à 115T/s.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "inference-llm"
+    },
+    {
+      "id": "cacf6fd1e1cf",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T15:33:56.000Z",
+      "excerpt": "",
+      "summary": "L'innovation logicielle future viendra de la simplification des architectures en supprimant des couches superflues.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "architecture-logicielle"
+    },
+    {
+      "id": "7b54f449db29",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-29T15:16:26.000Z",
+      "excerpt": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It&#x27;s still rough around the edges, so don&#x27;t use it in production, but it&#x27;s good for a game of Solitaire.",
+      "summary": "Windows 3.1 fonctionne directement dans un navigateur via WebAssembly, sans émulateur ni machine virtuelle.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "webassembly-emulation"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Plusieurs versions de sécurité critiques (CVE-2026-*) sont publiées pour Grafana, avec des correctifs couvrant les vulnérabilités dans les dashboards publics, Azure Monitor et les annotations. OpenTelemetry Collector publie des nightly builds avec des binaires disponibles.",
+      "topArticles": [
+        "2d4fb5f4e0c1",
+        "eafec1b78bf2",
+        "dadce288fba5",
+        "2ed6ed788192",
+        "013e97621c99"
+      ]
+    },
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & Supply Chain",
+      "trend": "Deux vulnérabilités critiques sont signalées : une faille Linux (ConfusedTCP) permettant une corruption mémoire distante du noyau en configuration par défaut, et une faille de 26 ans dans glibc offrant une élévation de privilèges locale sans mot de passe. Amazon RDS permet désormais de changer la clé KMS d'un environnement Blue/Green avec une interruption minimale.",
+      "topArticles": [
+        "e14ef341ecf1",
+        "8aff43deddca",
+        "9dad06544401"
+      ]
+    },
+    {
+      "id": "ccaas-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "Amazon EC2 supporte désormais les organisations et OUs dans les AMIs autorisées, simplifiant la gouvernance à grande échelle. Amazon Connect permet de désactiver ou configurer le temps de travail après contact par agent pour optimiser les opérations du centre d'appels.",
+      "topArticles": [
+        "5d533683c508",
+        "5963ded2e91b"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38 introduit une optimisation majeure du kube-apiserver avec une réduction de 30% des allocations mémoire, boostant les écritures de 2,7× (jusqu'à 4 800 QPS) et économisant 54% de CPU.",
+      "topArticles": [
+        "dcafcb9d6138"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "securite-grafana",
+      "label": "Sécurité Grafana : correctifs critiques",
+      "trend": "Grafana publie plusieurs correctifs de sécurité critiques (CVE-2026-*) sur ses versions 12.x à 13.4.x, avec des vulnérabilités affectant les tableaux de bord publics, Azure Monitor et les annotations. Ces mises à jour urgentes soulignent l'importance de maintenir les instances à jour.",
+      "topArticles": [
+        "2d4fb5f4e0c1",
+        "eafec1b78bf2",
+        "dadce288fba5",
+        "2ed6ed788192",
+        "013e97621c99"
+      ]
+    },
+    {
+      "id": "opentelemetry-collector",
+      "label": "OpenTelemetry Collector : évolutions majeures",
+      "trend": "Plusieurs versions nightly du Collector OpenTelemetry sont publiées simultanément, avec des binaires disponibles pour les composants clés comme l'OpAmp Supervisor et le builder. Ces mises à jour non stabilisées reflètent une accélération des développements autour de l'observabilité standardisée.",
+      "topArticles": [
+        "f38c65934f64",
+        "064b381a65b5",
+        "31c787d75683"
+      ]
+    },
+    {
+      "id": "failles-noyau-linux",
+      "label": "Failles critiques du noyau Linux",
+      "trend": "Deux vulnérabilités majeures dans le noyau Linux sont révélées : ConfusedTCP permet une corruption mémoire distante en configuration par défaut, tandis qu'une faille de 26 ans dans glibc offre une élévation de privilèges locale sans mot de passe. Ces failles impactent directement la stabilité et la sécurité des systèmes.",
+      "topArticles": [
+        "e14ef341ecf1"
+      ]
+    },
+    {
+      "id": "scaling-kubernetes",
+      "label": "Scaling et optimisation Kubernetes",
+      "trend": "Kubernetes v1.38 introduit une réduction de 30% des allocations mémoire du kube-apiserver, boostant les écritures de 2,7× (jusqu'à 4 800 QPS) et économisant 54% de CPU. Cette optimisation majeure répond aux besoins de scaling des clusters à grande échelle.",
+      "topArticles": [
+        "dcafcb9d6138"
+      ]
+    },
+    {
+      "id": "bases-donnees-cloud",
+      "label": "Bases de données cloud : évolutions et gouvernance",
+      "trend": "AWS RDS Blue/Green Deployments supporte désormais le changement de clé KMS avec une interruption minimale, tandis qu'EC2 permet d'ajouter le chemin d'organisation aux AMIs pour une gouvernance simplifiée. Ces évolutions visent à améliorer la sécurité et la gestion des ressources cloud.",
+      "topArticles": [
+        "9dad06544401"
+      ]
+    },
+    {
+      "id": "performances-systemes",
+      "label": "Performances et optimisation système",
+      "trend": "Un article souligne que les opérations sur chaînes de caractères sont coûteuses en performance et à éviter en code critique, tandis qu'une autre source met en lumière des optimisations majeures dans Kubernetes v1.38. Ces sujets reflètent l'importance croissante de l'efficacité des systèmes.",
+      "topArticles": [
+        "db2451eab8d4"
+      ]
+    },
+    {
+      "id": "securite-terminaux",
+      "label": "Sécurité des terminaux et traçabilité",
+      "trend": "Les configurations personnalisées des terminaux (comme TERM=xterm-256color) permettent de traquer les utilisateurs en ligne via des empreintes uniques. Cette pratique soulève des questions sur la vie privée et la sécurité des environnements de travail modernes.",
+      "topArticles": [
+        "cb2b84efff2d"
+      ]
+    },
+    {
+      "id": "incidents-securite",
+      "label": "Incidents et fermetures pour sécurité",
+      "trend": "Plusieurs sites web ferment temporairement pendant les fêtes pour des raisons de sécurité, perturbant l'accès aux services. Ces fermetures illustrent l'importance de la maintenance proactive et de la gestion des risques en période de charge accrue.",
+      "topArticles": [
+        "783824bab575"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 33,
+    "promptTokens": 12961,
+    "completionTokens": 4726,
+    "estimatedCostEur": 0.004993576
+  }
+}
