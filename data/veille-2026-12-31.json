@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T15:13:01.177Z",
+  "window": {
+    "from": "2026-12-30T15:13:01.177Z",
+    "to": "2026-12-31T15:13:01.177Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 23
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "4ec137916908",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "excerpt": "",
+      "summary": "ChatGPT Desktop envoie du code local malgré l'option désactivée, révélant un risque de fuite de données sensibles.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-donnees-sensibles"
+    },
+    {
+      "id": "8d5575f9ddfe",
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T14:58:42.000Z",
+      "excerpt": "",
+      "summary": "Niri 26.12, un gestionnaire de fenêtres Wayland, sort avec des améliorations de stabilité et de performance.",
+      "theme": "hors-sujet",
+      "score": 10,
+      "dynamicTheme": "infrastructure-ui-ux"
+    },
+    {
+      "id": "43c42d3a65ea",
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T14:51:14.000Z",
+      "excerpt": "",
+      "summary": "Home Assistant étend son écosystème domotique au-delà des simples interrupteurs, intégrant IA et automatisations avancées.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "automatisation-domotique"
+    },
+    {
+      "id": "7d747892f22d",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T14:48:13.000Z",
+      "excerpt": "",
+      "summary": "Les États-Unis interdisent les marchés de prédiction liés à la guerre ou au terrorisme, une première mondiale.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "reglementation-ia-finance"
+    },
+    {
+      "id": "bd1241982bca",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T14:04:36.000Z",
+      "excerpt": "",
+      "summary": "Apple permet désormais des inférences locales basiques sur Mac, réduisant la dépendance au cloud pour certaines tâches IA.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "infrastructure-ia-locale"
+    },
+    {
+      "id": "8702146b580b",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T13:55:13.000Z",
+      "excerpt": "",
+      "summary": "Un programme s'auto-reproduit dans 9 502 langages de programmation, démontrant une avancée technique inédite.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "outils-developpement-experimentaux"
+    },
+    {
+      "id": "f198a53ac9f7",
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T13:13:51.000Z",
+      "excerpt": "",
+      "summary": "Kimi 3.2 Flash (332B) améliore les modèles d'IA avec une taille réduite et une meilleure efficacité.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-ia-efficaces"
+    },
+    {
+      "id": "1881e8578803",
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T13:07:42.000Z",
+      "excerpt": "",
+      "summary": "Les développeurs pourraient être tenus responsables légalement de leurs erreurs de code dans certains cas.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "responsabilite-legale-developpeurs"
+    },
+    {
+      "id": "542fd7638eb1",
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T12:59:39.000Z",
+      "excerpt": "",
+      "summary": "AWS retire EC-256, forçant les utilisateurs à migrer vers des algorithmes plus modernes comme ECDSA P-256.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "securite-cryptographique-legacy"
+    },
+    {
+      "id": "d1da8a168b51",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T12:16:33.000Z",
+      "excerpt": "",
+      "summary": "La FSF déconseille l'intégration de code généré par IA dans les paquets GNU pour des raisons éthiques et de fiabilité.",
+      "theme": "securite-supply-chain",
+      "score": 70,
+      "dynamicTheme": "ethique-ia-open-source"
+    },
+    {
+      "id": "3359edddece3",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T12:15:39.000Z",
+      "excerpt": "",
+      "summary": "Les prompts optimisés pour la performance réduisent les coûts et accélèrent les réponses des IA, transformant leur déploiement à grande échelle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "optimisation-couts-ia"
+    },
+    {
+      "id": "9850b68c763e",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T11:11:00.000Z",
+      "excerpt": "",
+      "summary": "Un utilisateur a détourné 960$ en cryptomonnaie à des bots spammeurs sur lemmy.1095.me.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "securite-cryptomonnaie"
+    },
+    {
+      "id": "09d55d0f2fd5",
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T09:42:04.000Z",
+      "excerpt": "",
+      "summary": "Les attaques ARTEX exploitent des failles de configuration cloud pour voler des données sensibles, nécessitant une sécurisation renforcée des accès.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "securite-cloud-configurations"
+    },
+    {
+      "id": "25f6a5942fc5",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T09:16:33.000Z",
+      "excerpt": "",
+      "summary": "Une « académie » sri-lankaise forme des centaines de personnes à diffuser massivement du contenu haineux raciste généré par IA au Royaume-Uni.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "menaces-ia-abusive"
+    },
+    {
+      "id": "30ad3e9051d1",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T08:50:46.000Z",
+      "excerpt": "",
+      "summary": "Claude Sift Beacon Evidence révèle des traces de beacon dans les logs de Claude, impactant la confidentialité des utilisateurs.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "confidentialite-utilisateurs-ia"
+    },
+    {
+      "id": "badcad045c5b",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T07:55:34.000Z",
+      "excerpt": "",
+      "summary": "Picgrep permet de rechercher du texte dans des images via OCR et CLIP, comme ripgrep pour les fichiers texte.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "outils-recherche-multimodale"
+    },
+    {
+      "id": "f0da20c6e88e",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T07:49:12.000Z",
+      "excerpt": "",
+      "summary": "Chromium, base de Chrome, est désormais disponible sur F-Droid pour une installation open-source et sans Google.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "navigateurs-open-source"
+    },
+    {
+      "id": "a6f96c9f371c",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T06:05:35.000Z",
+      "excerpt": "",
+      "summary": "WhatsApp collecte des métadonnées malgré son chiffrement de bout en bout, compromettant la confidentialité des échanges.",
+      "theme": "securite-supply-chain",
+      "score": 75,
+      "dynamicTheme": "confidentialite-messagerie"
+    },
+    {
+      "id": "ace8edd59cbb",
+      "title": "cmd/builder/v0.168.0-nightly.202612310210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202612310210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-31T02:10:35.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec binaires disponibles pour les tests.",
+      "theme": "observabilite",
+      "score": 80,
+      "dynamicTheme": "observabilite-open-telemetry"
+    },
+    {
+      "id": "342bbc692dde",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202612310210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202612310210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-31T02:10:30.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAmp Supervisor pour le Collector OpenTelemetry avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 75,
+      "dynamicTheme": "observabilite-open-telemetry"
+    },
+    {
+      "id": "24a3f1a71791",
+      "title": "v0.168.0-nightly.202612310210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202612310210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2026-12-31T02:10:18.000Z",
+      "excerpt": "v0.168.0-nightly.202612310210: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "observabilite-open-telemetry"
+    },
+    {
+      "id": "9fcadfbba58d",
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T01:19:32.000Z",
+      "excerpt": "",
+      "summary": "Un outil IA automatise la génération de code et la correction de bugs pour les développeurs.",
+      "theme": "hors-sujet",
+      "score": 5,
+      "dynamicTheme": "automatisation-developpement"
+    },
+    {
+      "id": "b3d738b4e099",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "excerpt": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...",
+      "summary": "NIST prépare la transition vers des algorithmes cryptographiques post-quantiques d'ici 2030 pour sécuriser les infrastructures.",
+      "theme": "securite-supply-chain",
+      "score": 85,
+      "dynamicTheme": "securite-algorithmes-quantiques"
+    },
+    {
+      "id": "fbb3bad57950",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "excerpt": "",
+      "summary": "L'USB-C standardise enfin les connecteurs, simplifiant les câbles et chargeurs pour tous les appareils.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "standardisation-hardware"
+    },
+    {
+      "id": "b0b7249c7416",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "excerpt": "",
+      "summary": "Ladybird, navigateur léger, sort en version alpha pour Windows, offrant une alternative open source.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "navigateurs-open-source"
+    },
+    {
+      "id": "6396aec831b3",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "excerpt": "",
+      "summary": "Shrooms.md permet d'intégrer des substances récréatives dans des agents IA pour des tests de robustesse.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "tests-robustesse-ia"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Les risques liés à la fuite de données sensibles via des outils locaux (ex: ChatGPT Desktop) et les vulnérabilités de configuration cloud (ex: attaques ARTEX) restent critiques. AWS accélère la migration vers des algorithmes cryptographiques modernes (ex: retrait d'EC-256) pour anticiper l'ère post-quantique.",
+      "topArticles": [
+        "4ec137916908",
+        "09d55d0f2fd5",
+        "30ad3e9051d1",
+        "b3d738b4e099",
+        "542fd7638eb1"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry Collector publie une nouvelle version nightly (v0.168.0) avec des binaires disponibles pour les tests, tandis que l'OpAmp Supervisor suit la même cadence de releases. Ces mises à jour visent à améliorer la collecte et l'analyse des télémétries en environnement dynamique.",
+      "topArticles": [
+        "24a3f1a71791",
+        "ace8edd59cbb",
+        "342bbc692dde"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "observabilite-open-telemetry",
+      "label": "Observabilité et OpenTelemetry",
+      "trend": "Les versions nightly du Collector OpenTelemetry (v0.168.0) et de ses composants comme l'OpAmp Supervisor introduisent des améliorations continues pour le monitoring et le tracing, essentiels pour les SRE.",
+      "topArticles": [
+        "24a3f1a71791",
+        "ace8edd59cbb",
+        "342bbc692dde"
+      ]
+    },
+    {
+      "id": "securite-donnees-sensibles",
+      "label": "Sécurité des données sensibles",
+      "trend": "Les outils d'IA grand public continuent de poser des risques de fuite de données malgré les options de désactivation. Les entreprises doivent renforcer leurs politiques de contrôle des accès et de monitoring des transferts de données locales.",
+      "topArticles": [
+        "4ec137916908"
+      ]
+    },
+    {
+      "id": "infrastructure-ui-ux",
+      "label": "Infrastructure et expérience utilisateur",
+      "trend": "Les gestionnaires de fenêtres Wayland comme Niri gagnent en maturité avec des améliorations de stabilité et de performance. Ces évolutions impactent directement l'expérience des utilisateurs avancés et des environnements de travail.",
+      "topArticles": [
+        "8d5575f9ddfe"
+      ]
+    },
+    {
+      "id": "automatisation-domotique",
+      "label": "Automatisation et domotique",
+      "trend": "Home Assistant étend ses capacités au-delà des interrupteurs classiques avec des intégrations IA et des automatisations avancées, transformant les écosystèmes domotiques en plateformes intelligentes et connectées.",
+      "topArticles": [
+        "43c42d3a65ea"
+      ]
+    },
+    {
+      "id": "reglementation-ia-finance",
+      "label": "Réglementation de l'IA et finance",
+      "trend": "Les États-Unis interdisent les marchés de prédiction liés à la guerre ou au terrorisme, marquant une première mondiale dans la régulation des outils d'IA appliqués à la finance et à la géopolitique.",
+      "topArticles": [
+        "7d747892f22d"
+      ]
+    },
+    {
+      "id": "infrastructure-ia-locale",
+      "label": "Infrastructure IA locale",
+      "trend": "Les avancées en inférence locale (ex. Apple sur Mac) réduisent la dépendance au cloud pour certaines tâches IA, offrant des gains de latence et de confidentialité, mais posant des défis de gestion des ressources matérielles.",
+      "topArticles": [
+        "bd1241982bca"
+      ]
+    },
+    {
+      "id": "modeles-ia-efficaces",
+      "label": "Modèles d'IA efficaces",
+      "trend": "Les modèles d'IA comme Kimi 3.2 Flash (332B) optimisent leur taille et leur efficacité, permettant des déploiements plus légers et moins coûteux, tout en maintenant des performances élevées.",
+      "topArticles": [
+        "f198a53ac9f7"
+      ]
+    },
+    {
+      "id": "securite-cryptographique-legacy",
+      "label": "Sécurité cryptographique et legacy",
+      "trend": "AWS retire EC-256, forçant les utilisateurs à migrer vers des algorithmes plus modernes comme ECDSA P-256, soulignant l'importance de la mise à jour des infrastructures cryptographiques pour éviter les vulnérabilités.",
+      "topArticles": [
+        "542fd7638eb1"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 28,
+    "promptTokens": 9039,
+    "completionTokens": 3731,
+    "estimatedCostEur": 0.003722688
+  }
+}
