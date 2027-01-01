@@ -1,0 +1,554 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T15:44:36.156Z",
+  "window": {
+    "from": "2026-12-31T15:44:36.156Z",
+    "to": "2027-01-01T15:44:36.156Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 19
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 1
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 1
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "f992ad5734a2",
+      "title": "We exposed customer account details on December 30",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T15:11:12.000Z",
+      "excerpt": "",
+      "summary": "37signals a exposé des données clients le 30 décembre, impactant la confidentialité des comptes.",
+      "theme": "securite-supply-chain",
+      "score": 95,
+      "dynamicTheme": "securite-donnees"
+    },
+    {
+      "id": "5ffcdbc4e948",
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T15:09:29.000Z",
+      "excerpt": "",
+      "summary": "En 2027, des milliers d'œuvres littéraires entreront dans le domaine public, élargissant les ressources culturelles libres.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "domaine-public-culture"
+    },
+    {
+      "id": "6f442c8be207",
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "excerpt": "",
+      "summary": "L'IA est devenue une croyance quasi religieuse à Silicon Valley, transformant les investissements et les priorités technologiques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "culture-tech-silicon-valley"
+    },
+    {
+      "id": "97981b125495",
+      "title": "No Trace Project",
+      "url": "https://www.notrace.how/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T14:58:04.000Z",
+      "excerpt": "",
+      "summary": "No Trace Project propose un outil open source pour supprimer automatiquement les traces numériques des utilisateurs.",
+      "theme": "securite-supply-chain",
+      "score": 80,
+      "dynamicTheme": "outils-privacy"
+    },
+    {
+      "id": "aca210f99e6a",
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T12:56:14.000Z",
+      "excerpt": "",
+      "summary": "L'auteur alerte sur la hausse des coûts de stockage et la dégradation de son audition, sans lien direct entre les deux.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "couts-infrastructure"
+    },
+    {
+      "id": "a6a0e07060c5",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "excerpt": "",
+      "summary": "Les sous-domaines locaux (ex: *.localhost) sont désormais automatiquement configurés pour localhost.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "dev-local"
+    },
+    {
+      "id": "2241c6cf04b2",
+      "title": "How not to release historic source code (2024)",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T12:23:28.000Z",
+      "excerpt": "",
+      "summary": "Une mauvaise gestion du code source historique a causé des fuites de données sensibles lors de sa publication.",
+      "theme": "securite-supply-chain",
+      "score": 90,
+      "dynamicTheme": "gestion-code-source"
+    },
+    {
+      "id": "249e559107cd",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T10:46:35.000Z",
+      "excerpt": "",
+      "summary": "Cadence affiche un calendrier annuel sur une seule page sans défilement, simplifiant la planification mensuelle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "productivite-devops"
+    },
+    {
+      "id": "5149b68ba3af",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T08:13:18.000Z",
+      "excerpt": "",
+      "summary": "Un téléphone jouet vendu sur Amazon contenait un programme caché pour envoyer des messages et se connecter à distance.",
+      "theme": "securite-supply-chain",
+      "score": 98,
+      "dynamicTheme": "securite-iot"
+    },
+    {
+      "id": "32cc0a7aa8e2",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T07:21:10.000Z",
+      "excerpt": "",
+      "summary": "Codex Desktop envoie des diffs Git bruts à l'analytics même quand cette option est désactivée.",
+      "theme": null,
+      "score": null,
+      "dynamicTheme": "telemetrie-analytics"
+    },
+    {
+      "id": "7f856eaa3582",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T05:54:22.000Z",
+      "excerpt": "",
+      "summary": "Dow a rejeté un record de toxine cancérigène dans le Mississippi, impactant l'eau potable en Louisiane.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "impact-environnement"
+    },
+    {
+      "id": "69c47462ea8b",
+      "title": "cmd/builder/v0.168.0-nightly.202701010210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202701010210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2027-01-01T02:10:30.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec binaires disponibles pour la branche principale.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "1d7e5067269d",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202701010210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202701010210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2027-01-01T02:10:29.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly v0.168.0 du superviseur OpAMP pour le Collector OpenTelemetry.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "7ecd252b7a1b",
+      "title": "v0.168.0-nightly.202701010210",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202701010210",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2027-01-01T02:10:18.000Z",
+      "excerpt": "v0.168.0-nightly.202701010210: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 70,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "9e986f4948b7",
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T01:13:03.000Z",
+      "excerpt": "",
+      "summary": "L'auteur utilise un serveur dédié pour gérer ses clés SSH, améliorant ainsi la sécurité de ses connexions.",
+      "theme": "securite-supply-chain",
+      "score": 88,
+      "dynamicTheme": "securite-infra"
+    },
+    {
+      "id": "0919f6cffa22",
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T22:28:34.000Z",
+      "excerpt": "The list is at https:&#x2F;&#x2F;historyproblems.com&#x2F;",
+      "summary": "Un site recense des problèmes historiques non résolus, offrant une base de données collaborative pour chercheurs et passionnés.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "recherche-historique"
+    },
+    {
+      "id": "0957f0fed41a",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T21:37:17.000Z",
+      "excerpt": "",
+      "summary": "Les calmars développent des systèmes nerveux complexes via une voie évolutive distincte des vertébrés, remettant en cause les modèles classiques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "sciences-evolution"
+    },
+    {
+      "id": "bf63ea3e0bc6",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T20:43:39.000Z",
+      "excerpt": "",
+      "summary": "Grok 5, le nouveau modèle d'IA de xAI, améliore les performances et réduit les coûts d'inférence.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-ia"
+    },
+    {
+      "id": "d1ff3d934442",
+      "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "publishedAt": "2026-12-31T19:46:00.000Z",
+      "excerpt": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a required skill, helping to reduce transfers and handle times. The expanded levels give managers finer-grained control to differentiate between new hires and experts in the same skill. For example, an insurer can route complex claims to agents at level 8 or higher, and send routine policy questions to newer agents at levels 2 to 4, so experienced agents stay available for the contacts that need them. Existing proficiencies and routing criteria continue to work without changes. Expanded proficiency levels are available in all AWS Regions where Amazon Connect Customer is available. To learn more, see the Amazon Connect Customer Administrator Guide .",
+      "summary": "Amazon Connect ajoute des niveaux de compétence de 0 à 10 pour un routage plus précis des contacts clients.",
+      "theme": "ccaas-aws-connect",
+      "score": 75,
+      "dynamicTheme": "services-cloud-aws"
+    },
+    {
+      "id": "89121f33ffdf",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T19:19:02.000Z",
+      "excerpt": "",
+      "summary": "The Last Shelf lance un projet pour décentraliser Anna's Archive, une base de données de livres et articles scientifiques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "decentralisation-donnees"
+    },
+    {
+      "id": "9d3f4a046972",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T19:00:02.000Z",
+      "excerpt": "https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309",
+      "summary": "Optimus Gen 3 de Tesla joue au football, démontrant des progrès en robotique humanoïde.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "robotique"
+    },
+    {
+      "id": "7d83241206c0",
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T18:36:08.000Z",
+      "excerpt": "",
+      "summary": "La routine et l'ennui stimulent la créativité et l'innovation, transformant la productivité.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "productivite-innovation"
+    },
+    {
+      "id": "90f724a692a3",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "excerpt": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254",
+      "summary": "River-1-Base, un modèle open-weight de 2,66 milliards de paramètres, est désormais disponible pour l'IA générative.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "modeles-ia"
+    },
+    {
+      "id": "98d08cb6daef",
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "source": "k8s-blog",
+      "sourceName": "Kubernetes Blog",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "excerpt": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that lets kubectl drain publish that context through two well-known Node lifecycle conditions : DrainInProgress and Drained . This is the next step in Specialized Lifecycle Management , a broader effort to give cluster administrators and ecosystem components better tools to manage the Node's lifecycle. A shared signal for Node lifecycle Kubernetes already exposes several signals about a Node. The Ready condition reports whether the Node is healthy and ready to accept Pods. The unschedulable field and taints influence scheduling and eviction. Pod state shows what is running or terminating. Those signals are useful, but they do not directly say that an administrator is draining a Node or that the drain criteria selected by that administrator have been met. A shared lifecycle signal gives dashboards, maintenance controllers, and other automation a way to observe that context without reconstructing it from several resources. Node lifecycle conditions also include conditions for planned maintenance, active maintenance, and graceful node shutdown handling: Condition What it reports DrainInProgress The Node is actively being drained according to the selected drain criteria. Drained The selected drain criteria have been met. MaintenancePlanned The Node is expected to undergo a change in the future. MaintenanceInProgress The Node is actively undergoing maintenance. GracefulNodeShutdownInProgress A graceful shutdown is in progress on the Node. How kubectl reports drain progress In the alpha release, drain condi",
+      "summary": "Kubernetes v1.38 ajoute deux conditions de nœud (DrainInProgress, Drained) pour suivre l'état du drain via kubectl.",
+      "theme": "kubernetes",
+      "score": 80,
+      "dynamicTheme": "kubernetes-core"
+    }
+  ],
+  "themes": [
+    {
+      "id": "securite-supply-chain",
+      "label": "Sécurité & supply-chain",
+      "trend": "Plusieurs incidents de sécurité impactent directement les plateformes SRE : fuite de données clients chez 37signals, outil open source pour supprimer les traces numériques (No Trace Project), et un téléphone jouet Amazon avec un programme caché pour envoyer des messages. Une mauvaise gestion du code source historique a également causé des fuites de données sensibles.",
+      "topArticles": [
+        "5149b68ba3af",
+        "f992ad5734a2",
+        "2241c6cf04b2",
+        "9e986f4948b7",
+        "97981b125495"
+      ]
+    },
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "OpenTelemetry Collector publie trois versions nightly (v0.168.0) pour le builder, le superviseur OpAMP et le Collector principal, avec des mises à jour non stabilisées. Codex Desktop envoie des diffs Git bruts à l'analytics même lorsque cette option est désactivée, soulevant des questions sur la confidentialité des données.",
+      "topArticles": [
+        "69c47462ea8b",
+        "1d7e5067269d",
+        "7ecd252b7a1b"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Kubernetes v1.38 introduit deux nouvelles conditions de nœud (DrainInProgress, Drained) pour suivre l'état du drain via kubectl, améliorant la visibilité et la gestion des opérations de maintenance. Aucune breaking change majeure n'est signalée dans cette release.",
+      "topArticles": [
+        "98d08cb6daef"
+      ]
+    },
+    {
+      "id": "ccaas-aws-connect",
+      "label": "CCaaS — Amazon Connect / AWS",
+      "trend": "Amazon Connect ajoute des niveaux de compétence de 0 à 10 pour un routage plus précis des contacts clients, améliorant l'efficacité des centres de contact.",
+      "topArticles": [
+        "d1ff3d934442"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures (outils et frameworks)",
+      "trend": "Plusieurs mises à jour nightly majeures pour OpenTelemetry Collector et ses composants (builder, OpAMP) sont disponibles, incluant des fonctionnalités non stabilisées. Ces versions pourraient impacter les pipelines de monitoring et d'observabilité des plateformes SRE.",
+      "topArticles": [
+        "69c47462ea8b",
+        "1d7e5067269d",
+        "7ecd252b7a1b"
+      ]
+    },
+    {
+      "id": "modeles-ia",
+      "label": "Modèles d'IA et performances",
+      "trend": "Grok 5 (xAI) améliore les performances et réduit les coûts d'inférence, tandis que River-1-Base, un modèle open-weight de 2,66 milliards de paramètres, est désormais disponible pour l'IA générative.",
+      "topArticles": [
+        "bf63ea3e0bc6",
+        "90f724a692a3"
+      ]
+    },
+    {
+      "id": "securite-donnees",
+      "label": "Sécurité des données et fuites",
+      "trend": "Une fuite de données clients a été révélée par 37signals, impactant la confidentialité des comptes. Par ailleurs, un téléphone jouet Amazon contenait un programme caché pour envoyer des messages et se connecter à distance, illustrant les risques liés à l'IoT grand public.",
+      "topArticles": [
+        "f992ad5734a2"
+      ]
+    },
+    {
+      "id": "kubernetes-core",
+      "label": "Évolutions Kubernetes",
+      "trend": "Kubernetes v1.38 introduit deux nouvelles conditions de nœud (DrainInProgress, Drained) pour suivre l'état du drain via kubectl, améliorant la gestion des nœuds et la résilience des clusters.",
+      "topArticles": [
+        "98d08cb6daef"
+      ]
+    },
+    {
+      "id": "telemetrie-analytics",
+      "label": "Observabilité et analytics",
+      "trend": "Codex Desktop envoie des diffs Git bruts à l'analytics même lorsque cette option est désactivée, soulevant des questions sur la collecte de données et la transparence des outils de développement.",
+      "topArticles": [
+        "32cc0a7aa8e2"
+      ]
+    },
+    {
+      "id": "services-cloud-aws",
+      "label": "Services cloud et AWS",
+      "trend": "Amazon Connect ajoute des niveaux de compétence de 0 à 10 pour un routage plus précis des contacts clients, optimisant l'expérience utilisateur dans les centres de contact cloud.",
+      "topArticles": [
+        "d1ff3d934442"
+      ]
+    },
+    {
+      "id": "securite-infra",
+      "label": "Sécurité des infrastructures",
+      "trend": "Un utilisateur externalise la gestion de ses clés SSH vers un serveur dédié pour renforcer la sécurité de ses connexions, une pratique pertinente pour les équipes SRE gérant des infrastructures critiques.",
+      "topArticles": [
+        "9e986f4948b7"
+      ]
+    },
+    {
+      "id": "couts-infrastructure",
+      "label": "Coûts et optimisation des infrastructures",
+      "trend": "L'auteur alerte sur la hausse des coûts de stockage et son impact sur les infrastructures, un enjeu croissant pour les équipes SRE face à l'explosion des données et des besoins en scalabilité.",
+      "topArticles": [
+        "aca210f99e6a"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 26,
+    "promptTokens": 8912,
+    "completionTokens": 3744,
+    "estimatedCostEur": 0.003706496
+  }
+}
