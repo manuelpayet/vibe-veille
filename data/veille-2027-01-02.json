@@ -1,0 +1,503 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T14:23:00.787Z",
+  "window": {
+    "from": "2027-01-01T14:23:00.787Z",
+    "to": "2027-01-02T14:23:00.787Z"
+  },
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News (top stories)",
+      "count": 18
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-status",
+      "name": "Cloudflare Status",
+      "count": 0
+    },
+    {
+      "id": "k8s-blog",
+      "name": "Kubernetes Blog",
+      "count": 0
+    },
+    {
+      "id": "k8s-releases",
+      "name": "Kubernetes (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (about.gitlab.com)",
+      "count": 0
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "count": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-blog",
+      "name": "Prometheus Blog",
+      "count": 0
+    },
+    {
+      "id": "prometheus-releases",
+      "name": "Prometheus (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "grafana-blog",
+      "name": "Grafana Blog",
+      "count": 0
+    },
+    {
+      "id": "grafana-releases",
+      "name": "Grafana (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "count": 0
+    },
+    {
+      "id": "otel-releases",
+      "name": "OpenTelemetry Collector (releases GitHub)",
+      "count": 3
+    },
+    {
+      "id": "opentofu-blog",
+      "name": "OpenTofu Blog",
+      "count": 0
+    },
+    {
+      "id": "opentofu-releases",
+      "name": "OpenTofu (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "helm-blog",
+      "name": "Helm Blog",
+      "count": 0
+    },
+    {
+      "id": "helm-releases",
+      "name": "Helm (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "traefik-releases",
+      "name": "Traefik (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "gradle-releases",
+      "name": "Gradle (releases GitHub)",
+      "count": 0
+    },
+    {
+      "id": "spring-blog",
+      "name": "Spring Blog",
+      "count": 0
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java (OpenJDK)",
+      "count": 0
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly (newsletter)",
+      "count": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "7b2f1727f46d",
+      "title": "Super Mario Bros Game (Nostalgia)",
+      "url": "https://super-mario.tarun.io/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T13:40:33.000Z",
+      "excerpt": "",
+      "summary": "Un remake en navigateur du jeu Super Mario Bros sort, permettant de jouer en ligne sans émulation ni téléchargement.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "retro-gaming-nostalgie"
+    },
+    {
+      "id": "b0435c4e735a",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T13:29:44.000Z",
+      "excerpt": "",
+      "summary": "CoMaps 2026.12.27 introduit des cartes intérieures pour une navigation précise en environnement clos.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "cartographie-interieure-precision"
+    },
+    {
+      "id": "99c2c3feead6",
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T13:19:07.000Z",
+      "excerpt": "",
+      "summary": "La Grèce interdit les réseaux sociaux aux moins de 15 ans, première mesure de ce type dans l'UE.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "regulations-sante-numerique"
+    },
+    {
+      "id": "f7bf4470b735",
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T13:12:43.000Z",
+      "excerpt": "",
+      "summary": "Le sémaglutide réduit de 5 kg le poids sans augmenter l'activité physique quotidienne.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "sante-ia-pharma"
+    },
+    {
+      "id": "0646df5656e0",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T12:08:03.000Z",
+      "excerpt": "",
+      "summary": "Visualisation 3D interactive du vaisseau USS Enterprise (NCC-1701-D) accessible en ligne.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "visualisation-3d-interactive"
+    },
+    {
+      "id": "801642025b24",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T11:58:16.000Z",
+      "excerpt": "",
+      "summary": "Ajax est un modèle Qwen 3.5 9B optimisé par PewDiePie, réduisant les coûts d'inférence pour les LLM.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "optimisation-llm-inference"
+    },
+    {
+      "id": "c68f9a8bb9ae",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T11:48:35.000Z",
+      "excerpt": "",
+      "summary": "L'IA agentique transforme l'enseignement du code en automatisant les tâches répétitives pour les débutants.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "ia-agentique-enseignement"
+    },
+    {
+      "id": "431fd69332d5",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T08:15:53.000Z",
+      "excerpt": "",
+      "summary": "Maple Mono 8, police monospace open-source à poids variable, améliore la lisibilité et l'esthétique des interfaces techniques.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "polices-techniques-interface"
+    },
+    {
+      "id": "020ae5a193fc",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T05:49:21.000Z",
+      "excerpt": "",
+      "summary": "Un benchmark 'Blood language' critiqué pour son manque de rigueur et son approche sensationnaliste.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "benchmarks-critiques-methodes"
+    },
+    {
+      "id": "62f44b8fb6c2",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T04:13:42.000Z",
+      "excerpt": "",
+      "summary": "Le jeu StarCraft Ghost est partiellement restauré et jouable après 20 ans d'absence.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "retro-gaming-nostalgie"
+    },
+    {
+      "id": "abbfb570ef66",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T02:42:33.000Z",
+      "excerpt": "https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra... , https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ http:&#x2F;&#x2F;oldvcr.blogspot.com&#x2F;2027&#x2F;01&#x2F;stewart-brand-has-died.ht...",
+      "summary": "Stewart Brand, pionnier de l'écologie et du Whole Earth Catalog, est décédé, marquant la fin d'une ère technoculturelle.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "histoire-technoculturelle"
+    },
+    {
+      "id": "66da7e8ca5b5",
+      "title": "cmd/opampsupervisor/v0.168.0-nightly.202701020209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fopampsupervisor%2Fv0.168.0-nightly.202701020209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2027-01-02T02:09:41.000Z",
+      "excerpt": "Releasing opampsupervisor binaries for main",
+      "summary": "Nouvelle version nightly de l'OpAmp Supervisor pour le Collector OpenTelemetry, avec binaires disponibles.",
+      "theme": "observabilite",
+      "score": 90,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "90a045a875ee",
+      "title": "cmd/builder/v0.168.0-nightly.202701020209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/cmd%2Fbuilder%2Fv0.168.0-nightly.202701020209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2027-01-02T02:09:41.000Z",
+      "excerpt": "Releasing builder binaries for main",
+      "summary": "Nouvelle version nightly du builder OpenTelemetry Collector (v0.168.0) avec binaires disponibles pour tests.",
+      "theme": "observabilite",
+      "score": 85,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "187ca5721df8",
+      "title": "v0.168.0-nightly.202701020209",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.168.0-nightly.202701020209",
+      "source": "otel-releases",
+      "sourceName": "OpenTelemetry Collector (releases GitHub)",
+      "publishedAt": "2027-01-02T02:09:30.000Z",
+      "excerpt": "v0.168.0-nightly.202701020209: nightly build",
+      "summary": "Nouvelle version nightly v0.168.0 du Collector OpenTelemetry avec des mises à jour non stabilisées.",
+      "theme": "observabilite",
+      "score": 95,
+      "dynamicTheme": "releases-majeures"
+    },
+    {
+      "id": "e95e6495008e",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-02T01:14:47.000Z",
+      "excerpt": "",
+      "summary": "En 2026, les LLMs intégreront des outils en boucle pour des interactions plus autonomes et performantes.",
+      "theme": "ia-contact-center",
+      "score": 70,
+      "dynamicTheme": "evolution-llm-outils-autonomes"
+    },
+    {
+      "id": "51ae959e4bf7",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T21:44:14.000Z",
+      "excerpt": "",
+      "summary": "Grok obtient un droit irrévocable d'utiliser, reproduire et redistribuer tout contenu publié via ses services.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "droits-contenu-llm"
+    },
+    {
+      "id": "16424d3f7c68",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "excerpt": "",
+      "summary": "Un algorithme en C de 18 Ko détecte la parole sans IA, optimisant les ressources embarquées.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "algorithmes-embarques-optimises"
+    },
+    {
+      "id": "fc8b7ec607a9",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T20:14:16.000Z",
+      "excerpt": "",
+      "summary": "La version ePub de l'édition 1931 de *Joy of Cooking* est désormais accessible sur smartphones et liseuses.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "archives-numeriques-culturelles"
+    },
+    {
+      "id": "2d6c79949b34",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T17:06:58.000Z",
+      "excerpt": "",
+      "summary": "Microsoft lance TRELLIS.3, un outil open source pour automatiser la gestion des clusters Kubernetes.",
+      "theme": "kubernetes",
+      "score": 80,
+      "dynamicTheme": "automatisation-kubernetes"
+    },
+    {
+      "id": "09e6e4c93d57",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T15:43:02.000Z",
+      "excerpt": "",
+      "summary": "Les goulots d'étranglement logiciels pourraient venir de la demande plutôt que de l'offre, changeant les priorités d'optimisation.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "goulots-logiciels-demande-vs-offre"
+    },
+    {
+      "id": "0d418c92aa20",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "hackernews",
+      "sourceName": "Hacker News (top stories)",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "excerpt": "",
+      "summary": "Les projets Show HN en IA frustrent par leur manque de valeur ajoutée face aux solutions existantes.",
+      "theme": "hors-sujet",
+      "score": 0,
+      "dynamicTheme": "frustrations-show-hn-ia"
+    }
+  ],
+  "themes": [
+    {
+      "id": "observabilite",
+      "label": "Observabilité",
+      "trend": "Trois nouvelles versions nightly du Collector OpenTelemetry (v0.168.0) sont publiées avec des binaires disponibles pour tests. Ces releases non stabilisées introduisent des mises à jour non documentées, nécessitant une vigilance accrue pour les équipes SRE en phase de validation.",
+      "topArticles": [
+        "187ca5721df8",
+        "66da7e8ca5b5",
+        "90a045a875ee"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "trend": "Microsoft annonce TRELLIS.3, un outil open source dédié à l'automatisation de la gestion des clusters Kubernetes. Cette solution cible les équipes SRE cherchant à simplifier les opérations de scaling et de maintenance des environnements conteneurisés.",
+      "topArticles": [
+        "2d6c79949b34"
+      ]
+    },
+    {
+      "id": "ia-contact-center",
+      "label": "IA dans le contact center",
+      "trend": "En 2026, les LLMs intégreront des outils en boucle pour des interactions plus autonomes et performantes, marquant une évolution majeure pour les agents virtuels et les copilotes dans les centres de contact.",
+      "topArticles": [
+        "e95e6495008e"
+      ]
+    }
+  ],
+  "dynamicThemes": [
+    {
+      "id": "releases-majeures",
+      "label": "Releases majeures",
+      "trend": "Plusieurs versions nightly du Collector OpenTelemetry (v0.168.0) sont disponibles, incluant des binaires pour l'OpAmp Supervisor et le builder. Ces mises à jour non stabilisées reflètent une accélération des cycles de release pour les outils d'observabilité.",
+      "topArticles": [
+        "187ca5721df8",
+        "66da7e8ca5b5",
+        "90a045a875ee"
+      ]
+    },
+    {
+      "id": "retro-gaming-nostalgie",
+      "label": "Rétro-gaming et nostalgie",
+      "trend": "Deux projets de restauration de jeux cultes émergent : un remake de Super Mario Bros jouable en navigateur et une version partiellement restaurée de StarCraft Ghost après 20 ans d'absence. Ces initiatives illustrent l'engouement pour la préservation et la modernisation des classiques.",
+      "topArticles": [
+        "7b2f1727f46d",
+        "62f44b8fb6c2"
+      ]
+    },
+    {
+      "id": "automatisation-kubernetes",
+      "label": "Automatisation Kubernetes",
+      "trend": "Microsoft lance TRELLIS.3, un outil open source dédié à l'automatisation de la gestion des clusters Kubernetes. Cette solution s'inscrit dans la tendance croissante des outils visant à simplifier les opérations complexes des plateformes cloud-native.",
+      "topArticles": [
+        "2d6c79949b34"
+      ]
+    },
+    {
+      "id": "evolution-llm-outils-autonomes",
+      "label": "Évolution des LLM vers des outils autonomes",
+      "trend": "En 2026, les LLM intègrent des outils en boucle pour des interactions plus autonomes et performantes. Cette évolution marque un tournant vers des systèmes capables d'interagir avec leur environnement de manière plus proactive et intégrée.",
+      "topArticles": [
+        "e95e6495008e"
+      ]
+    },
+    {
+      "id": "optimisation-llm-inference",
+      "label": "Optimisation des inférences LLM",
+      "trend": "Ajax, un modèle Qwen 3.5 9B optimisé par PewDiePie, réduit les coûts d'inférence pour les LLM. Cette avancée s'inscrit dans la quête continue d'efficacité énergétique et de performance pour les modèles de langage.",
+      "topArticles": [
+        "801642025b24"
+      ]
+    },
+    {
+      "id": "cartographie-interieure-precision",
+      "label": "Cartographie intérieure de précision",
+      "trend": "CoMaps 2026.12.27 introduit des cartes intérieures pour une navigation précise en environnement clos. Cette innovation répond aux besoins croissants de localisation en intérieur, notamment pour les environnements industriels ou les grands bâtiments publics.",
+      "topArticles": [
+        "b0435c4e735a"
+      ]
+    },
+    {
+      "id": "algorithmes-embarques-optimises",
+      "label": "Algorithmes embarqués optimisés",
+      "trend": "Un algorithme en C de 18 Ko détecte la parole sans IA, optimisant les ressources embarquées. Cette avancée montre une tendance vers des solutions légères et performantes pour les systèmes contraints en mémoire et en calcul.",
+      "topArticles": [
+        "16424d3f7c68"
+      ]
+    },
+    {
+      "id": "regulations-sante-numerique",
+      "label": "Régulations et santé numérique",
+      "trend": "La Grèce devient le premier pays de l'UE à interdire les réseaux sociaux aux enfants de moins de 15 ans. Cette mesure reflète une prise de conscience croissante des risques liés à l'exposition des jeunes aux plateformes numériques.",
+      "topArticles": [
+        "99c2c3feead6"
+      ]
+    }
+  ],
+  "stats": {
+    "llmCalls": 23,
+    "promptTokens": 7842,
+    "completionTokens": 3360,
+    "estimatedCostEur": 0.0032976480000000002
+  }
+}
